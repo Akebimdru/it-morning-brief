@@ -1,0 +1,1264 @@
+{
+ "stories": [
+  {
+   "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service",
+   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "source": "CNBC",
+   "summary": "Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "로보틱스"
+   ],
+   "score": 8.21,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 04:55",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use"
+    }
+   ],
+   "ko": "스페이스X는 워싱턴포스트가 이란군이 미군 공격에 스타링크를 이용했다고 보도한 데 대해 부인했다. 국방부는 일부 내용에 이의를 제기했지만 이란의 이용 여부에는 답하지 않았다."
+  },
+  {
+   "title": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January",
+   "link": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+   "source": "Reuters",
+   "summary": "Samsung Electronics (005930.KS) presented its humanoid robot prototype to its board last week and plans to unveil the model …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 6.41,
+   "outlets": 7,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 02:20",
+   "others": [
+    {
+     "source": "Newsradio WTAM 1100",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjVCN3NGQXhvNDJnRkgtWHZocFVNQXFvSmZhQzc4Mk1ZRnZPUWUxOVMwdmRDSDFmZ3V1SEZaY2ZGdjhfX0lDN0dpajdxSEx2VnI1Mi1BS05xUWgyVWNJMThLSkNGbDlpRS01b2x5eTNqZG5SMDJOb2ZBcXFSYVktQ2hQRkpUX1k2YllYSQ?oc=5"
+    },
+    {
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhnTjA3c3BmVzVjUWV0bWpoQkxIVkZmYUxGY2FKdUk2WjY5b2FUZzRxWlJHTXZabzMzRk1GWTJXYlhYeng2Rm8xRUczelJNSzFmU1pBV3BQRFVWNVM1LTdzRi1ieTI1ZEtnZHRvSTk0dm13SHNBNFl5LS1XQXQtNk5zRnJYZGxRS053?oc=5"
+    },
+    {
+     "source": "The CSR Journal",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWU1uZUczUmxfMllSQUM1bkEwVkM3R01hbmpFRnAtTkhxVVpFdXd2N2F5VUJQSE43QnYyRlR1SHFUMF84NURZc2lpemVrWlR4RFVXTUUyYWsxOXdIVzhfdTBVTmdEYTF0WklaT3pjbXRsVU9HWVduMQ?oc=5"
+    },
+    {
+     "source": "Daily Beirut",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHRXSnlTYU9FZ3hpT2w3YWZVRWlKNmV6andaVVAxa3VaS3lXYjFwTTF4Tm95cVdYbDBRS1ZlYmE3bjRfZWQtRmNtZmFtRm9ZQXlOYzNkX1paeVczSkRZcGNCU0x5V2tRN291WFpwTmx5VjZoUWRaZDVWem5RaVJkTFdHY0lEaGJuU1JGLVZPejQtdXEycDczeXZYZmFRNUVUNUlEVmxqb3lJczlPZDBtanZR?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdWtFd1RaZnZadkxlY1djUTZtMmJjeXJVWjF3Q1lCTEgwTmtYb1Rjd0tmQWNKNzRMUDkxRi1xSVk0aE96X2E5eTRwNXVSWFVwRXBBR0NjMFUtdkhzdkpQUWZTY240YW43MnU3Y1gtWFNxR1N3d3NURWl1Zl93bGNFV2V6VC1ILUpYckttQWxEUjB5NUFQaG84WTNoX0x4cWtNb05yTGxqeVgxclVFSzA1bkdsRUtlZHVfU2t6aTA0c2lETXlYcHd3S3RKbkQwQi1NX3ZvZGJ2bVVFekptbGxxbENRbkJ3cExBcFphS1lzaURJX0xTZ0tZTW5SZ1pfWXJZQTljR0Y2QktpMFU0MklyR2dld0tXbEh3ekltZdIBogJBVV95cUxNbnoxMjl4RjgzZE9VZGlfOF9ibXdidFBVN0pnRXpWdFhCaXE0bUVfOTVfNXV4ckRVYjJUTWJxaEcxNHZybDFkLXl0RW1ESXl3cXJDUFRvSVF1dm5HcjcwTXZoeUZkcThvZlhfN2lWQVJncjE4TzFGZjk1VUJhNzFnOU5jVThSOEhzWmFMMkd4X2c1OGtjQW5DZXlNa0VLcWZsWldxV2FHcVdhMm1NRDZtUEpIcmJSRXNOWUZ3M1I0ZHlfekt1TENrRUdKejQ4cThfWEU2TE5zSEZTQ1B4cFBwbGtlYjROX2hNckZUWGF6QnJBU3k5cFVyMUdHblNLMF9JeFp1UU1OSGd5SVh2Szlxc0NCNjZCVy0zWnpBWFplNl9tdw?oc=5"
+    }
+   ],
+   "ko": "삼성전자가 휴머노이드 로봇 프로토타입을 이사회에 선보였고, 전신 제어에 초점을 맞췄다고 소식통이 전했다. 내년 1월 CES에서 공개할 계획이다."
+  },
+  {
+   "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions",
+   "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share",
+   "source": "New York Times",
+   "summary": "Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I. could help.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 03:50",
+   "others": [],
+   "ko": "오픈AI 내부 문서에 따르면 ChatGPT 대화의 약 15%가 인생 조언을 구하며, 그중 약 50%가 대인관계 문제였다. 관계 조언은 사용자의 감정을 격화시킬 수 있다는 점이 드러났다."
+  },
+  {
+   "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late",
+   "link": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+   "source": "The Information",
+   "summary": "Good morning! Phoebe and Qianer here. As Nvidia CEO, Jensen Huang has always kept a close eye on how Nvidia chips are doled …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.64,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 03:10",
+   "others": [],
+   "ko": "엔비디아가 chip 배분 전 네오클라우드에 고객 목록과 고객별 용량 수요를 요구하고, 데이터센터가 지연되면 칩을 회수할 수 있다고 소식통이 전했다. 칩 공급 통제가 강화되는 움직임이다."
+  },
+  {
+   "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more",
+   "link": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
+   "source": "Business Insider",
+   "summary": "Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling the tech community.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.62,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 02:35",
+   "others": [],
+   "ko": "레오폴드 아센브레너의 유출된 3분기 투자자 서한이 X에서 확산됐다. 게이브 베이커는 호평했지만 머스크 등은 그 시간표와 AI가 해자를 없앤다는 주장에 의문을 제기했다."
+  },
+  {
+   "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs",
+   "link": "https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085",
+   "source": "Financial Times",
+   "summary": "Artificial intelligence is helping to drill wells faster and replacing workers in some of the most dangerous jobs",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.38,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 21:01",
+   "others": [],
+   "ko": "석유·가스 산업에서 AI 도입이 자동화를 가속해 인력을 줄이고 위험한 작업을 대체하고 있다. 시추 속도도 빨라지고 있다."
+  },
+  {
+   "title": "Google account banned due to Gemini usage?",
+   "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "source": "twitter.com",
+   "summary": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.18,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 550,
+    "comments": 352
+   },
+   "hf": null,
+   "published": "11/29 23:01",
+   "others": [],
+   "ko": "한 사용자가 Gemini 사용으로 Google 계정이 정지될 수 있다는 우려를 제기했다. 가족 공유 요금제 이용에 대한 불안이 커지고 있다."
+  },
+  {
+   "title": "At Russia's AI Journey conference, Putin pushed for AI in “all spheres of the economy and people's lives”, but labor shortages and war undercut Russia's AI aims",
+   "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?unlocked_article_code=1.T1E.8bjf.M3H3TV1ZBJRu&smid=url-share",
+   "source": "New York Times",
+   "summary": "Russian officials see artificial intelligence as a way to solve the country's pressing problems.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.17,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 16:00",
+   "others": [],
+   "ko": "푸틴 대통령은 AI 자문 행사에서 AI를 경제와 국민 생활 전반에 도입하자고 촉구했다. 그러나 인력 부족과 전쟁이 러시아의 AI 목표를 제약하고 있다."
+  },
+  {
+   "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices",
+   "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+   "source": "Financial Times",
+   "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices — US law firms considering a sale …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.16,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 15:35",
+   "others": [],
+   "ko": "사모펀드에 매각을 검토하던 미국 로펌들이 결정을 미루고 있다. 투자자들이 AI 대응을 위한 새로운 과금 방식 보장을 원하기 때문이다."
+  },
+  {
+   "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its creators",
+   "link": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+   "source": "South China Morning Post",
+   "summary": "Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.15,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 15:30",
+   "others": [],
+   "ko": "딥시크가 의뢰한 중국 AI 안전 컨설팅사 Concordia AI의 평가에서 V4 Pro는 자기복제나 개발자 기만 능력이 '제한적'인 것으로 나왔다."
+  },
+  {
+   "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months",
+   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?accessToken=zwAAAaImUMRNkdPznKpW3KxKAdOD0mSXnlcJsQ.MEQCIBrofyJzrvBdv_H15RUfPfyMrLNXYb7pDjDGvvViTqMAAiA9Llkp9bD0qtVokpFSu1FBYxhCu6QYAU641vxpHGzR-g&sharetype=gift&token=e0aff548-6e0d-425b-9fb2-e66b3e125716",
+   "source": "Financial Times",
+   "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.13,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 14:55",
+   "others": [],
+   "ko": "구글 딥마인드의 코레이 카부쿠오글루는 최근 Gemini 모델 4종 출시와 역량 도약의 배경으로 RSI 발전을 꼽았다. 최신 모델 성공으로 프런티어 AI 선두 위치를 되찾았다고 밝혔다."
+  },
+  {
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "source": "github.com",
+   "summary": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Runtime Version: Antigravity CLI 1.5.16 vs...",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.08,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 571,
+    "comments": 291
+   },
+   "hf": null,
+   "published": "11/29 19:46",
+   "others": [],
+   "ko": "Google Antigravity CLI 1.5.17 버전에서 custom-agent 사용 시 토큰당 할당량이 4배 소모되는 회귀 버그가 보고됐다."
+  },
+  {
+   "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison's Weblog",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 3.99,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 11:40",
+   "others": [],
+   "ko": "하반기 출시된 프런티어 LLM은 시각 추론과 디자인 능력이 향상돼, 코드로 만든 AI 일러스트가 ChatGPT 이미지보다 유용하고 미적으로도 뛰어나다는 분석이다."
+  },
+  {
+   "title": "Indian telecom gear maker Lekha Wireless expects to deploy 6G by 2032",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGdHTHJYUUhvYTZXTFVpQ2wycFZkQXdDVmhMa0R5ME1LeGJiX0VpQ2VMZWptSE5lUFY5ZW5nOWEzWnZMWHlMeVpWNFF1cUFlSlJNWVpRTlVVMzU0dGlTUllNeThKSFdYYlUwU3FORmtFX3VKMDJQRFFyQkx0SC0wYVZqb1Z6TGxtVjIxTkprclJvWHFxRERXN2xuLTFLVDR5aElrN2R1d0dpb1FEeHBwZmJ2MHdsZWtQZnkyeFpCaWJUR05BVWpGbGRsWHBUMEY2Q2hJ0gHYAUFVX3lxTE5ETEFuSnpkZU1YZnF1eXJqd0JqSGdrLW14MkxtOWhzcnVVeGYzQVNseS1Jc0xBd3VnRVlJZEtOaGtGNHBEMnI1Vk9pVENwT1oxdk9TOUdjaEdOYzUyREhZN2NuLUFVZDdPVFJtU0FxbFZ6YlZpWVFyZDlLemRnaHEzLXFmbFlhM2xnSG51eWpvQ2RQdXJvb0hDb3lFQy0yOUg3VnFDUjBqUGYzXzRna2FTTnU1UlhBSFVJZHlqYTF4Q2Nwb1U1ejY0Yl9hcFNmeE1QODk3c0M4LQ?oc=5",
+   "source": "Business Standard",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 3.15,
+   "outlets": 5,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 03:21",
+   "others": [
+    {
+     "source": "The420",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVdmdlYxRV9FaldLN3JJYXMzdEN5X0FsOWMtWWgtZVpqVkRFb3VlSXlOYzFhT1dEQmRwbTh4S0FhZ095dEwtRGJtcEppRjdFNklDMUkzeWczVUtzakEweGtfYU50RGEtQ09YbnFyT19MWDdRRnc1elZvc1hVMHhUN3ljUVRiZFNVSWQyZ081UU5rdw?oc=5"
+    },
+    {
+     "source": "India Business Trade",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmRnRlFLc20tUlJVRlFEa1diWXViYk85RXJKU05jMDJzeWFPVWF0NDdCLXNPa3djcDM2NmRrZTFGX2xzLU45QTFhUjE1VTFRWGZQeWNsQ1Y3cTFhWFJvTDZEbV9sZGdqUlotdFhsQUhfdWdlSDllUWxMU2JUclZmTWhOd1BvLVY5b2dfZlZOejNkYU8wQ1JqWHZCWQ?oc=5"
+    },
+    {
+     "source": "www.krihaa.me",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWtXaHc4VXlvZlRXVFNKdGF0cjg5bTlvM1lEWmY3NlVGc3BPVTFWS1VIU2FPVmxJaGttVVpia3gza0U5T2pyb3h3dHdMX2VodzJkSWZyTHBiY3NmMHI5emZGYUhTYVBta3NCeGNvaUFEc0docFZ4X1FURkMwZm9zZ3pxT1FyUkVEYk81a1VkYw?oc=5"
+    },
+    {
+     "source": "NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGZzZU1jZ2JvNWNma3NwejVxZC1QYjJKazR0SDRjenRzd3FxdHhWWG9QRHhlU3kycXVpTDRHdGQ3N2pkWkhpRzFmckk2Rzl5QVhNcmxnWEtOTXQ0STB0dmRwWUlBaXhKSWcxUVc4ZTE5dUpLWFY3dHZYU2pPczdfVHJpaUdvSFYxamE2VEtYNHZ1OVdsdDlKT3FVeDU?oc=5"
+    }
+   ],
+   "ko": "인도 통신장비 업체 Lekha Wireless는 2032년까지 6G를 구축할 계획이라고 밝혔다."
+  },
+  {
+   "title": "Mitsotakis says cuts in EU farm, regional funding unacceptable, urges 6G levy",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEZDQS1JZ3h5TjhQS0thU3JRcUhqUGw4SjJRRUl6T1B0NV9QOWlPaWlnQmh5aHNFRVFwbGctWTJNdVRGcWM0TXYxbUotUkZqeHZvVzk4MDh4SUF2clJobXVhUVpuazNRZ2pIdEhZTVdBNTFWa0ZwMEpCZmxLWFlpY3JJV1JoVEFHRWlVVFR2dXhCeUx4NUNjNmJUZWpja1Q2cEF3bVljcEdOaUFhRHJzNVFRVFJBWGZuaElER2ZB?oc=5",
+   "source": "eKathimerini.com",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.6,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 04:36",
+   "others": [
+    {
+     "source": "tovima.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVZEYkNjdGl6Y0s2bHBBRHIwRUIyS2diLU53OHNaSXpiS29fYWFaaXVsWWozN0pubTNuZ2ZJc0kydTZOVzlrd0tfaGdqR1o3SHl2WFhwaU5xMFk3S01Pb1BlZHhZODN2YzZHV0RSY1c1SnNKRUVoVlEybFdENWhZUXFwbjB6X0RnVlR4cS1ReTNjeDNtaUMwcWtTUUo?oc=5"
+    },
+    {
+     "source": "Greek City Times",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmZ3d21yTmk3MllMMjBNNnQ2MmxlYm1SbEpRRlZxRDRheC1pYjJ0eWlGNk5tYmx6d0poSmRwNnVzbktGTnNfLTF5MWpwZVN5OWg0T0tpc2VaVV85MURjZkdEVlRJWGFadVhGUFBlaUVfQ2ZLaktnRUM1RjFZT3pvdUJKOUFYeGo4WVVyZm9aMA?oc=5"
+    }
+   ],
+   "ko": "미초타키스 그리스 총리는 EU 농업·지역 기금 삭감을 받아들일 수 없다며 6G 부과금 도입을 촉구했다."
+  },
+  {
+   "title": "Get $70 off Keychron's wood-bezelled K2 HE wireless magnetic keyboard",
+   "link": "https://www.tomshardware.com/peripherals/mechanical-keyboards/get-usd70-off-keychrons-wood-bezelled-k2-he-wireless-magnetic-keyboard-wallmarts-usd109-deal-bundles-a-matching-lightweight-m3-bluetooth-mouse",
+   "source": "Tom's Hardware",
+   "summary": "Keychron's stylish wood-accented K2 HE wireless magnetic keyboard is on offer in a great Black Friday deal at Walmart. Instead of the full asking price of $179.99, you can get the black special edition version of this wireless ke…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.57,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 01:35",
+   "others": [],
+   "ko": "Keychron의 목재 베젤 무선 자석 키보드 K2 HE가 월마트 블랙프라이데이 행사에서 179.99달러에서 70달러 할인된다."
+  },
+  {
+   "title": "[지방시대 新성장엔진]〈4〉제주, 물류·인력난 속 재생에너지·위성·바이오 육성",
+   "link": "https://www.etnews.com/20261129000008",
+   "source": "전자신문",
+   "summary": "매년 1400만명에 가까운 내외국인이 찾는 제주는 우리나라를 대표하는 관광지다. 관광·서비스업이 주력 산업일 수밖에 없는 구조다. 그렇다 보니 일자리 또한 제한되면서 인구 유출도 빠르게 일어나고 있다. 작년 제주도민 10명 중 3~4명(35.5%)이 일자리를 찾아 섬을 떠났다. 청년층이 제주를 떠나는 가장 큰 이유도 바로 직장이었다. 기업도 마찬가지다. 제주로 이전한 기업 9곳은 원료 반입·출하 물류비 부담…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.09,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 14:00",
+   "others": [],
+   "ko": "제주는 관광 중심 구조로 일자리가 부족해 인구 유출이 빠르다. 이에 재생에너지, 위성, 바이오 산업 육성이 추진되며, 물류비와 인력난이 과제로 꼽힌다."
+  },
+  {
+   "title": "India joins 24 countries in global initiative on 6G technology | Akashvani News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "source": "News On AIR",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.07,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:13",
+   "others": [],
+   "ko": "인도가 6G 기술 관련 글로벌 이니셔티브에 24개국과 함께 참여했다."
+  },
+  {
+   "title": "Geopolitical tensions push subsea cable operators to explore new landing sites along India's coastline",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNTFNLODhmcTRNUUgtV3ZBNlZTQXBTYnhVWFdaQWtyaG5HVEVrZlNnbFZ0amRIOFZVT1ZpS1ZFOHFZbVRQeWgxUnNPejVoZVhGdndNdjYtb2VDcjV2QmxEeHZfSE9MR2RPaEpiaC1DWDNBRHF1SEI2bzA3Y3BOVnlmUzFlQkVTUnhablpwaUtuM1VRVUNYX041aXlaS2xKZnlWaXdhY1F1c0NVb2pUWGd4UlFOaHMxRG11TFNCamNfWUtiQjBJSVNSakNYVEh1V09RWll1TklrdEJlU2RjOG90VkJPalUxUEJRNEcxUWxwc2dyUEdEbV9iRWlDOC16MmJqa09WSmFrVnF6cDloSXk4NnNKcjhLTW9ISWRlRVp4VXk4YnRiQndn0gGsAkFVX3lxTFBqWFdEeHloZnJuMVNpbE5LWVpvdHpNNmw4amlVSDZnR1hQdU8tZFgyY2hjcVNrdVFJeUhNQXNLYnlIQXMtdS1veTRzUmo2cnVSd2Iwakt2aE1uV3FacjNVMW9YME1OUnZ6RkZpLWVhYVQ0b3cyM2Y1bmZvX2tOZy1YUVFJcm5JdlRGVC15Q2ZvMUl6WE9ZMW1yRGppVkliemI4eGtpdnpTaGZJSFJzWGxGRFl1Q1BCcDJxaWp6QXNCcEJWS0hoTHRXbFQ3ZlZram1lM2hxbW5abXJOY1diT1dvV09VcTJCdVlmaW5VaXhrWlgwYldTTDlXQWdEQ3N2cFh3Ym42Nmt1X3M4dU5IeXgwVXk5NGFSUTlUVTB2OEtlUEJVUDhGaDhkQnY3cw?oc=5",
+   "source": "The Economic Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.97,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 03:59",
+   "others": [],
+   "ko": "지정학적 긴장으로 해저케이블 사업자들이 인도 해안선을 따라 새로운 육양 지점을 모색하고 있다."
+  },
+  {
+   "title": "Cross-Domain Reinforcement Learning Framework Improves Transmission Reliability in 6G Networks",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXhYYjN1Nk9fc3gtMTNpQm5fVFRvZkJBZ3VXd0NqelhJYXpwU1BMTW5UVk9acTh1U1dDM29WLTNzUFRNTnhYaDBreEY0Zkp5SllvNFRnd080ZDNybVhYRVBrVUI5ZnI4MTVzeGtpZGhnWnZILVNCdEpnMHdmcHJGamtrSEplQTd3Mkh5cHREdFJrOXJpbUR6dDZhV2NLNW1ZZXZwb2pGcy11RkVRTm80anhZVWlwb2NwLUtr?oc=5",
+   "source": "Bioengineer.org",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 1.8,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 23:43",
+   "others": [],
+   "ko": "6G 네트워크의 전송 신뢰성을 높이는 교차 도메인 강화학습 프레임워크가 소개됐다."
+  },
+  {
+   "title": "Market and regulatory evolution towards 6G and edge AI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVdGT1dHOWZJdElCWER1MGJyWFROQS1Pd0JWVXNaTmttSmdOeGlXOS1ReE9LamVDNFMxenlRZnpPYmpUWjBZVlhsM1ZWR29LNThNbWZ3UGhLS21ESG9yNjZZWVdQTzR5R3JDd05mZno0WXNxOXZ4Z2tpMS1QNlZsNUl4Sjl1ZHZEYWZ1emxPckw?oc=5",
+   "source": "CEPS",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 1.59,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 18:51",
+   "others": [],
+   "ko": "6G와 엣지 AI를 향한 시장 및 규제 변화를 다룬 분석이다."
+  },
+  {
+   "title": "5G-Advanced vs 6G: Standards, Availability and Phone Support",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRG8zRnBNcUpJZV83d3VlQnhhWUozbmpJU1REUkpWOUtVdkVRNnREZm5BQ3dHaEdlOFYyUlFNTGxXZFg4T1AtSUtSZjBDVVN4QkFaUkQwOE1EeWlDc0xmRkVaMUR1X2I3ZGpBWGpuOWZhWTI1LWdBZmVROVY2Z1U0aWh0SVhqYWtySGMxTg?oc=5",
+   "source": "Gizmo Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 16:11",
+   "others": [],
+   "ko": "5G-Advanced와 6G의 표준, 상용화 시점, 휴대폰 지원 현황을 비교했다."
+  },
+  {
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "source": "torrentfreak.com",
+   "summary": "Several book authors have filed an amended complaint accusing NVIDIA of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. The chip giant allegedly also shared pirated books with business partners, including Adobe. According to th…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 3.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 277,
+    "comments": 73
+   },
+   "hf": null,
+   "published": "11/30 01:24",
+   "others": [],
+   "ko": "저자들이 엔비디아가 해적판 도서를 BitTorrent로 배포하고 어도비 등 파트너와 공유했다고 주장하며 수정 소장을 제출했다. 섀도 라이브러리 출처가 문제로 지목됐다."
+  },
+  {
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "source": "ailately.com",
+   "summary": "Four federal cases since 2025 show the same route for banned Nvidia chips into China, while the agency that polices it runs on a fraction of the money.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 3.44,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 171,
+    "comments": 76
+   },
+   "hf": null,
+   "published": "11/30 03:28",
+   "others": [],
+   "ko": "연방 사건 4건에서 금수 대상인 엔비디아 칩과 서버 약 9억 7400만 달러어치가 중국으로 흘러간 경로가 확인됐다. 이를 단속하는 기관의 예산은 이에 비해 매우 적다."
+  },
+  {
+   "title": "Ro Khanna on what he plans to ask Nvidia’s Jensen Huang: Full interview",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZ4Si1JTWR4OVVEbzFTNG5NODN0VDllNnRXRnRCaW1DOXAtSzBmWGtHc1VuV0JvTjc4QVduNXNic3ZPd2ZnUGU2a0pNY2ZuVDlBWk8wWWIwaFJnTm1LQmtPRmhDSmVVc3RmZm1nS1Q0YUNvUUFZeTlmQ2tLQnhCamgwb29FNC1vTTZkRUh0SlhOU0pnUE16Ujd6WjBzaXpSaUVVY2JYQ1pxazNPVklTSDBqVWlSam8wYzlCTTNSMkczS1lMbVRr?oc=5",
+   "source": "NBC News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 3.35,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 00:58",
+   "others": [],
+   "ko": "로 카나 하원의원이 젠슨 황 엔비디아 CEO에게 던질 질문을 밝힌 전체 인터뷰다."
+  },
+  {
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on We…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 3.09,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:43",
+   "others": [
+    {
+     "source": "Newsweek",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWWRoNTVxRVEzV0VEM1cwMnNSbExlVXBYbnBNVU1Ud1JwTWtMUk1wbkdYbk94RzdLODhMUEU5ZFpuX0lYUlg1UHVsLTcxUlhtTW9QalRZelp1ZlRjWTFiaXVCRVo1VjRZY2lFYm9iTXVFWVZidjJreTc0TWd5a3E2d0JGOGhfVEtsRlNUT0FCSHU?oc=5"
+    }
+   ],
+   "ko": "젠슨 황 CEO가 이번 주 상·하원 청문회에 출석할 예정이다. 팀 테터 법률고문은 비공개 회의에서 질의를 받는다."
+  },
+  {
+   "title": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
+   "link": "https://www.etnews.com/20261130000005",
+   "source": "전자신문",
+   "summary": "인공지능(AI) 투자 수익성에 대한 우려로 삼성전자와 SK하이닉스에 집중 투자하는 상장지수펀드(ETF)가 이달 들어 큰 폭으로 밀린 가운데, 반도체 소재와 부품, 장비 업체를 담은 ETF도 비슷한 폭으로 떨어졌다. 삼성자산운용 FunETF에 따르면 국내주식형 AI 반도체 ETF 11개가 지난달 말보다 모두 하락했고, 이 중 6개는 20% 넘게 떨어졌다. 삼성전자와 SK하이닉스를 주로 담은 SOL AI반도체T…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.77,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:22",
+   "others": [],
+   "ko": "AI 수익성 우려로 삼성전자와 SK하이닉스 중심 AI 반도체 ETF가 이달 큰 폭으로 하락했다. 소재·부품·장비 ETF도 비슷한 폭으로 떨어졌다."
+  },
+  {
+   "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
+   "link": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+   "source": "Tom's Hardware",
+   "summary": "Intel's most powerful gaming CPU, the Core i9-14900K, is down to its lowest price ever of $359.99 on Amazon . That beats its previous all-time low by about $40, and it's nearly $100 off the \"typical price\" on Amazon, which is cal…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 04:00",
+   "others": [],
+   "ko": "인텔 최상위 게이밍 CPU Core i9-14900K가 아마존에서 최저가 359.99달러를 기록했다. 이전 최저가보다 약 40달러 낮다."
+  },
+  {
+   "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
+   "link": "https://zdnet.co.kr/view/?no=20261129232733",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]SK하이닉스가 지난 23일(현지시간) 특허관리전문기업(NPE) '모노리식3D'의 미국 특허 2건을 상대로 미국 특허청에 결정계 재심사(EPR)를 추가 청구했다. 결정계 재심사는 선행기술 등을 근거로 특허 청구항의 특허성을 다시 심사하는 절차다.이번에 SK하이닉스가 재심사를 청구한 모노리식3D 특허 2건은 '연결경로를 갖는 3차원 반도체 소자 및 구조'(등록번호 12,362,330), '금속층을…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.5,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 23:52",
+   "others": [],
+   "ko": "SK하이닉스가 모노리식3D의 미국 특허 2건에 대해 결정계 재심사를 추가로 청구했다. ITC 쟁점 특허 12건 전체에 재심사를 요구한 것이다."
+  },
+  {
+   "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+   "link": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+   "source": "Tom's Hardware",
+   "summary": "Bilibili user 51972 discovered an issue causing performance drops brought on by the Gigabyte Control Center (GCC) app. Uniko’s Hardware shared the story on X , where the tech creator investigated a gaming PC that was apparently s…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.42,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 22:00",
+   "others": [],
+   "ko": "중국 Bilibili 크리에이터가 기가바이트 GPU의 RGB 효과가 게임 성능 저하를 일으킨다는 것을 입증했다. 원인은 Gigabyte Control Center 앱으로 지목됐다."
+  },
+  {
+   "title": "AI data centers are moving into downtown skyscrapers",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+   "source": "Tom's Hardware",
+   "summary": "Data centers are often envisioned as wide, sprawling complexes located in suburban or rural sites where land is cheaper and there are fewer people. But The New York Times says that some developers are looking towards vertical dev…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 2.42,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 21:50",
+   "others": [],
+   "ko": "일부 개발사가 교외 대신 도심 고층 빌딩으로 AI 데이터센터를 옮기고 있다고 NYT가 보도했다."
+  },
+  {
+   "title": "[인터뷰] \"미 정쟁 소재 된 젠슨 황\"…김광석 교수가 짚은 세 가지 쟁점",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OM25qM2dlUnlfSVJpT1RLMWx1amxaWUlPRzQxUUdMS0Z3Q19qVTJuXzBOdmd2WC1EN09lb1N6X05QY3lHWXQ3SFMyU3U1X2VyLXc?oc=5",
+   "source": "JTBC",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.92,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 14:43",
+   "others": [],
+   "ko": "젠슨 황을 둘러싼 미국 정치 쟁점을 김광석 교수가 짚는 인터뷰이다."
+  },
+  {
+   "title": "“신뢰도 제로”... 젠슨 황, 상원 청문회 앞두고 ‘복귀해도 면죄부 없다’ 맹공",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kaHhqbi1DRlV6VTRJRElIWm1iWmV1SmhzTWhwNU1pT0htam4waUxkZ1V5VTI5eHhYeWpCMGl0STVzbmRmQk9yRVJkdDVlSG50Sjhyd3pfZzNtdw?oc=5",
+   "source": "Radio Seoul",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.32,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 05:05",
+   "others": [
+    {
+     "source": "Bitcoin News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXQybl9jeVlsQzJGeVdZdml4cXhHaFVxblQ2ak5kZTlQNW1BTFRNaHNUYS1CRTk3RjUyVmpZcDhKekhTNmoxZ20ydE9Ob3IycWY1MXVBS3lhamVERjFCWUpjb0VpUlZQLXUwOW13TDRjNWZjZlBOUmpYTDZObVNNY3RJTERLcUFXaTlmWTRYZ3ZrQnM2YmVqOHZWdU1OOTEwNDlpT2M1SQ?oc=5"
+    }
+   ],
+   "ko": "상원 청문회를 앞두고 한 측이 젠슨 황의 복귀에도 면죄부는 없다며 신뢰도 제로라고 비판했다."
+  },
+  {
+   "title": "“이란, 미군 공격에 스타링크 이용…머스크 격노” -WP",
+   "link": "https://www.etnews.com/20261129000037",
+   "source": "전자신문",
+   "summary": "이란이 미국과 이스라엘의 공습 이후 미군을 공격하는 데 일론 머스크가 이끄는 미국 우주기업 스페이스X의 위성 인터넷 서비스 '스타링크'를 이용했다는 보도가 나왔다. 28일(현지시각) 로이터통신에 따르면 미국 워싱턴포스트(WP)는 복수의 소식통을 인용해 이란군이 미군을 공격하는 과정에서 스타링크를 이용했다고 보도했다. 스페이스X 내부 논의에 정통한 소식통 2명은 머스크 최고경영자(CEO)가 스타링크의 무단 사…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 16:30",
+   "others": [],
+   "ko": "워싱턴포스트는 이란군이 미군 공격에 스타링크를 이용했고 머스크 CEO가 무단 사용에 격노했다고 보도했다. 스페이스X는 이를 부인했다."
+  },
+  {
+   "title": "[뉴욕증시 주간전망] 젠슨 황 청문회부터 오픈AI 상장 딜레마까지…고용·소비 향방 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSk02UHJyUTV3S001aTg2NFVhUWotem9Jd1ViNXhXRFdtSGhWSk1VRGw0LTRvanlqNnBiUGhEN01iWnBSN3hRUU1Lem84NW5yQldHaXRnYkk2Nk1CeWhPX0V5dU9CeE1hZlBSdHUza3RFczVMT18yRDhVR2lqNlhKclhVVHluc3Rh?oc=5",
+   "source": "글로벌이코노믹",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.1,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:56",
+   "others": [],
+   "ko": "뉴욕증시 주간 전망으로, 젠슨 황 청문회와 오픈AI 상장 딜레마가 주요 변수로 꼽혔다. 고용과 소비 지표도 주목된다."
+  },
+  {
+   "title": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NWI3X1FKZVc4al9IeThMN3BZR0pkR1g3aXZMUWpQRFpOV19zZTBUbzJiWDdoUFpmOVRRdXI2clNwY0VjNE9vUjh2bFp6UWg3OExIc3BuWFdFTEdLWFNQNlJVejdMSUpLOERKcVE4bUhBZG5f0gF0QVVfeXFMTUNFZ3VBcXJNNG0xUmhFUmhxZHA1UnUwMC01d1JwbWVQNTBZMXMtTk1lLWd1T2tGc09ITGY5RnRkTjVGZUFYUFVuN3hLNjV3N0RaemhIN0dwWjRKa0FWbUlQRE1nVFFqeG9tNmJDQkY2ZXNKUW0?oc=5",
+   "source": "MBC 뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.08,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:36",
+   "others": [],
+   "ko": "젠슨 황 관련 의회 청문회가 연이어 예정돼 있으며, 앨리스 황에 대한 관심도 높다."
+  },
+  {
+   "title": "백악관 NEC 위원장 “AI칩 수출 통제 강화해야”…공화당도 “젠슨 황 신뢰 잃어”",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5WG5yMWFyTF9teTM0aldRWk80SnpKYTh4QURpV2RFdXJFRVk0STlKbXlDNDk0c05WX1pySHlZdG8tLV9wLTgtOVBDemUxam5JLXZ5cjNRUkJsNDVZQ2tMZmw1TEMwbUE5cjdWSTA4aVJCWWPSAWZBVV95cUxOVnhjT1J4R2dva21PRllzUktGd051TnUyWm5RTkhBUmpnLXhrMU1udVlfV3JMaGMtZDZOdGlCTWhRSHlKcXpFSmtiZkI3QW50dm5xZTllXzdfWGp3TGc4b1hRUW1KY1E?oc=5",
+   "source": "동아일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.08,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:38",
+   "others": [],
+   "ko": "백악관 NEC 위원장은 AI칩 수출 통제를 강화해야 한다고 주장했고, 공화당 일부도 젠슨 황에 대한 신뢰를 잃었다고 밝혔다."
+  },
+  {
+   "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HMlBZSHVYZGRBd3pRRUJKSWxRV3Q3RFRuMUp6RlFSanZTUHgxZGdEM2JHYzBqYXREMXVPdjI0YkxPZEsyZGk2d0toNWQxRnJHdktuMUZLSENPNWFQOGIteHgzMFFkeElXaHc?oc=5",
+   "source": "AI타임스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 2.05,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 05:51",
+   "others": [],
+   "ko": "젠슨 황 복귀에도 증시가 출렁이는 가운데 조희대 탄핵 논란도 함께 다뤄졌다."
+  },
+  {
+   "title": "돌아온 젠슨 황, 미 상원 의회로 … AI 운명 가를 청문회 열린다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBob1pYZ0ZTMEdFaDltTTVvd2d0UmpRM3BiUm1oTXdUT0E3ZnhyVUJkYU1vQUtwQS1oNzJWOWdvUWZLSC1qNDJJVWZ1dHpBTnNmc1E?oc=5",
+   "source": "매일경제",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 2.02,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 05:00",
+   "others": [],
+   "ko": "젠슨 황이 미 상원에 출석해 AI 향방을 가를 청문회가 열린다는 소식이다."
+  },
+  {
+   "title": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWFFOFZxS21TdXdaWi1pcGR2Y19nVWIyaFJRSHJURkFKSEx0SnRpTnNwYko3QXoyM0hWS1JZZTVPNUlRcXZzVTN5UG5LQW9MUXVHdEFyZUxadGNqbENtZ3FYaXE3eW5Hbm1LSXpKN3pLYVFnM3pPSzJuWlhSanlLQ2lUTFZjMFI2dlN5XzRkQVFEZ0NvLTZaaDRwa2ZENWc3enhj?oc=5",
+   "source": "Benzinga",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.76,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 01:15",
+   "others": [
+    {
+     "source": "The Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXcweDVveDJBZ1pFbmZMbW9aTVBObWtGekVNU2NkN2prNFRhV2hKTVZxZkkwNS1WWnBUa1I2VGJlVWtsTXFUYXZBX2wzWlBlZ1dvRW82ck9sU0ZxLTI4YW1kWHhpeGVUOWRKY0gyQ0Q5MU1jU0dTQzlFRWVGTjQwUmRTelBCRGwxSDZtZGwxSXpPVk9VcWQtbDJyeG9CZGpOOFc4ZnNFXzEtSllIME8zRDU1SGhySTEtYXNn?oc=5"
+    },
+    {
+     "source": "India Today",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVh1bk45dXEzNkwyZjliX1VWbWRNaHVoYzVsYzVxVVdhLWJ4MnFrb3BJemhYczMyR2hCR0wxT0NIeWt3aXNvNlo3UkFOWUJYSWprei1CMUFfUXE1LXMyMFhYQXNtVlZrWE5BSzFNQXhjSDVmNWE5MDB3NEM1Um1WckRmZUlsb2Foa0dTeUxkakZKUDZFbVpzTTE1dUg0bFpLR0N3elBPbUFjNWQ5YnRydk1VQ3NUR0pUZ2dVTEFIX1loZlUxVEdhWnkzNjBtTm1XQ0NyZ0dFWdIB3AFBVV95cUxNUXZsRm9QcnZ2MlNDTTFaZmYzZlltazRUeUp6M0xUQmNBcjNwbWJqSThyV3VMOFRKRjRfUDhXRFhKNHBuVnIxMS1SX0tEOWtCd011OFZJQVJvMTViRFJTaFlUUGVEbU5kenF3WG9MQkFtZllTMG4yT1l5dVduWVZKenpXM1FDSTMzT1pwY1NOaEtKb2hyeHhhZG5JTVBPVE9ZQ2RFbkpJSEJubHRieG9wYkRPb3VGa2lYZGl5WHJxUU1xSE8wczhNMW9rOEIwcmVxTU9INldST19FdENK?oc=5"
+    },
+    {
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWG10YlhoU1p5TkhBdmUtTmhIS29sVllJeFZnQVAwSmFyN0pKZ2ZlVExZRThOWFNEMFAyOEp1ZjhvWFBvcktJZXJzbk93VVNtYjllSDlKR1BUVThYVEN5RUh5elV6aHcxeXhYQnl6Ym5oUzNVcU9EMFFzUmdjX184WVB2WmhOaUVjT2xVTEgzOWg0T1hxYk9iSGI2cmEyaXptcFBkSktzVWpiZDZIbV96MFRqbXZQUQ?oc=5"
+    }
+   ],
+   "ko": "삼성이 CES에서 휴머노이드 로봇을 공개할 예정이며, 테슬라와 보스턴 다이내믹스의 새로운 경쟁자로 떠올랐다."
+  },
+  {
+   "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+   "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+   "source": "TechCrunch",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.6,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 02:06",
+   "others": [],
+   "ko": "Uber와 Nuro가 Waymo의 영역인 자율주행 로보택시 시장에 진출한다는 소식이다."
+  },
+  {
+   "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+   "link": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+   "source": "Tom's Hardware",
+   "summary": "Chinese robotics engineers have developed a fireproof robotic dog , reports the country's Science and Technology Daily . The knee-high silver-grey quadruped was successfully demonstrated in fires raging at up to 1,832 degrees Fah…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.4,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 21:30",
+   "others": [],
+   "ko": "중국 연구진이 개발한 방화 로봇개가 최대 1832화씨 화재 시험을 견뎌냈다고 보도됐다."
+  },
+  {
+   "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+   "link": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+   "source": "constructionenquirer.com",
+   "summary": "Cargo drones replace cranes for factory roof revamp",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.36,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 45,
+    "comments": 14
+   },
+   "hf": null,
+   "published": "11/29 22:58",
+   "others": [],
+   "ko": "중량 드론이 태양광 패널 55톤을 현장에 운반해, 공장 지붕 개보수에서 크레인을 대체하고 있다."
+  },
+  {
+   "title": "로봇에 숙련공 '손끝 감각'…엡손, 크리스탈 압전 포스센서로 정밀 공정 공략",
+   "link": "https://www.etnews.com/20261127000256",
+   "source": "전자신문",
+   "summary": "엡손이 독자 크리스탈 압전 기술을 적용한 로봇용 포스센서를 앞세워 숙련도가 필요한 정밀 공정으로 자동화 영역을 넓히고 있다. 접촉 과정에서 생기는 미세한 힘의 변화를 데이터로 읽어 로봇 동작에 반영하는 방식이다. 시각 정보에 더해 힘·압력 같은 물리 정보를 다루는 피지컬 AI가 제조 분야 핵심 흐름으로 떠오르면서 관련 센싱·제어 기술의 중요성도 커지고 있다. 포스센서는 로봇이 작업물과 접촉할 때 발생하는 힘…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.17,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 16:00",
+   "others": [],
+   "ko": "엡손이 크리스탈 압전 기술 기반 로봇 포스센서로 숙련공의 정밀 작업 감각을 구현하며 제조 자동화 영역을 넓히고 있다."
+  },
+  {
+   "title": "[스마트건설 혁신기업] 아이티원, AI·로봇 결합",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pbmJZRGlnT3JlaXZJdEloMEJQT0Nya0ZPalpkREpTY3RKdS1Zb3lYUE9EblRKWFg4SU5ELTU3aEkzZVpmQ3dXTzZlVUNqMTdXckppLUVTdWZtMFFpU25INUJ4VFItdw?oc=5",
+   "source": "국토교통신문",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.1,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/30 06:58",
+   "others": [],
+   "ko": "아이티원이 AI와 로봇을 결합한 스마트건설 기술을 소개받았다."
+  },
+  {
+   "title": "[지방시대 新성장엔진]〈4〉성장률 전국 절반 못 미친 전북…수소·로봇·바이오에 지원 집중",
+   "link": "https://www.etnews.com/20261129000006",
+   "source": "전자신문",
+   "summary": "전북의 2015~2024년 연평균 실질 성장률은 1.2%로 전국 평균 2.5%의 절반에도 못 미친다. 지역 공급망에서 고립된 제조업과 청년 유출이 맞물리면서 저성장이 반복됐다. 지난해 20대 순유출은 5439명(순유출률 -3.1%)이고, 10~30대로 넓히면 6665명이 고향을 떠났다. 2017년 7월 현대중공업 군산조선소 가동이 중단되고 2018년 한국GM 군산공장이 폐쇄되면서 군산국가산단 제조업 기반이…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.09,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 14:00",
+   "others": [],
+   "ko": "전북의 2015~2024년 연평균 성장률은 1.2%로 전국 평균의 절반에 못 미쳤다. 수소, 로봇, 바이오에 지원을 집중하는 전략이 소개됐다."
+  },
+  {
+   "title": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
+   "link": "https://zdnet.co.kr/view/?no=20261129012127",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]최근 자동차 기업들이 공장에 휴머노이드 도입을 잇따라 추진하는 가운데, 볼보도 휴머노이드 도입에 착수했다.최근 볼보는 벨기에 겐트 공장에 스위스 기업 헥사곤의 휴머노이드 ‘AEON’을 도입해 검증하고 있다고 밝혔다. 반복적이고 어려운 작업을 지원하게 한다는 계획이다. 내년 시범 운영을 시작해 중반부터 실제 생산 현장에 로봇을 투입하는 것이 목표다.볼보는 고정된 형태의 자동화 장비가 오랫동안 자…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.08,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "11/29 13:48",
+   "others": [],
+   "ko": "볼보가 벨기에 겐트 공장에 헥사곤의 휴머노이드 AEON을 도입해 검증 중이며, 내년 시범 운영을 거쳐 생산 투입을 목표로 한다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [],
+  "AI": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "통신·전송": [
+   0,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "반도체·아키텍처": [
+   3,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "빅테크 리더": [
+   24,
+   25,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "로보틱스": [
+   0,
+   1,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ }
+}
