@@ -1,0 +1,1395 @@
+{
+ "stories": [
+  {
+   "title": "Rep. Ro Khanna says Jensen Huang told lawmakers during his 12-hour Tuesday testimony that JD Vance called Nvidia's board to convince them to reinstate Huang",
+   "link": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+   "source": "Axios",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 8.26,
+   "outlets": 12,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 03:42",
+   "others": [
+    {
+     "source": "Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzREVFAyVUtiSEtZYzI2anNPTTN4ZzF0bnY3ejVZZEhoWE9uMUNROGMyVGhzV3pfbm1SUS0tZXhIUktMZ2V5MmpLVTBabkhNa2dBaDZUYjd5VHp1aDZCZzQtWHJKZldZWW9IOWZDa3E2Qjk2UG5mUVJwaXFUcFlJRTN1TUlNaVVEVkxnZXgtWF9SN296d0ZhRWZST214SjMwMWVkbXRn0gGrAUFVX3lxTFBycDJoLXc2cjAtR0dXbFJzc0UxYWt0QUhMekc4R1IxQXpxRlFHbVdKY3RiemRWN2Zpb1dsZWVxMHZYRWd6Z0UySWc5eFN5MkVDQzZfVzBFUjZ4UjVTdWRRT2pGRFV5ZF9vc3RfQUtpX1lYX25mcHQtN21KTWc2LWZtRmZqY3Axa2xTM0otSFk3RUFLOXk1dkRlbGxELUZFSEpxSFJJa2tiWHdNcw?oc=5"
+    },
+    {
+     "source": "AP News",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
+    },
+    {
+     "source": "Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaHZkYkZWcUhNb2lIN0lxV3hSa2NGZFdKeGZTMV9tZWxFcnBOS3Z5eWpvdkxTSVFuV1FIaHhjOEk3OEZmSDdmYS14RzJtWlFjYlFvWHVMT2Z6Q2l0RUNiem5rVmxjQ0d5MEFKVVJwdHBSYkgtTHJ6ZmhlZ1FBVElrZEF1d1JPSmN5VEpmX3ppeHplYlo5S3Q1TXJBTnZKRHdvRjE2TDVPMmM4S3JPOUt4ajEyRjd3YXVxTVpFMl9YOFhNM2pCLUkzVTc3eXY2elBk?oc=5"
+    },
+    {
+     "source": "KREM",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjBCVVlDMzcwSmZmSnpwbzlLM1lhTFFnZVpQVFlRcGhESEhxNi01Y0E4ZkZQNU1FYTJLMWtVZXFwWXJwaUk0Z1B3c0NRT0d2RFBZT3Bjb2NrYUozMzdBYjFneG1MenctWjJvTzNRTXdiLS0tU2RXV0lyWjhYVGdTTE9lVnZhOWpDNVZBd3p6WUZmSE9PckZ5ZGhxYWNNTHZMRVJPU253N29ocFlUOXRGMTdDRE1sZzdvRzk1eFRUYWJINkJUMElSM0tOZ010aVVFX2gwd0hMRU9jTUxuRTVoUVZtZmRxZ0FId3c5eEFzbEF1LVZnSENGbm5Jbw?oc=5"
+    },
+    {
+     "source": "WHAS11",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYjJQeU5FLXVkd2lGdjBnbGlZaHFvZXNsMGc2TTJSc3dHc1Q3QzZEdzVzZG5VbXc3YVZRSkhQVmdldDZRbDBqRzFUNjRieVNrcGQyWGxWSUFmbExVdExXb0FPN2ZsOXhsQldFa2VRREREWHNEQ3V5d1JOTVpjX2VKXzROdE5ISVdWdGNQY2ZQbnk1V0Q2Q2tqd2dZZFE5WjRtV3k3WmJtTGlhbHlSZ2Fsc2MwVkxqSkJBYXM5UmpLVWN3Vk1HNFF4djBWMTdpQlNETV84cjJoczBLbjNTeHlUYTd2M0pNTDI5bk4wRUhvcmZ3QjA?oc=5"
+    }
+   ],
+   "ko": "Ro Khanna 의원은 젠슨 황이 화요일 12시간 청문회에서 JD Vance가 엔비디아 이사회에 전화해 황의 복귀를 설득했다고 증언했다고 밝혔다."
+  },
+  {
+   "title": "Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app",
+   "link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+   "source": "New York Times",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 8.25,
+   "outlets": 13,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 05:47",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    },
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+    },
+    {
+     "source": "InsideEVs",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcXpWcTRSbVEtd1U2cHdWbXhLVFBvZThoRzBpcWNWVmdPb2dETVRJWDNLSjFERUxsQmtjN1NGNTlyODh6T2Y5MDc0N095Zm50MlVHanE0NzlweGlXLTBvcnZIa3lnZXVQY2luSkpvWWZLWTBrNDZueWVMaTZ0WUFYOExRVTFFSmhWS1hN?oc=5"
+    },
+    {
+     "source": "Forbes",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUs0RWI2VEtoak1UekIzZmpEcFlNS2kwSjZGR0VObU9nY3pOeXJsY3hoN0ZyTEpjTGVOdUZLSTYwb0VReHdQZ3BJdGNCUGNWYXBWaHZMemZscnNqd25JbkZGZlNXQTVTT3o0WEVScTI5VkJZNVA5WVJHdE45eFFZUkNObGxWLVprWVJQRmpyejI3NUY2S2VGN0EwU01pUDgwb2ZWZzJKMk1adw?oc=5"
+    },
+    {
+     "source": "Electrek",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzI4bnFOX3JoeVV4bGEwbmh0UHI3MTB2aDJvT0prS2hLVmpRWjl6cjFPZFdfQUVjUDltbHdid1RZbThOYzJ6eWVKOUxhN3hRZUJMMktHRWdON21HWHBkN3NLSlRYWENBNlZMcm9RNnVGTEQ0SmdhWkNIc1RJdjE3Mw?oc=5"
+    }
+   ],
+   "ko": "Uber와 현대차 소유 Motional이 라스베이거스에서 완全 무인 상업 택시 서비스를 출시했으며, 아이오닉 5 전기차를 Uber 앱으로 호출할 수 있다."
+  },
+  {
+   "title": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington, DC; he had been absent on GTC's first day as he testified on Capitol Hill",
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "source": "CNBC",
+   "summary": "Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington D.C. on Wednesday.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 8.17,
+   "outlets": 9,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 03:47",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo"
+    },
+    {
+     "source": "1A | Speak Freely",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NWlJQcUhhZWt2RlU5Z0RCMm1iUGRZckc0UXZLWWdGZ21PcTgybVFscHBFUHVtZDNGNGxtbFFybUotdGtxVG91aVlFNzRDclo1YjJxX1hHTTV5MkN3N2FEaURSYVE2YkJBOEtUN1hwN1VSc291ck9CSw?oc=5"
+    },
+    {
+     "source": "The Detroit News",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkRXT1NZOGRVXy1aaXFhTlpTY0U1OFA2VkxKTUxheF80TzJaeUpxcWxJMWJTTFpKT1N3YnZERTJEaTFFbHVaQXE3SVJRenVaVGg5QndQa2VJSi02QWtlNkRhdVliQ1lhTXg2eDZIeFd2d3NRYVBsdmFPcGFNWUVHZ3gxZ2RmaUw0ZENMOG9sVkRTbHhiUndUTUVaTEJ6ajN3V29WZzhnajB6TEwxTWw1cHIwdDlwbG5J?oc=5"
+    },
+    {
+     "source": "AP News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84TzN2QmZtdmJvU1RnQXdHVlBtM05aOHNIY0F6LTdtU214c2doOTFlYTRKZ3Y1S2lWOGVZRjlQdllEYWMtUWJjc2E5cm1lSHlxRXhUblRtamcxUDJxOWxpb0pJbDk4b1VSQXc?oc=5"
+    }
+   ],
+   "ko": "젠슨 황 엔비디아 CEO가 의회 증언으로 첫날 불참했던 워싱턴 DC의 GTC 컨퍼런스에 깜짝 등장했다."
+  },
+  {
+   "title": "US House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+   "source": "Bloomberg",
+   "summary": "The House Select Committee on China and the Senate Banking Committee have both called on Nvidia CEO Jensen Huang , demanding answers about national security threats and export controls. The first hearing concluded yesterday, with…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 7.97,
+   "outlets": 5,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 01:23",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+    },
+    {
+     "source": "PBS",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGs5WU1sTmc4dlA5NUg4SXRxakNYbEVWNndubjZER2oxODlSR1BSTWVSVFpYMjJwTFpmUjJWZnVwZ0E2VWZEMFZFamVOajNSWEM0bF9EV0lodFc1N1FPNUpkRnotdzVoeUlCdkI5a2M0eGdWdVI3b1ltd09lN1dreDN0eEFwbTZlZVNyeVhHMVVqVHhOSzBWcks4R3dUM2NmY3FTR2wxUldmSHVqemt0NTJMeXQtUFlqd0ZkYjNB0gHDAUFVX3lxTFBxcVM3ZldVdjR5RHZGalJDd29EMWdUTnhvZFN6VHRsVHZkcHRRM3hGTm5WN1RRUU1aa1RsWUh6eHZhb0RESkpXbU96cENTM3hSTjFpbGVyZERnMk1iUzZGdlFTODlXaVJBOV95azJRcE1lM3prMmhkT0prWlVFb0VpMDl4Tm5wOFdGMjRlSDdsLUg0eWdoNEx5VVhhT0M2SEhXT3REUXA0a2l2TGpyaWRuOUxpcHhNWWdwWGFBdkRJRXAxMA?oc=5"
+    },
+    {
+     "source": "Baltimore Sun",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDhsUEVBU1Q2LVJWRU0yWGZETV9OenU2VVFrTEg3VmRFOGZMOVllbXhGRWZINGVQY1pJR3NURFF1TzhiUkh2clRUTW1HeWpsS0Q4VUpNZVZnbk1XTnFLdmpZbnA0cUh4YXhfT2tzZlNSS2NpQlFQSEE1RVA3UHdVSkc1bkx5OUEwbTRkaENWamJXZnlqbWJMeHZ6S3Z1eWhscUg3dGtTTTdGV2h5UUZGZ3hjOGJ2aWt4?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUF4TkNIVVlZbHZCdFVWQ09mNHYzZGVvT01Gel9taHktTU5jSnZYUUx0elFVZzc1S1ZjaWRWMUlnVkZqVTZFb25sSm5BbkVMYUtId21SdkVxTTdNQzA1WjBFSDI0VUUtX0ZFVTQ1X1lSdi1BYmpHMnp2c2Y2cEU3Y1haNktFNjZ3c1l0VW5Jd01iZHRkcTQtRlVHUHZmWm43RFVjV0pvMDU5NnU4MW1RTEV0RDhXZWR4QjN1RzBQMHRPX1RsdDQzRV9VTlY0S0dEc3RSMEJuS011QdIB3wFBVV95cUxOVHRoNFZjZTg5MlFlSlBlWVJwVTVRd3BaWEs3amxhYWt0VFh2UjFIWHdPdWFsVDZXN1FuYVVXMHZKdDNVek0tWUVWaWN3dVdDWVo5dzVFZ01jQUVzZ2loazVfS2s2SzdwcXRKWU1yNTh4UGZFcUF2UkpCSlFBNGxnM3FfVUJTMS1GVlBCYmlGN3lHSkxoOV84UG1LMHJuQldnekpobmc4TGpWbExMVnF6bVZOaF9jQWV2ZkY5TFozb3pVczJ0T0RKSkxwWkVnbU5sSHltYkxMVnVxb2FBOGVR?oc=5"
+    }
+   ],
+   "ko": "Greg Meeks 하원의원은 젠슨 황이 의회 선서 증언에서 일부 엔비디아 AI 칩이 중국으로 전용됐다고 인정했다고 밝혔으며, 이는 기존 부인과 배치된다."
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "link": "https://arxiv.org/abs/2612.02442",
+   "source": "arXiv",
+   "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian 외",
+   "accepted": "",
+   "org": "Microsoft Research",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.85,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 139,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "Freehand는 셸, 메모리, 미터를 제공하고 사전 설정 결정을 최소화한 범용 에이전트 하네스가 여러 도메인과 최신 모델에서 기존 하네스를 앞선다고 제시한다."
+  },
+  {
+   "title": "US House lawmakers say they were unsatisfied with Jensen Huang's answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment",
+   "link": "https://www.washingtonsun.com/congress/house-lawmakers-unsatisfied-jensen-huangs-interview",
+   "source": "The Washington Sun",
+   "summary": "Nvidia CEO Jensen Huang claimed to not recall details about the Singapore company at the center of chip-smuggling concerns, lawmakers said.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 7.5,
+   "outlets": 6,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 23:50",
+   "others": [
+    {
+     "source": "LiveNOW from FOX",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHYwaGxERHp3TWxabmVIZlZnR3UyOUZTaWFhSFZCVFhBZElTU3VXTmhvRkFKRjhwWXZUV3JJTVhVVTVuVFJCVnFPX1dpdmtMdmZGME9LcFVJeHVMR1FpamVDanliZW5DVWdnU3lUWjE5MFpFMHZiYzdtYU13d3BodDJIRV9QQXF2R0RhZTExdFVoaHd6enBpUGtZZ2tVSVhSUWVuenBPME9tR2FFYTBR?oc=5"
+    },
+    {
+     "source": "Technology Org",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2F4S1k5QWdmeGRaUzA0TWM4bUJmOWxZbTlxSTl3SzlVV1NWUHg5enNfZy1sZnVsX1E0ZDVMRWVEa2EyZjh2aVhzajhVeW9BRHpIT0REZjRpNTdpUDB2c3ByS3hNOG1SNWlGQy1KQlNZT28yZ3pMMlZyZmZ0U0NXbGllaXpUa0VvS1FqcHlGMlUxM1RkcTBqeE1Nc1A2RldnWkE?oc=5"
+    },
+    {
+     "source": "FOX 10 Phoenix",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VkSi15a1VfQTVCWWhvRWtFUkw1eDFwZS1zY1dKalBvUkhMMFB4bVhuZUZibzVFU3ZhUzZ3Rl82UUx5UTRkMTFLaVZrUUdoWnQwRUVTTVBtbEIxSEVtcnBSSlY5WHZKc2hrQ1l6V19zV0xEMU0xdUVhZEV3dmlRNFJKSm01ZUQ1NGNieUVJQlVUVkZoRnQ5Y2JUZ3lWdFBrdkpFT0pOck5DUFhfTGNEalp3?oc=5"
+    },
+    {
+     "source": "Democracy Now!",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTVMUklTRjBzY2tNUFJYU2R5MG10Sy1vS3RuUlFhSmlWWER4NzBONVFDaHlJT193NFNmY2gzSy1qSEp2MjJGN1RFVjN5OG95SDZDU2ZPSWItTkpZNUxTVGs5aTdFT2daTmhvMTNTZHJuZ1lORjhsbTlpeVROZEVMQkhpZlhQX1ZmWE85TTFvTG40eVl2bmxNWTJGMVNTU2RWZjRhRzVBM3N5MUdxdTBoWHY5OHhFOE8xX1VZZDlWVjczd2M?oc=5"
+    },
+    {
+     "source": "Modern Ghana",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNFNKWVRBR1BOX1JVZ3hJS3hlQWtoZmVQLXdxeEtjWEs4Y1YtbWJUcC02R3dqMV9hakQwNmwzSzJjRDBPWGdyOGlfYno5VElseGFWNFI0b0YwTjJUdG9V0gFcQVVfeXFMTVE4Z1BzcWp2akZmNHdob0V3eGNyanRUSHA5R1pGZEtTMm8tcU5wTlpTdDRKdXR0Wm9IOGM2MHBKZjVJZEV5SHRYQUU3dDltU2s5NDN6b2g2bkxIOGI?oc=5"
+    }
+   ],
+   "ko": "하원 의원들은 11시간 넘는 선서 신문에서 젠슨 황의 답변에 불만족을 표했으며, 황은 수정헌법 제5조를 원용하지 않았다고 전했다."
+  },
+  {
+   "title": "US lawmakers: Jensen Huang said Alice Huang had “unmonitored access to his devices in China” on at least one occasion and he failed to answer basic questions",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 7.35,
+   "outlets": 6,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 20:05",
+   "others": [
+    {
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVNmTTY4Q3NIbk5mVFFuV2FMQlg3N2ZNaHlEMG40X1RBTUQtNTVVMklHZkpRR2Z5SGxSLXQ0SmVjTkw2SEhPWXdVc0NBZ2xrcHJ1a0IyYnBiek5yWjZieWc0RmZYR1hVelVkbklwa1BDZHRBQzg0YzQ0ajVoUnZBN18wSmFnOTdhQTFFdGNHUkhLa00wbldjQWt4ZGhBNkxGQmwyMVJxXzFoWEVFdjdYOVJ3?oc=5"
+    },
+    {
+     "source": "Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3Q5UTgtS3diekRDRl9zWm80bWRlUHN3UXd5T0RFbjRDX0trNFZQdGsxZGhuNjBxUzZ2WGl2WkJsUXVqNHpqbzZmOUw2cEFaSWdtazlWSVhUMUpmM1ZJLVN0M1E2bDFIeUgyenFBN1NDSlIxWkl1SndsekxqbkJ5Y3ZLRHg0RWIzMWctLTBaZUVqd240dXc1dE5fUmlpN1YyUFHSAacBQVVfeXFMTnJpQWNBeUV5NDYtcnZIdk1maTlJUzZodF9JMEVudTBDMFMwcnVhRjRLQ3VTMmFJODhoZGk5MzNTcE44RlJMZkxvZFdDcURBOTNpX2VvNUVfdk1JaUc2R3NVQTdUMnQ0OUxzek90ZGNxdUF4ZXpyQWNIcEhFLXozaDd6VndjY3F6WHhPQVVxMFFUVlJUYWhhQ3lBUEJUdDM0SzRBMy0yX1U?oc=5"
+    },
+    {
+     "source": "DW.com",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEdKdTFSYlVjNW9JQXc2cEV0QXRveklmOTNvcTM2d2o3WC1JU2NxS0JXZEd4eHUxZFA0WUhoYVc2WllXXzVzQzN5OGFGZF84UXJ4MXNUclRTLWZfc21LYkhjNkxTaVNyNkJvRTdlRVdmMWZKdmJFNXF6R3hKb1pNNC1jeHl4a0E4UmxEaTRURDE2cThDbWRpaUtudF9nQdIBngFBVV95cUxPRWxoNU54YldyamJMbloyU3hwN2RObHpPcVJ2VFlEbU1TRVlhS1plNGo3WEZZeEMwR2k5bE0wZzgyelVkdW9iUGJKSEhFRi1CUjRXaWp1UWptV0M5M2RzV1lzUWFycGx3U3RYcGZleDY5VFpLVFhIZFhFWlNnQ2dxb1NMcm1OZ0NTR1IwTjBaV01UQTFKeXlJWG5MZWd6dw?oc=5"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JbHlZNWxMMEZZdGZaU2NfSUk2M09VMFNTX0JOSEZBYXdSeHVDVnZYTE5tWmhYX3IzeFp4dnk0Qk85SjNVWG1LbHgyMVdkQmhXd0JRcXg1N0ZNM0tnTVk4?oc=5"
+    },
+    {
+     "source": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdHZ5MG1fWGszcmtBWUNxNEFCRVJlaGZHWlF5SDduOEFfQktxRGlGTHd4LUtUT2NnRkh0b09tN2xPMURfQUUtd2RRV3laN3pqREpuZkZOaElOV256aFE1RWR2ZkZ6ZEpLT1JKZkNuR21DcXdTS2NleHlRMDdEQThpWXZvZUkxc0M2bGVfVVExOTFPTWRRTGliVjdnVV9OSXlwbFpvTGlxTjZCXzc4UVlVSkt2cFAwTGpwRHVqUlgyOWN6cVliVDRuS0ZIWlBaZ0t2M0RtaFprRElYcDlwUFA2NzdoV3NYcWdXemlXZ0U5ei1FZGphLU5Wd1UxcUdfcG5xLUlNVnlzVzFabVRVX3RFcF82X2lpcDZ2X0txRW9QVGMtQkpm?oc=5"
+    }
+   ],
+   "ko": "의원들에 따르면 젠슨 황은 Alice Huang이 최소 한 차례 중국에서 기기에 대한 비감독 접근 권한을 가졌다고 말했으며, 기본 질문에도 제대로 답하지 못했다."
+  },
+  {
+   "title": "House Foreign Affairs Chairman Rep. Brian Mast accused Jensen Huang of “willful blindness to the crossroads of national security and his chips” during testimony",
+   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "source": "CNBC",
+   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 7.33,
+   "outlets": 6,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 125,
+    "comments": 101
+   },
+   "hf": null,
+   "published": "12/03 01:47",
+   "others": [
+    {
+     "source": "Politico",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXRqeVNkZlpma1g0dEp2VmlTTlBxY2s0b0VpdHBFVmZGR3l6UThtX1I1Nkl2MWFfNW5pNFNRUXVIRTZJcmZLT3JQVFJnRS1Xb2tpbFJuQkFtWXprWnIyaGwxbllYNkNvZ0JiQ2ZXdHhNRnJiVXpwYlduQ3FuTmhESHowQXBlcHZtQlN0cUdIWm0zeGwxWHFTYlc0dW83RjVsa3g0SUVGQ1ZXa0duTE45UzBiTzJzOVpPejNVSzE5NjB4LW8?oc=5"
+    },
+    {
+     "source": "Washington Times",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWxJa0dlVWItR2wwTTNFbVVDUWg4TlpRZXpJby1BVUsxaDlKM19TVTFXTlBRYzNNYzE5VzZUX2pmU25HV3JsQ2Z5dXhzVDQxUDBpMEw1Znhqc1FQOE92MjlDYnJXeVZNLUxNNk1vRGFWTDVtT0E1YlFQdElpR1VxUl9Sc0xFaldzdUdkY2VIY09mRS1mMllBOWtrVHFMMDhEb1Z0SnkycnFkMmVQMXM2MDVNcw?oc=5"
+    },
+    {
+     "source": "Quartz",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfbUdwTmhjdHBWVXhHcE9wSU1PMkFFV04zeXBWT1NwSjdySXcwM0Jsc0U0S1lfTEpIMlNrTHFlMjVrd2p3X0dHckYwTUF4eDA0Skx1Y3NNYm10by1sNmk5RDg4aVZmQmRoMWNkSl9hTnJvSDZoTlhPOTB3aw?oc=5"
+    },
+    {
+     "source": "CBS News",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmhkQ0JZTkgzQ0UwQzBkMkQ1aHVtZWlCV3FxVjJiUzFLcTV2QUdmUURIRVhZRm5fc04wbThraTNFUnNiM1Nab3JEeHZNU0pMdzdBU1dlVFdxRUZOWnBOa2VxcTlMX0lrYU1HelRzQ1lwemNzM3g0ekEwR0p4aFFRcDEtallpTmpoQjB6a3c1YVBOaERfaHRPc3lqZ3h4dw?oc=5"
+    }
+   ],
+   "ko": "Brian Mast 하원 외교위원장은 젠슨 황의 증언이 국가안보와 칩 문제의 교차점에 대한 '고의적 무관심'이라고 비판했다."
+  },
+  {
+   "title": "Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027",
+   "link": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+   "source": "Axios",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.25,
+   "outlets": 2,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 05:46",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    }
+   ],
+   "ko": "Bernie Sanders 상원의원은 AI가 실존적 위험을 안고 있어 국가 비상사태라고 선언하며 즉각적 조치를 촉구했고, 2027년 AI 모라토리엄 계획을 밝혔다."
+  },
+  {
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "link": "https://arxiv.org/abs/2611.41901",
+   "source": "arXiv",
+   "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu 외",
+   "accepted": "",
+   "org": "Microsoft Research",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.17,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 86,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "EnvOpt는 추적 가능한 학습 목표를 중심으로 환경 진화를 구성해 도구 사용 에이전트의 데이터 중심 재귀적 자기개선을 가능하게 하며, 여러 벤치마크에서 성능을 높였다."
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "link": "https://arxiv.org/abs/2612.02428",
+   "source": "arXiv",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfol…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Xinye Li, Liuzhou Zhang, Te Sun 외",
+   "accepted": "",
+   "org": "The Chinese University of Hong Kong",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 118,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "Video Models as Generative Renderers 논문은 장면 구성과 픽셀 렌더링을 다시 분리하는 최신 텍스트-비디오 시스템의 흐름을 정리한다."
+  },
+  {
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "link": "https://arxiv.org/abs/2612.02431",
+   "source": "arXiv",
+   "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng 외",
+   "accepted": "",
+   "org": "Microsoft Research",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 62,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "EvalOpt는 고정된 기반 모델 가중치로 인간 피드백에서 평가자를 진화시키며, 개방형 출력에 대한 평가를 인간 선호에 더 잘 맞춘다."
+  },
+  {
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "link": "https://arxiv.org/abs/2612.02084",
+   "source": "arXiv",
+   "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video s…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Luxin Xu, Zhiqiu Zhang, Song Dai 외",
+   "accepted": "",
+   "org": "Shanghai AI Laboratory",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.08,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 56,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "Sage-Interaction은 실시간 전이중 대화를 지원하면서 긴 작업은 백엔드에 비동기로 위임하는 옴니 상호작용 모델이다."
+  },
+  {
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "link": "https://arxiv.org/abs/2612.02356",
+   "source": "arXiv",
+   "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jiashi Lin, Jianghan Shen, Chenyu Wang 외",
+   "accepted": "",
+   "org": "Shanghai AI Laboratory",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.9,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 49,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "Sage-Med-Harness는 표준화된 구성요소 생태계에서 재사용 가능한 의료 AI 에이전트를 조립·검증하며, 바이러스 유전체와 병리 과제에서 강한 성능을 보였다."
+  },
+  {
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "link": "https://arxiv.org/abs/2611.38151",
+   "source": "arXiv",
+   "summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Cheng Chen, Yi Tan, Tianrun Chen 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.9,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 49,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "VideoRSI는 통합 4D 상태로 생성된 3D 장면 프로그램을 검증해 코드-투-비디오 생성용 LLM 감독자의 신뢰성 있는 자기개선을 가능하게 한다."
+  },
+  {
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "link": "https://arxiv.org/abs/2612.02452",
+   "source": "arXiv",
+   "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Junyuan Xiao, Yawen Shao, Siyu Ren 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.41,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 34,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "CohereWorld는 공간 및 장기 일관성 보상을 쓰는 강화학습 후처리로, 상호작용 비디오 월드 모델의 시점 변화와 재방문 시 장면 보존을 개선한다."
+  },
+  {
+   "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+   "link": "https://arxiv.org/abs/2611.39353",
+   "source": "arXiv",
+   "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be e…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hangui Lin, Yan Shu, Zequn Yang 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.37,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 33,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "LIFE-VLR은 시각 잠재 추론에서 잠재 상태의 형성, 진화, 판독 방식을 재검토해 기존 시스템의 검증되지 않은 가정을 점검한다."
+  },
+  {
+   "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+   "link": "https://arxiv.org/abs/2612.02403",
+   "source": "arXiv",
+   "summary": "DominoPlanner composes code tools into executable plans and routes verified controls into frozen video generators, using supervised finetuning and reinforcement learning to improve physically grounded video generation and causal…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jinfa Huang, Yusheng Xie, Yipeng Gao 외",
+   "accepted": "",
+   "org": "Meta",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.34,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 22,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "DominoPlanner는 코드 도구를 실행 가능한 계획으로 묶고 검증된 제어를 고정된 비디오 생성기에 전달해 물리적으로 근거 있는 영상 생성을 개선한다."
+  },
+  {
+   "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google",
+   "summary": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.15,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 110,
+    "comments": 18
+   },
+   "hf": null,
+   "published": "12/03 04:21",
+   "others": [
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    }
+   ],
+   "ko": "구글이 Gemini 4 Live를 출시하며 Gemini 3.8 Live보다 3배 이상 빠르다고 밝혔고, 초기 번역 지연을 거의 절반으로 줄인 Gemini 4 Live Translate도 선보였다."
+  },
+  {
+   "title": "Jensen Huang's return is unlikely to help China overcome severe AI constraints, exacerbated by new US remote access rules, as Congress moves for tougher curbs",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html?unlocked_article_code=1.U1E.ogAt.NU6-2Cr29ccY&smid=url-share",
+   "source": "New York Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 6.81,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 04:55",
+   "others": [
+    {
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5"
+    },
+    {
+     "source": "Boston Herald",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QRlBrWW1hejY0Y29fVS1WTE5lNGczWERZeFpQRUZrU1I2RFdkZkJ4Yks2VDVwZUZKWGFMUV9DcWZzWVJEUXVZanB2cEVadDdEM2NTRnVkakktOW1OWjBHalNIbnVRdkFla2JCT2VFNll0R0lu?oc=5"
+    }
+   ],
+   "ko": "젠슨 황의 복귀가 중국의 심각한 AI 제약을 해소하기는 어려우며, 새로운 미국 원격 접근 규칙으로 제약이 더 강화되고 의회는 더 강한 규제를 추진 중이라고 보도했다."
+  },
+  {
+   "title": "AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, available via AWS' AI Factories and Bedrock",
+   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch",
+   "summary": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 6.66,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 03:41",
+   "others": [
+    {
+     "source": "The Register",
+     "link": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+    }
+   ],
+   "ko": "AWS와 Anthropic은 기업 고객이 처음으로 자체 데이터센터에서 Claude를 운영할 수 있게 되며, AWS AI Factories와 Bedrock을 통해 제공된다고 발표했다."
+  },
+  {
+   "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans “unlabeled realistic AI content” from appearing in recommendations",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IldlaWhzdjZUS1IiLCJwIjoiL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQiLCJleHAiOjE3OTY2NTk5OTEsImlhdCI6MTc5NjIyNzk5Mn0.KAWsPmwD9EM4_rzM52PANdZ47IsPn2E6ylLh-pd_s9g&utm_medium=gift-link",
+   "source": "The Verge",
+   "summary": "But can Meta detect unlabeled AI fakery well enough to actually remove it from your feed? ﻿",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.57,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 01:25",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ],
+   "ko": "Meta는 사실적인 AI 생성 사진까지 라벨링 대상을 넓히고, 라벨 없는 실사형 AI 콘텐츠의 추천 노출을 금지한다고 밝혔다."
+  },
+  {
+   "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+   "link": "https://www.nature.com/articles/s41586-026-11355-0",
+   "source": "Nature",
+   "summary": "A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlaye…",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "Lillian Thiel, Boqiang Shen, Jasper R. Venneberg 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "반도체·아키텍처"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 00:00",
+   "others": [],
+   "ko": "웨이퍼 규모 III–V-on-SiN 양자 포토닉스 플랫폼은 III–V 소재와 저손실 SiN 회로를 결합해 웨이퍼 규모 제작의 오랜 난제 해결을 목표로 한다."
+  },
+  {
+   "title": "Reversible and non-volatile photoluminescence modulation through cation migration in layered protonated GaN",
+   "link": "https://www.nature.com/articles/s41566-026-02067-y",
+   "source": "Nature Photonics",
+   "summary": "Residual Ca2+ ions confined within the van der Waals gap in the two-dimensional HxCayGaN are reversibly rearranged under an external electric field. This process enables reversible and long-lived photoluminescence switching betwe…",
+   "kind": "paper",
+   "venue": "Nature Photonics",
+   "authors": "Jongbum Won, Jihoon Han, Taeyoung Kim 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 3.31,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 00:00",
+   "others": [],
+   "ko": "층상 프로토네이트 GaN에서 양이온 이동으로 광발광을 가역적이고 비휘발성으로 변조하는 기술을 제시했으며, 전기장으로 장시간 발광 스위칭이 가능하다."
+  },
+  {
+   "title": "Wafer-scale ultrahigh-efficiency InGaN red micro-light-emitting diodes with reversed efficiency size effect for microdisplays",
+   "link": "https://www.nature.com/articles/s41566-026-02058-z",
+   "source": "Nature Photonics",
+   "summary": "An In-composition graded buffer layer suppresses V-shaped defects in wafer-scale 615-nm InGaN red micro-light-emitting diodes (LEDs), enabling a peak external quantum efficiency of 21.5% for a 2.5-µm device. A 0.39-inch red micro…",
+   "kind": "paper",
+   "venue": "Nature Photonics",
+   "authors": "Panpan Li, Hongjian Li, Chunyu Liu 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "반도체·아키텍처"
+   ],
+   "score": 3.31,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 00:00",
+   "others": [],
+   "ko": "웨이퍼 규모 InGaN 적색 마이크로 LED는 결함 억제 완충층을 적용해 2.5μm 소자에서 외부양자효율 21.5%를 달성했으며, 마이크로디스플레이 응용 가능성을 보였다."
+  },
+  {
+   "title": "Starlink raises the safety bar, sending 1,000 satellites back to Earth",
+   "link": "https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032",
+   "source": "The Register",
+   "summary": "SpaceX promises an oceanward exit, away from 'populated islands'",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.58,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 01:46",
+   "others": [],
+   "ko": "SpaceX가 위성 1,000기를 지구로 귀환시키며, 인구 밀집 섬을 피해 바다 쪽으로 폐기하겠다고 밝혀 안전 기준을 높였다."
+  },
+  {
+   "title": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
+   "link": "https://www.lightreading.com/5g/verizon-teams-with-boldyn-to-bring-5g-to-nyc-subway-tunnels",
+   "source": "Light Reading",
+   "summary": "Boldyn Networks said Verizon has tapped into its 5G DAS (distributed antenna system) to connect sections of the New York City subway. #pressrelease",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.51,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 00:00",
+   "others": [],
+   "ko": "Verizon이 Boldyn의 5G DAS를 활용해 뉴욕시 지하철 터널 일부에 5G를 공급한다고 발표했다."
+  },
+  {
+   "title": "VTS subsea cable consortium awards construction contracts targeting 2030 finish",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQzdXYVlxNFBrSUNSMXZZMm1mXzlWUnVyY0NrazBvSlV0SjFoaEZyTDZoYzFfT25DYkJDbFk1b2tDSTd3Qlk0aUloYy13US1nNUl5a2RweHJScjNMUEtoVjUwbHFQa3BKVTN0NGZfenhxVFg1bDNYTE9JdDJIUjJxMm1FUUhmUW5mR0pOZEpiZ0VZT1k4NFVFQlhWWm9mMzZBaFhwOWFINjBIZjZDTlZLbHo0czRCYnZFMjJFLWlMMkRZaDRTb29HR0tPaEhQQzlERUdCVlRWUVNtNXA4RGoxQVNEUXVaNWJ4QWhSbGlWaTFibXYyLUhDaUV4anprN1E0Y0tvWTdpOXjSAYgCQVVfeXFMTUM3V2FZcTRQa0lDUjF2WTJtZl85VlJ1cmNDa2swb0pVdEoxaGhGckw2aGMxX09uQ2JCQ2xZNW9rQ0k3d0JZNGlJaGMtd1EtZzVJeWtkcHhyUnIzTFBLaFY1MGxxUGtwSlUzdDRmX3p4cVRYNWwzWExPSXQySFIycTJtRVFIZlFuZkdKTmRKYmdFWU9ZODRVRUJYVlpvZjM2QWhYcDlhSDYwSGY2Q05WS2x6NHM0QmJ2RTIyRS1pTDJEWWg0U29vR0dLT2hIUEM5REVHQlZUVlFTbTVwOERqMUFTRFF1WjVieEFoUmxpVmkxYm12Mi1IQ2lFeGp6azdRNGNLb1k3aTl4?oc=5",
+   "source": "ET Datacenters",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.44,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 00:45",
+   "others": [
+    {
+     "source": "W.Media",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CUElOaEp5cWFxU3RPdnl2NjdjSTZGZllNdmVVLU5yMm9EZ0J4R3Bka3FYbE5fbHFhZ3RPaVJVNEE5UDRNdzBEdVhsbDdiWlFtMGVsZ19xaXhfQW5TSHVFa3A2dFFvTllRdkJXX1JJOWQ?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU9Db2gyZVBkZXNmanJkekotWlR4bmpLN3FMdWU3ZU9TTmlHWUhsdnpzSlBDb0RTSkxNcVFxNmtFdklyNFBwMGhNRUVjSzhwVU9FYnZka3NQbXdHM0k1cV9GOGlDMFZsTWpLNnFCSGx2YWZkM093QU10UzVvYWpiczVDc0hkZ2Qx?oc=5"
+    }
+   ],
+   "ko": "VTS 해저 케이블 컨소시엄이 2030년 완공을 목표로 건설 계약을 발주했다고 전했다."
+  },
+  {
+   "title": "FCC, broadband groups seek rehearing on USF decision",
+   "link": "https://www.lightreading.com/broadband/fcc-broadband-groups-seek-rehearing-on-usf-decision",
+   "source": "Light Reading",
+   "summary": "Broadband industry and consumer advocates, alongside the FCC, are challenging a recent court decision vacating the contribution factor for the Universal Service Fund (USF), and are seeking a rehearing.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.42,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 22:00",
+   "others": [],
+   "ko": "FCC와 광대역 업계, 소비자 단체는 법원이 USF 분담률을 무효화한 판결에 대해 재심리를 요청하며 이의를 제기했다."
+  },
+  {
+   "title": "Ericsson was wrong about 5G traffic and AI is making things worse",
+   "link": "https://www.lightreading.com/5g/ericsson-was-wrong-about-5g-traffic-and-ai-is-making-things-worse",
+   "source": "Light Reading",
+   "summary": "If AI's main impact on telecom is to make networks more spectrally efficient while traffic growth is slowing, parts of the industry have a big problem.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 2.24,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 17:30",
+   "others": [],
+   "ko": "Light Reading은 AI가 주로 스펙트럼 효율을 높이는 데 그치고 트래픽 성장이 둔화된다면 통신 업계, 특히 에릭슨의 5G 트래픽 전망에 문제가 될 수 있다고 분석했다."
+  },
+  {
+   "title": "The best heretical ideas in networking (so far)",
+   "link": "https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909",
+   "source": "The Register",
+   "summary": "Gigabit networks seemed impractical, and buffer sizing debates raged for ages",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.13,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 14:52",
+   "others": [],
+   "ko": "The Register는 기가비트 네트워크를 비현실적으로 여겼던 시절과 버퍼 크기 논쟁 등 네트워킹 분야의 이단적 아이디어들을 정리했다."
+  },
+  {
+   "title": "Coca-Cola and Popcorn Add 6g Fiber as U.S. Embraces Gut Health",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlV0cWdwRTFkaVVCQUxLd0YzcU1mRGV6b3VCNUJiU3ZTanhtWXRoT21oNmVWX1VvanFUNmlJUUxpbFhINm9ZNG42bk9wX3M0cE9vWFM0MUxRSjhGdk1LYU80Z2tGalp2TGRYcTBUT3VLX3pJY2dxRHlFb0dBT3BFaEpRT0RTbGpv?oc=5",
+   "source": "조선일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.07,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 06:15",
+   "others": [],
+   "ko": "코카콜라와 팝콘 브랜드가 미국의 장 건강 열풍에 맞춰 6g 식이섬유를 추가한 제품을 내놓았다고 전했다."
+  },
+  {
+   "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+   "link": "https://arxiv.org/abs/2611.35688",
+   "source": "arXiv",
+   "summary": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it from the current observation…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jangho Park, Beomsu Kim, Gihyun Kwon 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.95,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 24,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "MemJev는 순환 시각 메모리를 활용해 과거 관찰을 기억하며 하위 목표와 목표 물체를 고르는 계층적 로봇 행동 정책을 학습한다."
+  },
+  {
+   "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+   "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+   "source": "The Verge",
+   "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigatin…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 4.87,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 06:18",
+   "others": [
+    {
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQk9MV01LQXFjbC1TRmlKSkRwelZyY0V3NUNEY3c2OGl2WkpIaWhsYWRBbTFET0d1ZmJGY3ZFOWlIY1BMYnZ0UEU4dVFFTEU3MGlCWHkxNTBZV1hUTGI5dUZtTW80WlNES3IxWkx6S3lfYmU4X0p1V2lKQ25TaHUxblB0S3JMbXpDSW04bWpCS281VzRHa2hGekMxMExRWEV5ZFVQUVE2N0NadW5hQnhGV0Facw?oc=5"
+    },
+    {
+     "source": "Fortune",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3A5SlN3SW5XQV8xbDR1cXZvVVlUdTNzUmVYQ3RwbVFwQjFSeVQ0M1NWV3JHVzEwWVZKOXZ6OHZyOVBjNW1MVjIwcExpYVpxVkxrT1czSXVYdDFiZUdrU21zLVhEYlQ4UEVpSHRpdlVZTjlURFBpNHFDWDhmUmFsOC1nZ1pGX095SXkydzZaRGRwT1hTdDRvV0dlZl80M0ozdHhVVnJQbDg?oc=5"
+    }
+   ],
+   "ko": "The Verge는 11시간 청문회에서 젠슨 황이 비판자 네 명을 설득하지 못해 의회의 반감만 키웠다고 평가했다."
+  },
+  {
+   "title": "Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project",
+   "link": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+   "source": "Reuters",
+   "summary": "Alphabet's Google (GOOGL.O) said on Wednesday it plans to invest $17 billion to develop a new data center campus in Columbia County …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 06:00",
+   "others": [],
+   "ko": "구글은 조지아주 콜럼비아 카운티에 170억 달러를 투자해 새 데이터센터 캠퍼스를 짓고 약 450개의 장기 일자리를 창출한다고 발표했다."
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang's Faces Contentious Public Senate Hearing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XQmpHdGNjVXJMWmdVQnhNbUM5X0gzVVV6YXVfQjV1N1d2UlNtM2ZfNHhydWs2bnZuYnltWHA4NUdNdzI3UXMwRkQ3eE1GNEo2VnFuZzF5dDdHdm9MM1h0TmtxUUJENHRJeFdYeTVhZm4zbnItc1dGMFhsWXI?oc=5",
+   "source": "Deadline",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 4.15,
+   "outlets": 8,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 05:43",
+   "others": [
+    {
+     "source": "PBS",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnlwaWlvcEc3VFF3Zjg2bzZ6VmctYUpJeHIzNmRWejQ2bDRJOG4wTTJjTjRxNnhJR2xxOGE0RXNheTdCVm9mMTdGTXJQVGR2UWpEemM5b09PX080VzF6WXVCMUF3LUpOT2Z6aHZkNi1ubnpXMUQwQ2NFT2N5S2U5elBRVlNzS1FxM1lkYnZvYmlTY1F2TUNpTGNRdU1MYXBZS19LR01ZZmNNcWNWdmRYbURwQ0UzazRzS24ySGFSSXJPM0REdnN6c3doc2HSAdIBQVVfeXFMTVFnY3NRUHZwLTZBSVFkU3ZPYVA1NnR1a3VJSmtkY05tc0g0cWp1RWNneFQ3SFBidDBvN0N2eGVRNWdjX0J5X3dFYkYtTWwxWmRTenpfT1BianJlSlNMSTREMVhIVUlRV3h2WmFaYnJaWjVfdGhiQ0kzTzRqV0JObmw0SU9WU2hkVDVWbGhjMXNDWUR0Z1EzUGhqT2xVT0c0bWI1RFd1V0poT2VKMUlORGJoNEpNcFFvVXEzZGRzaVgzb1ZQb25iTFpJZk9pUkFZRW1R?oc=5"
+    },
+    {
+     "source": "Poynter",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlR2enRmZDZpVXFFVFJNUHhfQ19WUGxkQVcwX3hENTNyZVFoOV9MYlVNb0hkZGhWY0lPeHBySEMzZmx2N1hXMm1Bbi1zSVM2eWJ3cjR0WGphS21uRExoUkJhSmRxTlRJTEczZjZWRWdxYmdZeXhuWklYMl96RWZZc01RWi1GUzh5Tm9QaVp6YWNhRTBRRFEtQVJ6WkE2cGRL?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRGVXNnJfSzBqbXh6UkU2OUpMMmlvZk1MdXpVaTNfcHJ1a0NyR00zdVhyWFhUenBYWWVpNGFpaGdXUEJ1RTF5eTNHMTVhTHExUXRnalhlamxnanpod3FweTlJNWFSbmVKZTc4OUlSVDhhM3NKMDZsaUIyRWRxNVFiRFg1WHVaV1FtTWpzSGlWQjNYSUtzYVFfSVZGRjVCYnhkX3Q3bXdybnlUaldnSmxSZGR0ZEY4LU5SUWE4ZXJ2SXZBUTRVYU9vUjNhRjlJM3RXbjRj?oc=5"
+    },
+    {
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWd4X2FtX3R1Y3M1R25ZdUlHRFhpRDhaVl90YklKbHhLOXhtaV91VUxuREMxUl9WUXFnd21STTZlbGx6WmVveTVSOVhVc3ZUVDVVbUJobklyM1lfQ0ZwWmRuOU9ud1c0Mkk4S2Z1UkdidWdxMEw2dEg5WjloSXM4bWxyR29SNDdycXpzSzMySjNObm8zYWtXdDg2V21vRkRCOUtXMENzNUVJYUFINjNvMW5oZUV3MnBYcW9fYklFUTZBY1FVaUE?oc=5"
+    },
+    {
+     "source": "Open Magazine",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXNEblRQLTl0aXN2SVNUTExJeU9ESG5rTmNUd3lubVNTOHhEeDdFR090N1N2bkU4X0tJMlhIaXNlVjBVRVlHVDZQUm52TjNqbl94ODVkeGJtbW1uMVBDeVBOM1lkYTFnVWNFdU9Sa1dtZWhMVGlPQ2wyVGdGbnk5R20zMTVtUFJaNDlYWk9uaS0xRzlmNWw2aXVNb3RJaVhEMW1WNTB5ZmJnSzVBSDBCVkV4YTV6d3FyNGVIekpFeWV5QXBPcHc?oc=5"
+    }
+   ],
+   "ko": "젠슨 황 엔비디아 CEO가 상원 청문회에 출석해 격렬한 공개 질의를 받았다고 Deadline이 전했다."
+  },
+  {
+   "title": "Jensen Huang says he doesn’t believe he provided ‘sensitive’ information to suspected spy",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYnA1OUhUM0ktVEtZbXgzR1BzdkI0QzByV3VtQ0tjd1Y0XzdQakptenlkbXNhMzhpdmFZcHpfaFRPZHNiVGllbGF1V3diLVJFMFZsTUZUNDlNdVN3ZjRlZWZVUnRKZ3hacm5XaHJTNklGZkdYZjFscW9FVVZRQXJiQ0E2V2VGT2pCajdzYXE5ckd6NElsUzNXeTlTS2FqSWhXYzlETWFwTDNPLXVvMUNxaVp4RFhNMWl3Ymt3RTB0bGJFUQ?oc=5",
+   "source": "Los Angeles Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 3.45,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 12:55",
+   "others": [
+    {
+     "source": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFM4eGlNd2RzQVRSRnV3UFMyMUVVTUNBUDV2SFdWZUJzU3phRmd5ZVlHRUVFTGhmQjI0WkxoNTRNSjBnS2d0N3dwNlphbWotOURFWVpXZFZiZnZLNktqQTFaNkxvMTJCcVhXOHNmNWtSTS1IbTBzRXpPa3o2d0NhMThWS2xuMnNFRGdSMnZpUkk4M0JSb29Vb1V6M0M0dWRVUGVXV3ZrTXl4cnVtTzVKSmJn?oc=5"
+    },
+    {
+     "source": "WTOP News",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFJocmlWUlZ1d0VsR0FfOTJpYngzb20wQ2tCYUpEMlA2SVBXbS1vV3pieHRRcTF1OTFHcFp1aWVjT1ZZS3BKa2tqRzlFaFlWeHVYVkU1emVQMkJIbnJiZ2p0cUZoR1ctanRTQTdUbEotT0JRZTM5RHRBTEg2YmlmakVWYzE2RUY4NDNmbVNSb3Ywc1d0SnlaR1BMaG5Jb2hwRF9rek9Rd09XTkQ5bmlTYkpLOA?oc=5"
+    }
+   ],
+   "ko": "젠슨 황은 자신이 의심받는 간첩에게 '민감한' 정보를 제공하지 않았다고 믿는다고 말했다."
+  },
+  {
+   "title": "Email: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team",
+   "link": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
+   "source": "Axios",
+   "summary": "Flock Safety on Wednesday informed employees that it plans to lay off around 28% of its staff.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 5.7,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 04:39",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+    }
+   ],
+   "ko": "Flock Safety는 직원의 약 28%, 350명 이상에 영향을 줄 감원을 계획하며 드론 팀을 기술 제품팀에 통합한다고 직원들에게 알렸다."
+  },
+  {
+   "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "link": "https://arxiv.org/abs/2612.02077",
+   "source": "arXiv",
+   "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Ruonan Yu, Junyi Hu, Zigeng Chen 외",
+   "accepted": "",
+   "org": "National University of Singapore",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 5.15,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 28,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "LeanWAM은 사전학습 비디오 백본을 활용하는 세계 행동 모델의 학습 효율을 높이기 위한 방법으로, 로봇 행동 예측과 미래 시각 동역학을 결합한다."
+  },
+  {
+   "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+   "link": "https://arxiv.org/abs/2612.00577",
+   "source": "arXiv",
+   "summary": "On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effective pairs difficult to curate.…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jiashuo Sun, Xueqiang Xu, Hao Zhang 외",
+   "accepted": "",
+   "org": "University of Illinois at Urbana-Champaign",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.84,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 22,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "Zero-Data On-Policy Self-Evolution 논문은 특권 정보를 활용한 온-폴리시 자기증류가 학습 문제 쌍의 선별을 어렵게 한다는 점을 짚고, 데이터 없이 LLM을 자기진화시키는 방법을 제안한다."
+  },
+  {
+   "title": "Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia",
+   "link": "https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/",
+   "source": "Fortune",
+   "summary": "The 27-year-old founder is taking on one of the oldest industries in the country, with Sequoia's backing.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 23:25",
+   "others": [],
+   "ko": "3D 프린팅 금형으로 강철 금형을 대체해 리드타임을 줄이는 금속주조 스타트업 Rangeview가 Sequoia 주도로 4,300만 달러 시리즈 A를 유치했다."
+  },
+  {
+   "title": "Sources: LA-based Chaos Industries, which makes autonomous drones that can intercept other unmanned aircraft, is raising $750M at an $8.25B post-money valuation",
+   "link": "https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation",
+   "source": "The Information",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.35,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 20:05",
+   "others": [],
+   "ko": "Chaos Industries가 다른 무인기를 요격하는 자율 드론을 만들며 75억 달러 post-money 기업가치로 7억 5천만 달러를 조달 중이라는 보도가 나왔다."
+  },
+  {
+   "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+   "link": "https://arxiv.org/abs/2611.40962",
+   "source": "arXiv",
+   "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hanzuo Liu, Kaicheng Yang, Junfeng Tian 외",
+   "accepted": "",
+   "org": "Einsia",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 14,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "InsightPro는 응축된 도메인 지식을 활용해 문헌에서 중요한 문제를 찾고 새 아이디어를 제안하는 자율 연구의 첫 단계를 제시한다."
+  },
+  {
+   "title": "Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, as police and transportation officials bear the brunt",
+   "link": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet",
+   "source": "Fast Company",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.19,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/02 16:25",
+   "others": [],
+   "ko": "Fast Company는 오작동하는 Waymo 차량이 오스틴, 피닉스, 샌프란시스코의 도시 자원을 압박하며 경찰과 교통당국에 부담을 준다고 전했다."
+  },
+  {
+   "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+   "link": "https://arxiv.org/abs/2612.02012",
+   "source": "arXiv",
+   "summary": "Evaluating robot-use agents on long-horizon tasks requires diverse physical environments with verifiable solutions and outcomes. We introduce RoboEscape, a framework for generating verifiable escape rooms for robot-use agents. To…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Kaining Ying, Lihong Lin, Haonan Han 외",
+   "accepted": "",
+   "org": "FudanCVL",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 11,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "RoboEscape는 장기 과제를 수행하는 로봇 사용 에이전트를 평가하기 위해 검증 가능한 해법을 갖춘 탈출실 환경을 자동 생성하는 프레임워크다."
+  },
+  {
+   "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+   "link": "https://arxiv.org/abs/2611.41757",
+   "source": "arXiv",
+   "summary": "WorldOlympiad 2.0 combines a self-evolving evaluation harness with Continuous Action Evaluation to assess embodied world models across simulators and embodiments, revealing that visual ratings can obscure trajectory errors.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chengzhi Wang, Yuke Zhao, Zanyang Huang 외",
+   "accepted": "",
+   "org": "ZIP Lab",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 11,
+   "published": "12/02 21:00",
+   "others": [],
+   "ko": "WorldOlympiad 2.0은 자기진화 평가 하네스와 연속 행동 평가로 체화 월드 모델을 검증하며, 시각적 평가가 궤적 오류를 가릴 수 있음을 밝혔다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   4,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "AI": [
+   4,
+   8,
+   9,
+   18,
+   10,
+   19,
+   11,
+   20,
+   21,
+   12
+  ],
+  "통신·전송": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "반도체·아키텍처": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   20,
+   32,
+   33,
+   34
+  ],
+  "빅테크 리더": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   19,
+   33,
+   35,
+   36
+  ],
+  "로보틱스": [
+   1,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
+ }
+}
