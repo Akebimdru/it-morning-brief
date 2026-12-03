@@ -1,0 +1,1240 @@
+{
+ "stories": [
+  {
+   "title": "Mistral launches Crashtral, a 1.5B-parameter physics AI model trained on 40K vehicle crash simulations to reduce compute time and crash test modeling costs",
+   "link": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+   "source": "Semafor",
+   "summary": "A foundation model for frontal full-vehicle crash simulation generalizes across vehicle variations and, using a multi-scale transformer with geodesic patches, enables data-efficient fine-tuning for industrial-fidelity predictions.",
+   "kind": "news",
+   "venue": "",
+   "authors": "Benjamin Holzschuh, Cristiana Diaconu, Yann Dreze 외",
+   "accepted": "",
+   "org": "Mistral",
+   "cats": [
+    "AI"
+   ],
+   "score": 8.47,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 116,
+    "comments": 10
+   },
+   "hf": 6,
+   "published": "12/03 23:35",
+   "others": [],
+   "ko": "미스트랄이 차량 충돌 시뮬레이션 4만 건으로 학습한 15억 파라미터 물리 AI 모델 Crashtral을 출시했다. 연산 시간과 충돌 시험 모델링 비용을 줄이는 것이 목표다."
+  },
+  {
+   "title": "Jensen Huang admits under questioning that he has held a federal security clearance but he did not disclose his affair with Alice Huang to the US government",
+   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+   "source": "New York Times",
+   "summary": "The Nvidia chief executive's testimony on Thursday was the first time he had acknowledged having held a security clearance …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 8.44,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": {
+    "points": 83,
+    "comments": 88
+   },
+   "hf": null,
+   "published": "12/04 03:54",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    }
+   ],
+   "ko": "젠슨 황 엔비디아 CEO는 연방 보안 인가를 보유했던 사실을 청문회에서 처음 인정했으나, 앨리스 황과의 관계는 미국 정부에 공개하지 않았다고 밝혔다."
+  },
+  {
+   "title": "Jensen Huang blames a “complicated supply chain” for Nvidia chips reaching China, says “leakages” happen “down the road from our customers' customer's customer”",
+   "link": "http://www.forbes.com/sites/rashishrivastava/2026/12/03/nvidias-jensen-huang-finally-admits-how-its-advanced-ai-chips-ended-up-in-china/",
+   "source": "Forbes",
+   "summary": "Huang has long denied and downplayed that its top-tier chips were being smuggled to China.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 8.11,
+   "outlets": 5,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 04:52",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+     "source": "NPR",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFJGVEpVOUJnMzBuNnR1T2hncVk2VU02ekIzNmhkMENRT2dyM2RnS291TWNIQUxRcWRLM0RjQ3BPMVlKN3cxOVkzelhscjVUVnJiSDFxWHlZemVwMEczOHBrWXh0MHE4VTJ1MXVDVDFYb3cyX0NNMm4xUmc5c0M3b3k4WXBoZw?oc=5"
+    },
+    {
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T0pxcVB3TG9KLUE4S2RwTVRFZHJ2NXJDMUlEWVlFSjlZYV8zRkR2blFzZWpqRnRYSHJpMzJvYW5DWm9HUF9CN0hJV0tTVGF3dmpPTFU0NUZWdnc?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3J6UlJGLVJLSVN4a1g2WXU5d0gzN3ZZU1dULWpHYzd0WnQ4UFYtQWtJeHByZGIzYTR6clJ2MFRQN0J0c0lORHUwRVBuZ1NrVVdELWVXWU5GRDUxRGlZTVhnV0VmRlJnMzl1MVpNY2NQNXVha01iR2NSRHQ4WlFuTS1ka21vaVd2VnZuZmVkV2k1SEJnWER1TnpQdw?oc=5"
+    }
+   ],
+   "ko": "젠슨 황은 엔비디아 최상위 칩이 중국으로 흘러간 원인을 “복잡한 공급망” 탓으로 돌리며, 누출이 고객의 고객의 고객 단계에서 일어난다고 주장했다."
+  },
+  {
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "link": "https://arxiv.org/abs/2612.04362",
+   "source": "arXiv",
+   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the fir…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chengyang Li, Bai Xu, Chi Su 외",
+   "accepted": "",
+   "org": "MirroS",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.65,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 172,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "EmbodiVerse는 물리 AI 벤치마크가 좁은 로봇 플랫폼에 머물러 있다는 한계를 짚고, 열린 환경의 다양한 구현체를 평가하는 벤치마크를 소개했다."
+  },
+  {
+   "title": "Jensen Huang says Nvidia's Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/megaspeed-tried-to-hide-some-servers-from-nvidia-ceo-huang-says",
+   "source": "Bloomberg",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told la…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 7.4,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 02:15",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    },
+    {
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTlXZ0Rna010NDdrSldwb1UtcFRueVlYTHAzZWtPZEw5VmN3TFlvMTFwMnV4S3d6RjU2bzdHc2R1NTAyUDc4UkFKNjBKRHptbVNQaVJPd2R6RGtGX0JoU3lhNFpsWHFHQW40T0NHUXVlbWx6blFvZDlxMWdaQjVDcWZB?oc=5"
+    }
+   ],
+   "ko": "젠슨 황은 엔비디아가 장비 검사를 거부한 말레이시아 Megaspeed를 2025년 출하 금지 목록에 올리고 2025년 6월부터 칩 공급을 중단했다고 밝혔다."
+  },
+  {
+   "title": "Jensen Huang faces intense bipartisan scrutiny before the Senate Banking Committee; its leaders say they'll consider subpoenaing Nvidia board members to testify",
+   "link": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+   "source": "Axios",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 6.96,
+   "outlets": 4,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 01:20",
+   "others": [
+    {
+     "source": "East Bay Times",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaXp6VllDc2NoYlhqUHlzaVFLcHQwSk9EZ2F5NWs5d2MzaG9zQUpYaVBDVVJfUlVzalpJR05fcmNwZ005eTZRRmk3MXhTNGdLWDlPcWwxZ2RqbXUzSjVjQnNCNV9xNE52WjlUOVcybHdoaWQzNWZuN2NGeUh3aDBpb3l1TndsR2Y1SVV5Z2xrcnYtSWpsbDllMnFlWXhVckFjOTlkSTV4VmlyMWV3X2RINnhvRGgycmsyTXN5cDJ5TGZNSk1mQUs2d0NHWVJoMXN0SE9Kd21Ld2VPNUM2blBrQUE0a0l3STFzRTZnQ3NWTnZyVjQyWTZBVUtmUEhIOGktSXBfN1RB?oc=5"
+    },
+    {
+     "source": "KVNU News Talk",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd0xZaVg5UjNLQnNwWlZia19pc0JjWEdUNm9aa25zR080aEhJbHNlMWpmcWY1Uld6SkJsT2k3Wk5hU3ZVcEEydXRSeVhzZHNENzU5ZDl3cnU2TmJQM29Ud2FrQ3kyRG04NUQ0Z2dnZmdmUy11U3lWaVh6bmhzRGNBcVpOZGppdFRHMXRuemh0RzNJZ2JNN2tQaEJ3Y3pnc0dCaFJocHl1Qmxnc2gtR3BaUmRrc3R6TDhFZHQ3Ql9YUFpIMS1ZN3ZlTEZ1ejRfUG5q?oc=5"
+    },
+    {
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzhSTVRTaUZWSlJjVkhJb0J0ZjJyanV5UTQyTkxJQWRQVGVQSDdMZFRja3BrNVZqRTJSSlA1X2U0NU5ZSUJzZkRJVXhkTWxRR1BwY1RXM2txVTVBbXdyakxNWnVNa3RwMXdlcy05dlZNdWJrckJMZXcxb1pYbDdZWm13dEMwVEUyUk5lN244eUM?oc=5"
+    }
+   ],
+   "ko": "젠슨 황은 상원 은행위원회에서 초당적 강한 추궁을 받았다. 위원장단은 엔비디아 이사회 인사에 대한 증언 소환을 검토한다고 밝혔다."
+  },
+  {
+   "title": "A livestream of Jensen Huang's testimony to the Senate Banking Committee",
+   "link": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+   "source": "C-SPAN on YouTube",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 6.8,
+   "outlets": 10,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 04:29",
+   "others": [
+    {
+     "source": "Time Magazine",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWdoaW10T3RhU2lYYUJRbWo0REhZUTRfdnBuVVoxWkJhdzlwSmhBQWJSSFVkQ201R0FMdkRLTmxUbTROaEU5Slo1WWhiM2ZWWGUyeU8weUI4NGlCNlNRcFNvM1FXdFRPMS1RNzBYZ3g2ZS1jRnNRTVRONVl1MVh2V1BYWXM?oc=5"
+    },
+    {
+     "source": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmNucS1Vei0tcjYwNUl5MFZEdG94QzZTYWJqNWVBbkcxNzUwaWlFd1pjZXhsQW4wQXNxYm00VDRTaFhLeUU2X2FrTGctVmV3cUFYX1BDUUJBd19kMUxwLU1kS0ZhZjRSSmtXeFZvYnVTX29SUjQwcExVRU41MDJQNm10Q0tKSEwzVVhJ?oc=5"
+    },
+    {
+     "source": "Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnBCR0pjcUdjSUtHRWVhNURxR2lpRkVwTTZiUVpPZ09VQ3g3VU1wX0lVOV9zaDg1d1E5b0RaRjM4cFg2OWYyTUxkbTdiT3hZeE9pTGdfb20yRFM2aG01dlg5YTBXZURMTzBrVGNhUDVKcmFnR0JUNVpDTVpUS2dXX3lmbndmSFU5eDI0bDRwMnVKT3VlMWt1WW1aVEg2UnlFME5OMmtGZktjUdIBrwFBVV95cUxNMnhEcmd2dkhlejdBZmQwZEoyV0s2TzhLT2UwMExGWGVfbXZCMTROZ3phaE4tS3hCR3V6RXJkS0R6SThLakdkdkNTUTZSbk9SZ3EwR2MyVVVpOTBNOWtmRDQwcFZaaV9pY2NLbkY5MEZhWlA2SmVkWDAwZjVZMzBmNy1oOTFlWENwejI4Q1E3REtMc0gxVEt4eFZYYXVkOGZ6LTExTzV6Z1h3NzV0ak1B?oc=5"
+    },
+    {
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQk9MV01LQXFjbC1TRmlKSkRwelZyY0V3NUNEY3c2OGl2WkpIaWhsYWRBbTFET0d1ZmJGY3ZFOWlIY1BMYnZ0UEU4dVFFTEU3MGlCWHkxNTBZV1hUTGI5dUZtTW80WlNES3IxWkx6S3lfYmU4X0p1V2lKQ25TaHUxblB0S3JMbXpDSW04bWpCS281VzRHa2hGekMxMExRWEV5ZFVQUVE2N0NadW5hQnhGV0Facw?oc=5"
+    },
+    {
+     "source": "Newsweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSkVvWEM3RVZrZmwyalFsbWU5ZEJOZ3lnUTBzWkgzVGlqVGl2YXFFTnQ5a0I5LVRlUXlDYU1GNWFtVUF5b3dSR0VFY3ZXNzNieTBJNmJVcXQ3RFdVZy1WeUM0T1lBbmhtU0F3Y1FyM294Mnc0Q0toM1FQLW9XWEV6NnhHTk1Nbk9UZG83QVNETl9HVEVaS0o2OHFLUkVtVXpBTnNGdXE5NzU3aWd4?oc=5"
+    }
+   ],
+   "ko": "젠슨 황의 상원 은행위원회 증언 장면을 C-SPAN이 유튜브에서 생중계했다."
+  },
+  {
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "link": "https://arxiv.org/abs/2612.03216",
+   "source": "arXiv",
+   "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottle…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yiqian Zhang, Xiangzhao Hao, Yi Song 외",
+   "accepted": "",
+   "org": "ernie-research",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.75,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 91,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "Beers는 사전학습된 비전-언어 모델의 시각 인코더와 언어 백본을 유지하면서 픽셀 공간 생성을 가능하게 하는 통합 멀티모달 모델이다."
+  },
+  {
+   "title": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 6.71,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 02:27",
+   "others": [
+    {
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWGxZVTlWQnA4Z01OU19xOEo5aXg1MzF4dnZwYlRJNG9nd2s4cS1MdU9DNk1SejhJTjBTVW9Zai1FalZMeXUxZ3NzbnMtd3ZGNjJoWS1SZ0lhTXlHMjRKR2Y5S25XNHFXOW9aSDh3b0FuVl9pYjIwWTM1bzU1WlhfUWJ3RFZfdDJVX25KV1ZCbjc1OGJsMEV6Q3RNR2JkLTBOYUdmalo4M3g4RkZqdndDam9DTFUwdjJNZE1OdjRQUkVNcE9RbEZzalBGLXQxOW9uM0Z0NnotSk5sSWpCRHlhTVYza3NqYlZPY3M2VA?oc=5"
+    },
+    {
+     "source": "News24",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUJyWkdmOEJMVTd4OWtVQzJUMFhTR3dVTWdkZ09DYzA4cHlhQlczTmFTUXlyWUxhNklpWV9KRmFaNWNydVhVV092LW1teFFWeEo0WFBMX0ZqbmhLbWNLQ2FLTXM3MFNZRThhN3Vvc091VVNUVjNfeW5mdE0xbWFRZ2UzVDM5SUdTUGt5SndJeHdNd05EY1dqN29ZZWxYLXpUWi02NU10QThXSElJTmhZLUltTUVjckNXR3FscDRSallJMW96Ymc?oc=5"
+    }
+   ],
+   "ko": "그렉 미크스 하원의원은 엔비디아 법률총괄 팀 테터가 젠슨 황의 CEO 복귀에 유보적이었다고 하원 위원장들에게 전했다고 말했다."
+  },
+  {
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+   "link": "https://arxiv.org/abs/2612.03900",
+   "source": "arXiv",
+   "summary": "DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients, or explicit…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Zhenglin Cheng, Peng Sun, Jun Xie 외",
+   "accepted": "",
+   "org": "Tencent Games Central Tech",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.7,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 61,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "DiffusionPOND는 교사 모델 없이 블랙박스 보상으로 롤아웃 분포를 맞춰 소수 단계 확산 모델을 학습하는 온라인 강화학습 프레임워크다."
+  },
+  {
+   "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "link": "https://arxiv.org/abs/2612.01618",
+   "source": "arXiv",
+   "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Shaobin Zhuang, Zhipeng Huang, Canmiao Fu 외",
+   "accepted": "",
+   "org": "Tencent",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.34,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 47,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "WeGen2는 비대칭 Mixture-of-Transformer와 점진적 이종 학습을 결합한 통합 멀티모달 창작 파운데이션 모델로, 텍스트·이미지 생성과 편집을 개선한다."
+  },
+  {
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "link": "https://arxiv.org/abs/2612.04349",
+   "source": "arXiv",
+   "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Woojeong Jin, Ho-Deok Jang, Inwoong Lee 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.15,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 59,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "Quartet4D는 세계 좌표 대신 질문에 맞춘 상대 궤적을 사용해 멀티모달 LLM의 4D 질의응답 성능을 높인다."
+  },
+  {
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+   "link": "https://arxiv.org/abs/2612.01413",
+   "source": "arXiv",
+   "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete com…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yifan Yang, Bohan Zeng, Kaixin Zhu 외",
+   "accepted": "",
+   "org": "Peking University",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 55,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "3AGameFactory-GameBench는 LLM의 실제 게임 개발 능력을 기획부터 플레이테스트까지 평가하며, 현재 모델이 완성된 게임을 안정적으로 만들지 못함을 보였다."
+  },
+  {
+   "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+   "link": "https://arxiv.org/abs/2611.36706",
+   "source": "arXiv",
+   "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory managem…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Litong Liu, Tianxin Wei, Yuanchen Bei 외",
+   "accepted": "",
+   "org": "Meta",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 5.87,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 33,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "MemRSI는 강화학습으로 메모리 정책과 하네스를 재귀적으로 진화시켜 스스로 개선하는 메모리 에이전트를 학습하는 방법을 제안했다."
+  },
+  {
+   "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "link": "https://arxiv.org/abs/2612.02557",
+   "source": "arXiv",
+   "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and rob…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Kehan Li, Kun Xiang, Zesen Cheng 외",
+   "accepted": "",
+   "org": "MolinX",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 5.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 45,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "Neso는 4B와 27B 규모의 오픈 웨이트 로봇 사용 에이전트로, 과제 지시와 영상, 로봇 상태로부터 말단장치 명령을 직접 생성해 조작을 수행한다."
+  },
+  {
+   "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+   "link": "https://arxiv.org/abs/2612.04359",
+   "source": "arXiv",
+   "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video.…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Siyoon Jin, Dahyun Chung, Deokhwa Kim 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.62,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 40,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "WAMderer는 희소한 1인칭 관측과 목표 이미지로부터 이동 경로와 보게 될 장면을 함께 예측해, 카메라 궤적과 시점 변화가 어긋나는 문제를 줄인다."
+  },
+  {
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "link": "https://arxiv.org/abs/2612.04169",
+   "source": "arXiv",
+   "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Min-Seop Kwak, Hyelin Nam, Yunhao Luo 외",
+   "accepted": "",
+   "org": "University of Michigan",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 5.62,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 40,
+   "published": "12/03 21:00",
+   "others": [],
+   "ko": "DriveBlox는 코드로 정의한 블록 월드를 조건으로 하는 주행 영상 확산 모델로, 인스턴스 단위 KV 캐싱으로 긴 영상에서도 일관성을 유지한다."
+  },
+  {
+   "title": "Docs: Chinese company Chang Guang used 16 Nvidia A800 GPUs to train an AI model that analyzes Jilin-1 satellite imagery; Iran bought a Jilin-1 satellite in 2024",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "source": "CNBC",
+   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "반도체·아키텍처"
+   ],
+   "score": 4.47,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 23:05",
+   "others": [],
+   "ko": "CNBC는 중국 창광이 Nvidia A800 GPU 16개로 지린-1 위성 영상 분석 AI를 학습시켰고, 이 위성을 보유한 이란이 미군 기지를 겨냥했다고 보도했다."
+  },
+  {
+   "title": "Here's what we know about China's recent test of a space weapon",
+   "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+   "source": "Ars Technica",
+   "summary": "The test unfolded several hundred miles above Earth in late October.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 3.38,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 21:00",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
+    }
+   ],
+   "ko": "아스테크니카는 10월 말 지구 수백 마일 상공에서 이뤄진 중국의 우주 무기 시험의 경위를 정리했다."
+  },
+  {
+   "title": "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHI3WEtkU2N6VkQtRlUwbHNfSG5UUTZXWlMydW1XVXlrYkJudmhfNE5ZR29MdDAwaUNtQTQtLTNnRm9lNkNJeHJvR1BwNEx5THBKUFBDUHNEaUZuMElLQ0pXX0xQRWNVWmxZd1VjenVOcW8zd2hxenJCSmpmNmViSGFFZ2pNbFczQlJuTFY5Vi1NZ0hOTEo0YWhYS1hZSzFSZlpQNVYtUUpfN3lTLVlz?oc=5",
+   "source": "Reuters",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 3.3,
+   "outlets": 6,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 23:48",
+   "others": [
+    {
+     "source": "Hackster.io",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjhoemN2MlB0dlhSbnhjWi1lQXBULVVTY0FPVDRlNDlKQnNqRGdWRXJ0cGVSVk5PXzVZWFd5VUtRdVlWUU1iUnItYXcxYWxTa0FoZTg3YUNkMXF3YnV1eU1SeGNFcjA3aDFTSEsyNDh1UWZpR0J0ZEZIbHh2d01rd016ek04VHVHUDhuRmZtdjkyU1pScDgxLWNvU3hacldoMm1MS1Q5dlQ3Mi1FeW0yb1JfRHlYeXVqYXotdGpkMkJEMDd0cDlmU2d4MA?oc=5"
+    },
+    {
+     "source": "finance.biggo.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zQ2trVTN1WDM0d2l1clktbldOTUpPaFRNT1VGc2RmMmtuS29rald3U1dYS0lWVGpiTHc1QlpiNkxMNW9XTUY1M21BMEpMYlZfRzU1OHYxQUVwTHpud2tpcTRoZXlsWXpFOWRncjZDa2lWc0M4TEE?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU1ZGLWI4Uno0S3ZzUEhIcjk1b3pGNXRuRGtDWUppSUdlbkY2ZUVxQ1pkblRxWDd3OHBxX0dNR0VmQzRzdVAyVG5QYVdTaGxOYkZZUm81UEdMSV81VDFEZXBMemdTOEhtQk92dldOMVowWDJQZVhBYWFRUGNLNmM5dkNwWVU3M29yR2JJYS03QjBoQkJTeEF4YnktcUhPUFh3aHNMQkV4d1duTXV4Wkd4NXBHbWV4NTVMSWdSMTRSbWo5YjZ0bjRxZHRUb1lpajRxU0ZrTkdHUTM1RTQ?oc=5"
+    },
+    {
+     "source": "New Electronics",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSk04OFA5QXRkcVYtZ2NfU1RKSmFpRk82VlYzZ2dOaE5CZXZDYXdVX24xd0JCWVZFa2syUzFhT0QyLUpCUjJSMkVtYjc0TWNjdm91cHZSRFRLUVhlT1prNkhpQnUxNjJRRl9wdVhkenNRMmVvY3RhRjczWHNWTlg5S3J4ZlN4eXhXX2JNcVNBUEZVb28yRTBmQjN4RmV6UDMxZno0elc4QWY3ekZ4Uk5WdzZMc1l0VGQ2d0sxYVMtN2Ezc1hXZzRuaQ?oc=5"
+    },
+    {
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRS1aS0dkS0Y4SWZ2bjlKY09EdzFJSjJJMXlreFdpbVAzQkFuS290ekQ3SmlWVHU4R080WUxFV3JCLS01dWZaMDVpYTFBUTJSdzI1OHY0XzlmSUJWX1pZcENNRVRpWWtVTkdzMXhub0VaNVpiMVA2VGQ0RV9uNllOR1RrMHpmUlNmMFdINDUwYlRBN3lNOER4ZEh2LUVFNlZYNmRsRWdCU2VwOW5oOG9FVA?oc=5"
+    }
+   ],
+   "ko": "STMicro가 포르투갈 PICadvanced를 인수해 AI용 실리콘 포토닉스 역량을 강화한다고 로이터가 보도했다."
+  },
+  {
+   "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+   "link": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+   "source": "Tom's Hardware",
+   "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions. It is a pretty serious clash,…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.51,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 00:00",
+   "others": [],
+   "ko": "마이크로소프트는 10월 이후 Windows 11 업데이트가 구형 Sonic Solutions 광디스크 드라이버와 충돌해 사용자 잠김이 발생한다고 공지했다."
+  },
+  {
+   "title": "[인사] 방송미디어통신위원회",
+   "link": "https://zdnet.co.kr/view/?no=20261203220945",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]◇일반직고위공무원 승진▲방송통신이용자정책국 시장조사심의관 정영길- 2026년 12월4일자.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.43,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 22:09",
+   "others": [],
+   "ko": "방송미디어통신위원회에서 정영길 시장조사심의관이 일반직고위공무원으로 승진했다는 2026년 12월 4일자 인사 소식이다."
+  },
+  {
+   "title": "STMicroelectronics agrees to acquire PICadvanced by year-end",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSDI4NkZRNWxFd2VMTG5SdV9ZNFE1T3Z4TlZnVlZpLVFmZ044Y05STFlDNk05blRBWHpCdkVhbmJNdGJrakg2YnpQdGc0T2VIMG9nZGFNV2dCZlZYTWU4TlE2OUNVLWJyczBKa3g2cDdGZEl2MlhKcWZrUVNfdDd4dVlmdks1S1JLek15QnB1bm9BMTRreFQzWXdPdmdkZw?oc=5",
+   "source": "grafa.com",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 2.37,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 23:03",
+   "others": [
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qLVYtbW15TlNPaWRXOFUxX3ZxM0xxc29Xd0FFRWtscmJIQWZjRVBoRHZHSHFva2hzdHJXUExuVGtuUFNJLUt5UGk2ZnRTMnhiOE9QOWF1UlB6ZTdSdVlONXNQU1FJMWFCRUJhclQwaW1hMG1lenc?oc=5"
+    },
+    {
+     "source": "Minichart",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMTNFeW9oaElpUEpEV21WMXc0NnJfU0d5UlJxanFpenF4U0JHOW1laVI4MHJCbU5KVDRUQ0pJdHp2bXp3MmJ3NkEyaUZMeGFUM0R6eTNjQ0JfcEdQVDBzQjk1V0hnTk5zdDhTbkFCeld0cV80UDJLeDdWX3d2Q0tKX1lybF9SNExXaXZDeV9Vd0hFbTYzbHl3QkFVb2J2VzJyMjRVcXZYdFhBdVg1UVMtbDN6aGtkT1pFTzhTY1pzRGhDVDF1cVRoaUF4V3hsaWZyb3hzV2psY1JuSWZ3Szg3a2E2QjlvSnVqVmItVlQ5QkJ1Nm1XQnJEVGtZdjU1S0hy?oc=5"
+    }
+   ],
+   "ko": "STMicro가 연말까지 PICadvanced 인수에 합의했다고 grafa.com이 전했다."
+  },
+  {
+   "title": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQM0Qzek44Y05hYWt5aW9UbW9yaklZUWI1QzRIN0xaLV9qenhHYXhzOW85RmZPdF9Ha09kUWY3Y3oxSEJuLWN1d21hWGRHenhjYkc0cjlLNXRITU9DTkdQWGlNcnNFT1dzZXhmYUJjTExBVTU3RlB1YU95Rm1LbW9Jd2ZWY1lZR3N3UGxFSXdnNEdfUnBIY2txaktkQ0gxYldlaTMzX3Z6MVg1MEtCd3ZWY295bGxrLTBST2ZTelg3VEtaTzFTajJrOFI4TVMzejZzQ0lWWmtLYkZZaWo5OEtOS0g1ZHpGMEdWYjE4S3hSWU5IYVROSTBQQ0dfTEk1MXZTVng3WG5CdHhVT3Q0TXVGQjhvbm53UQ?oc=5",
+   "source": "STMicroelectronics",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.34,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 22:25",
+   "others": [
+    {
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFRVdE1hSlJMa3JjZVlsRWg4a21lcndETEtCQVo3R3c0U1gyVlN2OGpXSE9kblZuTjRWOTdGQ1Byak5ua1E2R2tERmE3eld0cnB6cHdkNTQwNmMzRGpNOW9zRTBNVGEyaEN0MENRMnp5b3V0YzVTZ0V1em9pWFc0TXMwcWI1d3BBZEV3SlhETHBJa2prQU5LaTY5MmRRaDNfdzJTRnI1OWRDN2w3NDBtTHk5RmZqZ0FTa1g5ektWVWRmeF9j?oc=5"
+    },
+    {
+     "source": "Kalkine Media",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWlnVDJsOXVjTnhmSFFDVDRVREREZ1dscDVVbm84Nk1TemVTVGVnSk54djVMOXBITXo2aXhqVGFuVl9iUWFNRGktZHN5dHpCc185WTloRjlXTlZ2aDVLRWhXd2VFLWpudmViMWlxaFdaU2JqajBlM3RPWEs1TC0wZlZHWHlxaVVWSDA1dGxSbk91dElSNUVzUUdSQ0xGMFE2MjdQTDBlT0NSRzgySWJOMm9LaS16YlBTRjhfTTkwZjZRQ1VLdWxiOUViZ1dFbFpiN2lza2Y2eGZTV3hfa21rcndjTlFVZw?oc=5"
+    }
+   ],
+   "ko": "STMicro는 PICadvanced 인수를 통해 실리콘 포토닉스 설계와 개발 역량을 확대한다고 발표했다."
+  },
+  {
+   "title": "6G kitchen menaced by RAT infestation",
+   "link": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation",
+   "source": "Light Reading",
+   "summary": "Telcos are demanding to know what 5G hardware can be upgraded to 6G. Without certainty, they want to keep their options open.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.24,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 17:30",
+   "others": [],
+   "ko": "통신사들은 어떤 5G 장비를 6G로 업그레이드할 수 있을지 확실하지 않아 선택지를 열어두려 한다고 Light Reading이 전했다."
+  },
+  {
+   "title": "[정보통신 미래모임] “AI 시대 창과 방패의 균형 깨졌다”…보안 해법은",
+   "link": "https://www.etnews.com/20261203000005",
+   "source": "전자신문",
+   "summary": "인공지능(AI)이 기업 생산성을 높이는 동시에 사이버 공격의 진입장벽을 낮추면서 기업의 고민이 깊어지고 있다. 11월 정보통신미래모임에 참석한 기업인들은 기존 보안체계의 실효성부터 AI 에이전트 관리, 보안 비용 증가 등 AI 전환(AX) 과정에서 직면한 문제를 공유하고 대응 방안을 논의했다. 주영흠 잉카인터넷 대표는 “공격자는 100번 중 한 번만 성공하면 되지만 방어자는 모든 행위를 확인해야 한다”며 “…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 2.22,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 17:00",
+   "others": [],
+   "ko": "정보통신 미래모임에서 기업인들은 AI가 사이버 공격 진입장벽을 낮춰 공격과 방어의 균형이 깨졌다며 기존 보안체계의 실효성을 논의했다."
+  },
+  {
+   "title": "[정보통신 미래모임] “AI 에이전트, 사람처럼 관리해야”…명령부터 실행까지 추적",
+   "link": "https://www.etnews.com/20261203000004",
+   "source": "전자신문",
+   "summary": "인공지능(AI) 에이전트가 사람을 대신해 업무를 수행하면서 기업의 새로운 보안 관리 대상으로 떠올랐다. AI에 부여한 권한이 사이버 공격에 악용되거나 AI의 잘못된 판단으로 보안 사고가 발생할 수 있는 만큼 업무 수행 전반을 관리·통제해야 한다는 제언이 나왔다. 곽거산 잉카인터넷 이사는 지난달 24일 열린 정보통신미래모임에서 'AI 시대의 기업 보안'을 주제로 발표하며 “지금까지 기업의 보안 관리 대상이 사…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 2.22,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 17:00",
+   "others": [],
+   "ko": "곽거산 잉카인터넷 이사는 AI 에이전트를 사람처럼 명령부터 실행까지 추적·관리해야 한다고 정보통신 미래모임에서 제언했다."
+  },
+  {
+   "title": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony “absolutely” contradicted what House committee leaders heard from Jensen Huang a day earlier",
+   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "source": "CNBC",
+   "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 5.74,
+   "outlets": 2,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 10:27",
+   "others": [
+    {
+     "source": "CBS News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkNuTkljSU9jaGhNcEZVUHBrVnQ2ZVBsN2lqUGRST2ZqNXE1amEzN1k0MTdSM0dSYVloZmIzWnNnZW5Kam0yaEZ2V3lIWU9UQjB2eW5EazF1YlotTUs1YTgzMlFmTkFwTVNpUXFfbGQ5MTZNb2FkbnpYVVBOZ2w5X0J5TVdnY3dSMUlRdDlIaFZDOWs?oc=5"
+    }
+   ],
+   "ko": "브라이언 매스 하원의원은 엔비디아 테터 법률총괄의 증언이 하루 전 젠슨 황의 진술과 “절대적으로” 어긋난다고 주장했다."
+  },
+  {
+   "title": "Jensen Huang was visibly rattled by Elizabeth Warren, who suggested he should be prosecuted if he lied about China sales; Trump mocked Warren for the “grilling”",
+   "link": "https://www.politico.com/live-updates/2026/12/03/congress/warren-huang-nvidia-hearing-01191561",
+   "source": "Politico",
+   "summary": "Senate Banking Committee ranking member Elizabeth Warren excoriated Nvidia CEO Jensen Huang during his public testimony Thursday …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 5.7,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 04:30",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    }
+   ],
+   "ko": "엘리자베스 워런 상원 은행위원회 간사는 젠슨 황이 중국 판매에 대해 거짓말했다면 기소돼야 한다고 몰아세웠고, 트럼프는 이 질의를 조롱했다."
+  },
+  {
+   "title": "Ford plans to equip its $28,350 Fathom electric truck with its hands-free BlueCruise system, powered by Latitude AI, aiming to democratize Level 2 autonomy",
+   "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
+   "source": "The Verge",
+   "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 5.49,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 23:40",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"
+    }
+   ],
+   "ko": "포드는 2만8350달러 전기 트럭 Fathom에 핸즈프리 주행 시스템 BlueCruise를 기본 탑재해 레벨2 자율주행 대중화를 노린다. 2027년 출시 예정이다."
+  },
+  {
+   "title": "Jensen Huang says his affair with Alice Huang lasted from the second half of 2024 until early 2026, and Kimberly Powell's employment status “hasn't changed”",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026",
+   "source": "Bloomberg",
+   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang, testifying in a US Senate hearing, disclosed new details …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 6.11,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 02:30",
+   "others": [],
+   "ko": "젠슨 황은 상원 청문회에서 앨리스 황과의 관계가 2024년 하반기부터 2026년 초까지 이어졌다고 밝히고, 킴벌리 파웰의 고용 상태는 변하지 않았다고 말했다."
+  },
+  {
+   "title": "Rep. Brian Mast alleges Commerce's Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs",
+   "link": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+   "source": "Axios",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 5.49,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 11:30",
+   "others": [],
+   "ko": "브라이언 매스 의원은 상무부의 제프 케슬러가 엔비디아의 수출통제 회피를 도왔다고 주장했으며, 젠슨 황이 중국 연구실과 문제적 관계를 맺었다고 지적했다."
+  },
+  {
+   "title": "Sources: Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6M loan the robot soldier startup made to Pathak",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC",
+   "summary": "Foundation Future Industries CEO Sankaet Pathak fired his co-founder Mike LeBlanc last week amid a dispute over a $4.6 million loan …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.79,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 06:40",
+   "others": [],
+   "ko": "소식통에 따르면 파운데이션의 샹카트 파택 CEO는 460만 달러 대출 상환을 요구한 공동창업자 마이크 르블랑을 해고했다."
+  },
+  {
+   "title": "DeepSeek says it may no longer make its top models open source, citing safety concerns including cyberattacks, chemical or biological risks, and manipulation",
+   "link": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+   "source": "Reuters",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.6,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 02:05",
+   "others": [],
+   "ko": "딥시크는 사이버 공격, 화학·생물학적 위험, 조작 등 안전 우려를 이유로 최상위 모델을 더 이상 오픈소스로 공개하지 않을 수 있다고 밝혔다."
+  },
+  {
+   "title": "China's MIIT releases draft rules to prevent users from developing emotional dependence on humanoid robots, like limits on “excessive emotional companionship”",
+   "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+   "source": "Financial Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.35,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 20:05",
+   "others": [],
+   "ko": "중국 MIIT는 사용자가 휴머노이드 로봇에 정서적으로 의존하지 않도록 “과도한 정서적 동반” 제한 등을 담은 초안을 공개했다."
+  },
+  {
+   "title": "Hyundai Mobis to Showcase Robotics Convergence Technologies Beyond Mobility at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1l5RzJTd2xSaVBPMmtzZUF1R0VJUmVITVRLRG5hd1NlR1JSa1pvRVV6blNlclhsSGQ0cElubHpLUnFfV01wdl9yYW8zY0lzd05RdDJ5eWdMQW5yRXNCYkRZYUJiNWdBb1JiRjV4bTZ1MWdZNHVVVmRhQVh5VlBoVG96aXJ2c2laM2prWFFhZkRNSEF4ZEdpZUZPaGtLbk5HMFZ1ZS1aOG9WaTNNdHhLclNvcnlDNW5wZml5OVZNWE96YlpOcGdsMERyTkJVZ3py?oc=5",
+   "source": "The Malaysian Reserve",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 3.55,
+   "outlets": 7,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 22:42",
+   "others": [
+    {
+     "source": "The Manila Times",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPemkxQlRiX3Y3ZjdqTy1CYThrTjNtUjZxdHFxTnlkX01NbVlKcVRBbWlodnJtUG1YV0ZwRUdYMERzRF9WMkhaRGk1cGRIU29hb3JpLXlNUDF5aUE0SG8xVXZIdXNRUWx2Zjh1RWIxcWRRZXU0VUgwNFJ3VWxvLXoxVUNNRGRsX0ZuTEpVcUNmZ0Q5anhNa0syMnNoREVURW1VX3J3TTJZbFNVSktISE9DNTIxUlF4eldHTmtjYnpYaGRkUlVQZkFCNjFjckNoYWxvQlgzZE83M2JvVWxFdnpjWVhZVXpkRUdHaXFLSjhpTFVIbU9MYVHSAfYBQVVfeXFMT3ppMUJUYl92N2Y3ak8tQmE4a04zbVI2cXRxcU55ZF9NTW1ZSnFUQW1paHZybVBtWFdGcEVHWDBEc0RfVjJIWkRpNXBkSFNvYW9yaS15TVAxeWlBNEhvMVV2SHVzUVFsdmY4dUViMXFkUWV1NFVIMDRSd1Vsby16MVVDTURkbF9GbkxKVXFDZmdEOWp4TWtLMjJzaERFVEVtVV9yd00yWWxTVUpLSEhPQzUyMVJReHpXR05rY2J6WGhkZFJVUGZBQjYxY3JDaGFsb0JYM2RPNzNib1VsRXZ6Y1lYWVV6ZEVHR2lxS0o4aUxVSG1PTGFR?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QSDVvVTFFdW9vdG5rdmhlUnE4MzFfWlgzcXdBSGRtT1pKYThXZEJocWxzWFo4MmlndVRhWVdleTBWUmd1UjBPT3l1eGZacWVOVXAyNnBSNm9hYi1OT25LaF9RLUFteHRKYWYwOFA4MVZBd2tUZEE?oc=5"
+    },
+    {
+     "source": "PR Newswire",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObWNhZGl6aDlLRlU3TFRmM0RZLU1UaTVYU2JNZC1LcUxfRFA5aWt0WTBpcHM0dEZJZTFDR0NkcXJzVDBaelREOGQyYjlzNHNmOFh4RlB0b0sxZm9BMUNTaXBDT21mSmppZGQySTJval9nMnViVXVYTXEyblFvYXZ5YzBpSjFBZEc0QzE5cXZEVTRDZnNselZVcERfRlIyVTU3b0QzMmpfbnlxZ1BUWFlJNUlnZWVuNFNxRl84Z0xaV0E2X3dTaHNyOHlfVTItTG1JN1I5RTRPajVETjQ?oc=5"
+    },
+    {
+     "source": "Aju Press",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWjBMREp4N084bzVBZGkwd0dwVENadl9tazEyV1Q1ZVhXZlRzbTZjeFJSQUFDSlBGVmJsQzRNX0FHN0pEZTZBVTJFYnF6UWZ1S3ZmdjJxaHJSdGc?oc=5"
+    },
+    {
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzdOT25rdHNPR1dlaU9BZjRiVUpWRnFCTlREcTU5d2hZV251aG5lb1NFMXBrLVZoVnJlRThGM3N0Zk55MEY3TlVPMWViZzBJcGl6WDdRdGRrcEp3cXR4TlVRaEIwM3Y3Zk1pbV9MRVY5Qm5wa0FzeGV3SDJsUGtzR3NB0gGWAUFVX3lxTE9lZXRHVmtxMmczWG5pU21ZVGRuYkhaNUtlVWxhN3o1YXMtWFlVR3MtcDFwTGhRUGcwMU5tQ2Vzb1JLd21CY3BaR29ycWxMRmEwbWpQUnV2RlRDWi04dkp0UnUzTVhJa0hjSHNUSnJxOWJuM2xqYXJkZnY0cE5IbDN2bkR3SldOazZsb2NCVDMtZFRNQmRuZw?oc=5"
+    }
+   ],
+   "ko": "현대모비스는 CES 2027에서 모빌리티를 넘어선 로봇 융합 기술을 선보인다고 밝혔다."
+  },
+  {
+   "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개",
+   "link": "https://zdnet.co.kr/view/?no=20261204035152",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 인공지능(AI) 스타트업 오디세이가 로봇팔부터 휴머노이드, 자율주행차까지 단일 AI 모델로 제어할 수 있는 기술을 선보인다.아마존웹서비스(AWS) 자체 AI 반도체를 활용해 현실 세계의 물리적 변화를 이해하고 예측하는 '월드 모델'의 기술 경쟁력을 높인다는 전략이다.올리버 캐머런 오디세이 최고경영자(CEO)는 3일(현지시간) 미국 라스베이거스에서 열린 'AW…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 2.97,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 03:52",
+   "others": [
+    {
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZ1RjT2p3R3p4UnA3QTV1WFYwT043Zmd6M0xEZ0VJd0VPMFhPMmpIc0ExNVhnbUxxLUExRGZma2dkaW0wVElnSGsyaDZFWkJSN0FyZUp3?oc=5"
+    }
+   ],
+   "ko": "AI 스타트업 오디세이가 로봇팔·휴머노이드·자율주행차를 단일 모델로 제어하는 월드 모델을 공개했다. AWS 자체 AI 반도체를 활용한다."
+  },
+  {
+   "title": "전쟁터에 투입될까?…군장 메고 포복하는 中 '로봇 병사'",
+   "link": "https://www.etnews.com/20261203000334",
+   "source": "전자신문",
+   "summary": "중국이 군장을 착용하고 포복까지 하는 군사용 휴머노이드 로봇을 공개했습니다. 중국 국영 방산기업 노린코는 오는 7일 개막하는 주하이 에어쇼를 앞두고 군사용 휴머노이드 로봇의 시연 영상을 공개했습니다. 공개된 영상에서는 로봇이 군장을 멘 채로 포복하며 폭파 장비를 배치하고, 로봇견 3대와 협업하는 모습을 선보였습니다. 광학 및 레이더 센서를 탑재해 자율 이동과 순찰이 가능하며, 광섬유와 5G 등을 통해 다른…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 06:00",
+   "others": [],
+   "ko": "중국 국영 방산기업 노린코는 주하이 에어쇼를 앞두고 군장을 메고 포복하며 폭파 장비를 배치하는 군사용 휴머노이드 로봇 영상을 공개했다."
+  },
+  {
+   "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+   "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+   "source": "Ars Technica",
+   "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.71,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 04:50",
+   "others": [],
+   "ko": "우크라이나의 로봇 투입과 러시아군 사상자가 모두 역대 최고치를 기록했다고 아스테크니카가 전했다."
+  },
+  {
+   "title": "Hyundai-backed Motional launches fully driverless robotaxi service in Las Vegas",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrMy1lOTlWTGI5NUJlQWJZMzd4YU5RRjd6RjVnS1RJWE5fZVA3TUk4S2tCNkotbGdlRkRkeUVrT2twQ2xvd2wtSW9DUEt3czNhRFQtdXE5dw?oc=5",
+   "source": "The Korea Herald",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.55,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/03 20:12",
+   "others": [
+    {
+     "source": "Electric Cars Report",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa05qbXc0R0NXUF9nT0JZREw3Wm54ZEZwcFc2SzVyd2pEZm5Ob243SXltT29WT0dpYjk5M0tmcHdleEYxLVgyOVlhM2VJQmx2bi12U2V3UmNXb19Bd05CWEo4ZTc4aVFzb2FrdVZyaWVWNWtXZEE2clpVSTlDZXZYQVNLNFRIN0dKcFlGdkVhQ3FQRU4yalE?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWG1IRGx4aG8zb2YtUXg4UU1wbnowYVBSaUU1TE4wcHlLZEhmVFhYYTZLUG1nZm5JODlPUldsWG9zR1gxOTdKNEdUaVM1b0NPcVFrNDNvT090c0ZsWTZnRU12bFBUVFlhdWFYMXd4dko3WmdnM0E?oc=5"
+    },
+    {
+     "source": "The Korea Daily",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdklRcmN5YlVFRTVkTzBrbnM5bVNEWnBGMlJUcUJHbnNrLVBTeVh5bFFTLUs5SzltMTZJVzJVbzJfY3V3akRoVVNHX0JUaGZhLVdxQkZzR1pFSFVHeW1McnU0aDhGaFVMcXc?oc=5"
+    }
+   ],
+   "ko": "현대차 지원 Motional이 라스베이거스에서 완전 무인 로보택시 서비스를 출시했다."
+  },
+  {
+   "title": "Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2lTS0FjQlBuWjZ3dlZQMU5RWFQwSEFmb0RwU09iLWowMHI5Y1Rkc004TW1KeGVqOHNleEhWNlAwM0FzUnRFYkRnWnhwTk1rLTkxWFZBMlVZTlU4cFV6a21WNlllSzBJT2tpN2pQQzJ0X01iNWRjY01WTXAydWtXQldjQWowdHB5b1oyNFpFbVdUSmc?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.54,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/04 03:04",
+   "others": [
+    {
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMG1UNU5hLVdvNjNVclZjTWoxeTFRdjN3RFBpZmtwVjEtSHI5MTQ1aGlaXzRadXFhWkZkNGxseWpyZGd0OWNLb1NLV3AwaDFRa2c2NHMtUGR2clJYc1l2Y2pMWW9zSl9YVkNmV3RPQU9KT0ZfOThIYWdLTWZ6ZG5GOENzb0h0bUJPcWlNQWtEX0ZTLW9vLTQydTZOZHAtZk5WdVhEdDhnVVJQYktVa0E?oc=5"
+    },
+    {
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkVUWkt2U3ljd2s4dXJ0TGFnMk1ySDkxZGN2WWN2WWI4WnZWV2dCcGluc1RRdy1jbXdMbFFwNDNmMm1oVURENWd2Z25zM20xVmpOSl9KZ0Rfd29sY1NfM1M3X2x2YVQ4SWdqNmFFNm9FYndHMGdpSHg4R0V2R1RJUlR5ZnFNaUZuMFdTYlI3ekExeWQydkptWFhmYmc3QnF4QkVOcHZvUy1hbTVObHozclpSV3lZdDVQUEhQZ1Vua0IxVnlTY1lDcGZZVDAwT0M2dzNzc2Z1dGxtMDBSTEtIT19SVUxMUQ?oc=5"
+    }
+   ],
+   "ko": "야후 파이낸스는 테슬라의 로봇 사업 베팅이 커졌다며 투자자가 다음에 주목할 지점을 짚었다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   3,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "AI": [
+   0,
+   3,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "통신·전송": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "반도체·아키텍처": [
+   2,
+   4,
+   5,
+   6,
+   8,
+   13,
+   27,
+   28,
+   16,
+   29
+  ],
+  "빅테크 리더": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8,
+   30,
+   27,
+   28,
+   31
+  ],
+  "로보틱스": [
+   14,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40
+  ]
+ }
+}
