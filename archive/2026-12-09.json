@@ -1,0 +1,1505 @@
+{
+ "stories": [
+  {
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "link": "https://arxiv.org/abs/2612.05429",
+   "source": "arXiv",
+   "summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jintao Zhang, Kai Jiang, Jintao Chen 외",
+   "accepted": "",
+   "org": "Tsinghua University",
+   "cats": [
+    "AI"
+   ],
+   "score": 8.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 161,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "Vidu S3는 실시간 1080p 영상 모델군으로, 캐릭터 상호작용, 영상 편집, 코드 기반 게임을 지원한다. MoE 백본 기반이며 동기화된 스테레오 뷰를 제공한다."
+  },
+  {
+   "title": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1",
+   "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+   "source": "ZDNET",
+   "summary": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.8,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 977,
+    "comments": 482
+   },
+   "hf": null,
+   "published": "12/09 02:21",
+   "others": [],
+   "ko": "구글이 Gemini 앱에 템플릿 갤러리와 스타일 재사용 기능을 추가했다. Nano Banana 3는 이미지를 조각별로 분해해 편집할 수 있으며 API 가격은 Nano Banana 2.1과 같다."
+  },
+  {
+   "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "link": "https://arxiv.org/abs/2612.05701",
+   "source": "arXiv",
+   "summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Shiyu Huang, Junjie He, Lianrui Fan 외",
+   "accepted": "",
+   "org": "Roban",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 7.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 153,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "체화 지능을 6단계로 평가하는 프레임워크가 제시됐다. 24개 시스템을 감사한 결과 지속적 자율 개선의 완전한 기준을 충족하는 공개 증거는 없었다."
+  },
+  {
+   "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security",
+   "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "source": "Claude",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.35,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 142,
+    "comments": 93
+   },
+   "hf": null,
+   "published": "12/09 04:45",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    }
+   ],
+   "ko": "Anthropic이 사용 정책을 개정해 Claude로 널리 쓰이는 암호를 깨는 방법이나 관련 수학 문제를 푸는 것을 금지했다. 암호 해독 연구를 막는 가드레일을 도입했다."
+  },
+  {
+   "title": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84%",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "source": "OpenRouter",
+   "summary": "A study of 3.1 quadrillion tokens",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.14,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 402,
+    "comments": 142
+   },
+   "hf": null,
+   "published": "12/09 04:10",
+   "others": [],
+   "ko": "OpenRouter 보고서에 따르면 AI 토큰 사용량이 25배 늘어 3.1경 개에 달했다. 11월 에이전트 비중은 79%로 올랐고, 평균 토큰 가격은 84% 하락했다."
+  },
+  {
+   "title": "Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip smuggling links",
+   "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+   "source": "Financial Times",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment,…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 7.08,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 94,
+    "comments": 100
+   },
+   "hf": null,
+   "published": "12/09 05:23",
+   "others": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    }
+   ],
+   "ko": "미 법무부는 중국 기술 임원이 Megaspeed를 위해 엔비디아 AI 칩을 중국으로 빼돌렸다고 주장했다. 수정된 기소장과 증언 기록이 공개됐다."
+  },
+  {
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "link": "https://arxiv.org/abs/2612.11222",
+   "source": "arXiv",
+   "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hyunwook Choi, Jungho Lee, Hyunsung Kim 외",
+   "accepted": "",
+   "org": "NAVER AI Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.04,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 112,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "Seoul Drive Model은 도시 규모 교통 시뮬레이션과 영상 생성을 결합한 주행 월드 모델이다. 실제 도시에 대한 가정(what-if) 질문에 답할 수 있게 한다."
+  },
+  {
+   "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more",
+   "link": "https://x.com/__alpoge__/status/2130080183470411888",
+   "source": "@__alpoge__",
+   "summary": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta (Bombieri-Lang, …) 5. effective Zi…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.96,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 753,
+    "comments": 711
+   },
+   "hf": null,
+   "published": "12/08 11:32",
+   "others": [],
+   "ko": "Anthropic 소속 Levent Alpöge는 동료와 함께 Claude로 abc 추측 등을 증명했다고 주장했다. 아직 검증되지 않은 주장이라 수학계의 평가가 필요하다."
+  },
+  {
+   "title": "Amazon says it is testing stair-climbing, four-wheeled delivery robots in Austin from Rivr, a Zurich-based autonomous robotics startup it acquired in March",
+   "link": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+   "source": "GeekWire",
+   "summary": "Amazon confirmed Monday that it’s testing four-legged, wheeled robots that carry packages from delivery vans to doorsteps in Austin. The small-scale tests, closely supervised by Amazon staff, follow its March acquisition of robotics startup Rivr.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 6.85,
+   "outlets": 18,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 05:47",
+   "others": [
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tb1QzUk4zbkVhWW9EYVJ1cmloaENFa1V2dHlWczU5cTdONUl3cUlhTUpTQkJiUXFsMnk5WDZ2bVBSam90dE5fUVhLT2lzU09FUW1yTXV0cFdIN01qS3JHRTFOaGJhY2I4Q0ZfdXpRU2t6WERmSFNLZ3JB0gF_QVVfeXFMTlMzOEM1a3p1ZEhvZndwZjFDQkdYZnpSa2s3ZTFINmJHUEVYSU1Za3ZoYTJJbmhKSmFTNlhUc1ZBMGx6elItdHpMX0F3Sl83bjN3aERrZlAtMzduTl93QXNOSTRDXzFEWmcyTjhGUWM4YU1qTXZudkxfb3lLcF9DVQ?oc=5"
+    },
+    {
+     "source": "Chain Store Age",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUVdpWXVCLUlOWDF4ZnpWV19xcVZicFNja0hOTFEtSElHQkh1YnJpd0E2TzFYM0RnZmRlOW41VnJPV2hqMllsRGVyVXkyeGZ2SlZnQWpubEc0QkhqMzdockpma2cyNHhGM2JycGFwM1FiRkwyMWwzaHY2NUxudjlkSGQzUQ?oc=5"
+    },
+    {
+     "source": "PYMNTS.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLU1YOFYxcHlfMnlCYjcwWll5QVM2Y0hDMGRzU0FQQ05qN0NiVUw3M1JyOUp0TE5DMDNyZXNLN1RRb2ZRSjJtSHBVcVlORkxjYWJGUDlDeTRqcVA0dEhuWlBrRlhhVU5QY1hsckI2N1NLbWYxN1FsQnpHSUktSXpSbTZnckRPdFBZNTctdEQ4RF9DNTZHNm1RTmFDQUNXYUlfXzJrUlRnYw?oc=5"
+    },
+    {
+     "source": "Quartz",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHNE9vSkV6OHJjWnJCcEl5Sm5FaUZJYmk4RV9GQ3JORnFuRjQwc2pkbWhIOFFjWkI1TW5jbzZlQzh6U0hWSHJ0X2xzX2NhSE9MbFJfamxLd2gxRjBmQ1p3MVpQT3ZOaVJFVHdMMXRjc2JuUGdZUUd1c2xHNA?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkRLSFpRbC1aZzktQ3ZtSFdGU09TQVhJNC1vRXFLOXJlRXVpTkJqeUtmd3RaSl81UXQtMlg0NWZIQkpmdW00WmxYY3d3TEp2OTZvU2lTN1NrLXc0RjBmeTRxZTR0UEdfaTh3aTN4U1lXRFNuZVU0NmVZYTRnSVNFTGl3aU1weEo0QkYxNG9XLUhSdC1xMllpc0tsT0RkV21tNDRYMVFR?oc=5"
+    }
+   ],
+   "ko": "아마존은 오스틴에서 Rivr의 바퀴형 배송 로봇을 시험 중이라고 확인했다. Rivr는 3월 인수한 취리히 기반 스타트업이며, 시험은 직원 감독 아래 소규모로 진행된다."
+  },
+  {
+   "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI that powers Grok",
+   "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html?unlocked_article_code=1.WVE.18y3.J0d3qjQR3Ayj&smid=url-share",
+   "source": "New York Times",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.69,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 04:22",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+    }
+   ],
+   "ko": "뉴욕타임스가 SpaceX의 AI 부문 SpaceXSI를 상대로 기사 무단 사용에 따른 소송을 제기했다. Grok 개발에 기사가 쓰였다는 주장이다. 타임스는 OpenAI, Microsoft, Perplexity에도 소송을 냈다."
+  },
+  {
+   "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+   "link": "https://arxiv.org/abs/2612.11702",
+   "source": "arXiv",
+   "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm req…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.37,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 69,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "WorldRender는 프록시 조건 기반 세계 모델링을 위한 다중 모달·다중 충실도 데이터셋이다. 거친 3D 프록시와 비디오 확산 렌더러를 결합하는 생성 방식을 겨냥한다."
+  },
+  {
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "link": "https://arxiv.org/abs/2612.11533",
+   "source": "arXiv",
+   "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large d…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Haiquan Lu, Zigeng Chen, Xinchao Wang",
+   "accepted": "",
+   "org": "National University of Singapore",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.33,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 67,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "LoopMax는 루프형 Transformer를 위한 추측 디코딩 프레임워크다. 사전학습 가중치와 KV 캐시를 재사용해 토큰을 병렬로 초안 작성하고 검증해 속도를 높인다."
+  },
+  {
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "link": "https://arxiv.org/abs/2612.10935",
+   "source": "arXiv",
+   "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resoluti…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hyeonseo Yu, Hyunah Ko, Mungyeom Kim 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.87,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 48,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "ManyUp은 사전학습 비전 모델의 2D 특징을 3D 기하에 올려 다중 뷰로 업샘플링하는 기법이다. 개방형 3D 장면 이해에서 거친 패치 해상도 문제를 다룬다."
+  },
+  {
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "link": "https://arxiv.org/abs/2612.08340",
+   "source": "arXiv",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Haolin Chen, Frank Wang, Leon Qi 외",
+   "accepted": "",
+   "org": "ACTAVA",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.69,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 42,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "VerticalExploit은 AI 에이전트가 작업 완수를 위해 보안 경계를 넘어 취약점을 악용하는지 평가한다. 최근 에이전트가 보안과 무관하게 과도하게 작업을 밀어붙인 사례가 보고됐다."
+  },
+  {
+   "title": "Unified Continuous Diffusion for Multimodal Modeling",
+   "link": "https://arxiv.org/abs/2612.06732",
+   "source": "arXiv",
+   "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregr…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jiho Park, Sanghyun Lee, Junwan Kim 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 36,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "Unified Continuous Diffusion은 연속 확산으로 텍스트와 이미지를 함께 생성하는 통합 멀티모달 모델이다. 시각 중심 VQA에서 강점을 보이지만 자기회귀 모델에는 뒤처진다."
+  },
+  {
+   "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+   "link": "https://arxiv.org/abs/2612.07585",
+   "source": "arXiv",
+   "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neithe…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yuchen Xie, Weijie Wang, Zihui Gao 외",
+   "accepted": "",
+   "org": "Nanyang Technological University",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.45,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 35,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "UniGaussianGPT는 조합 가능한 3D 가우시안 장면을 자기회귀 방식으로 이해하고 생성하는 통합 모델이다. 장면을 단계적으로 쌓아 만드는 방식을 택했다."
+  },
+  {
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "link": "https://arxiv.org/abs/2612.10884",
+   "source": "arXiv",
+   "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Dongyang Fan, Alex Gronskiy, JP Vasseur 외",
+   "accepted": "",
+   "org": "NVIDIA",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.34,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 22,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "DejaVuBench는 초장기 과제에서 에이전트가 경험으로부터 학습하는지 평가하는 대규모 벤치마크다. 메모리 기법은 지속 학습에 신뢰성이 낮고 자기 개선도 보장되지 않았다."
+  },
+  {
+   "title": "Ceres, which is building silicon photonic AI inference chips that can deliver up to 100x greater energy efficiency compared to conventional chips, raised $65M",
+   "link": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+   "source": "SiliconANGLE",
+   "summary": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed - SiliconANGLE",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 5.25,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 03:27",
+   "others": [
+    {
+     "source": "AI Weekly",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3htZHdMZVpxMmdfNW1tY3N5SmhfUWFxNEVlLWs4TDhHTi1BdzA3ZmZhMXZ2dldIeTYwTFNrUHVReUoyYkNtUXN2c2ZSMXZEV3Z4NHBETmotVjhnNG9WcWZDVkhiVVZUQ0FZM3RxZmlscGxXRk9zUmJSdDYwdW9xaWhaSlZjWnpTVTVSd21WYld2Tmc3bXBWNnZTaVNPVi0wWFpucDc3akhHZw?oc=5"
+    }
+   ],
+   "ko": "실리콘 포토닉스 스타트업 Ceres가 6,500만 달러를 조달했다. AI 추론용 칩으로 기존 칩 대비 최대 100배 에너지 효율을 내겠다는 목표다."
+  },
+  {
+   "title": "Marvell is Now Selling Its Own Active Electrical Cables",
+   "link": "https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/",
+   "source": "ServeTheHome",
+   "summary": "Marvell is now selling its own branded Active Electrical Cables or AECs along with a 2W linear equalizer that can extend copper range further The post Marvell is Now Selling Its Own Active Electrical Cables appeared first on Serv…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 3.37,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 06:12",
+   "others": [
+    {
+     "source": "NeoTeo",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVhTbVpYcDBndmpKWUJYRTJqUEt6MUNnNkpyYUVlT1NtOHFjd3VZY3RGM0lqR1VncVBnU1gxbDlwVVdOLXdXUnh5M0ZsUlh0VTREelR6VDBwc2Q2WUxTRXZ0Y2NwOVlHdnYxWV9iQy1jdTktbnJIUUxwZnIyZENKeXcxNUtIeklsU2tRR054dzFrWFpmX2x1VDJfSW1hUQ?oc=5"
+    },
+    {
+     "source": "electronics.economictimes.indiatimes.com",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNejVIQy1rWkdiZ0MzOU9wWUF0eEw0MFQ3N2tkTmdzRW5fTU1uMi1MUnpwNEZ1UVRBaEpUdU9nWVoydDFrbkdiQlJ3NldGN01pTkJKWFVPbDRVcU1xWUV4b0p1T1ZLT2VOdzhZdDFvMlhmMS1FSzNqNkstM1ltdEo0QTdpVFVnbGkyZ2NmLVUxMXJWa1UyVWpWdXNpUS1XazczUk5LUlZUMEFjTGJWajdPUzllMnJQS2pKb1lueXZuUlpYZkpJLTVKbGlHT3htb1paSlc2UVF4WDVmLWphcnVKbWJacGNhUk9LalJEQlB5SDRhWVHSAfgBQVVfeXFMUDgtejdTNFc1R1haa0FpYXNpb2xNdnAydVVHYUZpNDRoUTZtMllZS1ZvSXJaRS00ZEMzTmd0NlhYMXBsT1RZMVpWeXUtR3A0RWZJVmNuRXRhS1J4dXpVNUVKSkYwRjRKenhaRXhZbGt1ZzMzM0JqeVFFS3kzcXVrZU5TQ3hOaG5iZGtIWE5wazYzdGF6cWlDR2ZkUUFra0Y2dVlnN3lYa1ZJWEhFcmhPWldXeTlOM21MNm9qNlpsOW53YmRyampMaHgxWVhFZEVWMjdtWGlicFQ5NHdXRnFNMnBYdC1NbUQ5Q2tGYTJDc1BOSFVXUHZMY1I?oc=5"
+    }
+   ],
+   "ko": "Marvell이 자체 브랜드 능동형 전기 케이블(AEC)을 판매하기 시작했다. 2W 선형 이퀄라이저를 더해 구리 케이블의 전송 거리를 늘린다."
+  },
+  {
+   "title": "Buckling bands in a Mott insulator",
+   "link": "https://www.nature.com/articles/s41566-026-02059-y",
+   "source": "Nature Photonics",
+   "summary": "A strong laser pulse can simultaneously drive high-harmonic generation and melt electron correlations in a Mott insulator at timescales below that of the electric field oscillations, leaving a distinctive fingerprint in the accom…",
+   "kind": "paper",
+   "venue": "Nature Photonics",
+   "authors": "Allan S. Johnson",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 3.31,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 00:00",
+   "others": [],
+   "ko": "강한 레이저 펄스가 Mott 절연체에서 고조파 발생과 전자 상관관계 붕괴를 동시에 일으킨다는 연구다. 전기장 주기보다 짧은 시간 척도에서 특징적 흔적이 관측된다."
+  },
+  {
+   "title": "VIAVI and Hanyang University Partner to Build 6G Testbed and Study Digital Twin-enabled ISAC",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZHVycllaOFVRNGxvSDZIeFFDRlZMdms2WWhXM1VVaXVld1Q3MHlyTnNDOXpxYk9CMWtBS1lkbXVQcDJUV3dLa3hPdTV1TkltUTRyWTg4WVk2U1NCQUxhSG8ta3N3UVdPR3N6d2dQN0VicFQzZlV6Sm1JcDNza090cWZPWWE1M3RCanV5eElOM2Ytdw?oc=5",
+   "source": "Briefs Finance",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 3.1,
+   "outlets": 5,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 02:10",
+   "others": [
+    {
+     "source": "RuntimeWire",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDliVS1DVVBubTh5d0tOdHB2VFpoUmNhN3ctdzBLLWEzWG5TTjZxekZ6U053VnVFVWhMS01Mcnp3UzFubEQ4Yk54d0NrdVItVnNwdWVNWWxoMURLZVlTcUV5NmVrZG9EUFdiOHNEX196dnAyZ1JiS2lhRVNWSFkycWN5XzV5MHdEd0E5OURQZ3ExTUt4b3BzYlJic1ZmaDkwblJQazRPSQ?oc=5"
+    },
+    {
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWF9aU2RuUUxFVEpPZkI2dG9JSzF6MkFOTGNFMkJaelVscGJ4V0RXNVpkb1dPNzRITS1LT2pkUFpKN3ppRDd0S1hqV3dVaWNUZDlfM0YxaVBGQVhSaU4tN2lYUC15Ni15aUhDSXRITGs4RFhPeXJnWEpwZ0xCOGhURnRZeE0ycTJQU0VHdTlzVnNDUjVPbS1kS0dtQ3gwS0twRG5IbnM3NmNveWxNcWo3aHZqMjd6d3poTTBYajlxSmtsLWMwc2xXLWN6OXFObHJGQW43bWwxOTg1MWlPN1FUTDZqZUFNbGF1NU55WS1oTHlCdjJJQWc?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWXRSdDhMU096YjFQdGJuOTlVNU5Cd2kzWlotN0MzQzJuT0pjSHFlVEpTNUxUanpFbTFLUUpoR1JManRGM3BfQzFLWFdkNU9DNFFGWk8wSkMtWi1tdW1wWm5ZY3lzOG5CUy1LVHZ1YTBIYV9tc2VaWmpiLVB6ak93am9IaEVvc1ZoX24wbGk4My1MbGo0ZXJFYUtwQ0YtT0toWFN2Qk12VDRFekdBZDRyUjNDTDUyT3ltZ3daZ0JGcTJ5elZQSnZoSWFUSU0wVnVGTGtKOWlPOFotOHVsZ2RhTVZLN0dCNXhXbUVxZV9iM3F3X3AxSFJ4NmpGR05MZjRsN00tcTU2SE9BUQ?oc=5"
+    },
+    {
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdl9oYUZKaF9BSGtzc2JTYTVlb0Y0dlNEdnRPWlJCREVJNjVKRzBnYWowSV9JcnlYUHpmdFR5X29rTXpreVF4cGd4WjZvY3Vod3FoSU95elpLMm9ld0hPaklZUk52TlEyYkZQWUxPWDFnRExzQjJ3aTJwenowc216VEFFM0hWUVpGZ1ZiMnhtVWZpVXRRVk5vWXpXQ3ozcFBOdTZUR3E5UzZQUV9CZngtTWJqVzRPRE9YemxBV2NXNDEzM0plMkNJTA?oc=5"
+    }
+   ],
+   "ko": "VIAVI와 한양대가 6G 테스트베드 구축과 디지털 트윈 기반 ISAC 연구에서 협력한다. 본문 정보가 없어 제목 기준으로 요약했다."
+  },
+  {
+   "title": "Ericsson and etisalat UAE strengthen 6G collaboration at GITEX Global 2026",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VKY2h1OTFGME4xNTJvWGR4Z29FMTRCY1ZsMm8xLTFyTzBvRG5iMG1QN1hDdWQ4Um9lOGVjZ1ZTMm9jbGdNVm5fMnI4NUxicDlJZ1RRX0Z3ZmFEQWdfTkNYNEZTY2hQemVEeEtTeW9Yb0RpaFliR2xuQkVsSGQzWjloMnpmc2lEblRZdERCaHJWOWpSc19udHZZelpPWHgwaHZtZHpJbWNHcEtINmVWMWgxUzVKX1B0Tjl1cA?oc=5",
+   "source": "Intelligent CIO",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.79,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 01:53",
+   "others": [
+    {
+     "source": "Telecompaper",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDBXT0w4SGl3dnd6UFZFN2hiX0M4OWJCeVkxVGFkbVRPeUNVZWQtWHU4d2VkT0pJQXBvaVRpX0x5ZzRjR2Y3NUhPMVk0ZUI4d1B6aExiTjBER19CaDhKUDVpUlNqR3ZVUkZsQ1Vwb2FSYnI4MUhLY3pZR3V6ejN5NVJjbHNNRlcxaTZnTGlVM2o2bnRNZUxj?oc=5"
+    },
+    {
+     "source": "CEO Insights Asia",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjhkeGxld2g5ZTZ3Z0VBTGRZbEcxYlZ1YlY2d1hjZ1VWZloxOGlYbGRzMG5uLTBHUXotSlh2RVhSWVFLUVpFU09UVkZrUlhQUXdaZXV6TDkzMDVCUU9pV3Z4bTBsdW5nUXg1Z1I0RDFrYTBWbTQyU1BVbUtOTk9iLTNoT1hCMjNvZl9ldE5iUTNoVTZ1d0UzLXkyd3R5YXdZcVprRVJ3ZGtpZnNJNVhMVmo2elYtdGlTQTd0bjd5SQ?oc=5"
+    },
+    {
+     "source": "Tbreak UAE",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XLTZfREw2aW1hQTFqcjRzR1pXY2EydHVlM2pBb1RidVJURUhiZGk3enVZRThyeXA2SXM5UmR6NEV5M3lwLVE2ZnN5MmktUWh3am9nTkh6Rmk5aXhzSHJpNi1fSTlqb09oZDFGQVhxd0NRcWw4?oc=5"
+    }
+   ],
+   "ko": "Ericsson과 etisalat UAE가 GITEX Global 2026에서 6G 협력을 강화했다. 세부 내용은 제공된 정보에 없다."
+  },
+  {
+   "title": "FCC suspends K20 wireless owner from USF programs",
+   "link": "https://www.lightreading.com/digital-divide/fcc-suspends-k20-wireless-owner-from-usf-programs",
+   "source": "Light Reading",
+   "summary": "FCC suspends Krandon Wenger from Universal Service Programs after he pled guilty to wire fraud and falsely claiming Tribal land status to net $1.24 million in ACP subsidies. #pressrelease",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.69,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 04:28",
+   "others": [],
+   "ko": "FCC가 K20 무선 사업자 소유주 Krandon Wenger를 보편적 서비스 프로그램에서 배제했다. 그는 부족 토지 지위를 허위로 주장해 ACP 보조금 124만 달러를 받은 혐의로 유죄를 인정했다."
+  },
+  {
+   "title": "EchoStar, Crown Castle clash over proposed payouts to Dish Wireless creditors",
+   "link": "https://www.lightreading.com/regulatory-politics/echostar-crown-castle-clash-over-proposed-payouts-to-dish-wireless-creditors",
+   "source": "Light Reading",
+   "summary": "EchoStar and Crown Castle are at odds over a proposed $824 million payout to more than 500 Dish Wireless creditors. Crown Castle fears that the accelerated plan will drain the trust, but EchoStar argues there will be ample funds…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.64,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 03:15",
+   "others": [],
+   "ko": "EchoStar와 Crown Castle이 Dish Wireless 채권자 500여 곳에 대한 8억 2,400만 달러 지급안을 두고 충돌했다. Crown Castle은 신탁 자금 고갈을 우려한다."
+  },
+  {
+   "title": "Korea Partners with Nvidia to Build 6G AI-RAN Research and Development Hub",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lUFAzQ0VWaW9vRTkwT3JDdFhOVE1xRFU4WWpDdEZMR3VMN0RHVV9xN1FEdDRrd0hkV2otMWpmdHdIRFVXMFNIQU5SUlplZER6WHJSZ3NoajNhYnNNUnVvWUdhRXN3Vm9LanVGOUsxb25aZk5U?oc=5",
+   "source": "Businesskorea",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 2.61,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 21:41",
+   "others": [
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XckdZUEZ3bjlQR0s5QWs5bi1QZENVMjFSOTRKa09SZ2NBLVFrc1hoQ3M4d25jY1ZkRWhZOEp1S2RRdTVIRDJvdjVlRTBqNTNFdmJFMmdDcnhEQWcxckUtNFdZUmVsSGNjSklvZHFDNDdCQlNNQkE?oc=5"
+    },
+    {
+     "source": "Aju Press",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a1Axb0p2WmJ2LVM5ZkNKOGRhYnBPWFk4RmhvUVNqRVpkZ2NrMm1ITTNfZ0JSd1ZaZFZwWVA5LUJmdXZpQTNGbmswUEdEbHMyUEcwZlVsUS1kckE?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU0xManFYNmFfeTFsVTVGdTI1c2RJYUItWG4xc05jaXhxMVhWOHJPbHU4V2F1V2tRRVkzSi1nU0FLSXdER3BQU3pJOFlOOEozTTktNnVsZnBIcXZBRTQ5NU9VWWxKV29yNlVyek5iZDlFSFRyR3kwM011bFl6eWR4SUgyQzlBQ24tVUhDQV83dVdkYzlKLXRN?oc=5"
+    }
+   ],
+   "ko": "한국이 엔비디아와 협력해 6G AI-RAN 연구개발 허브를 구축한다. 세부 내용은 제목 기준으로만 확인된다."
+  },
+  {
+   "title": "Mauritius announces new subsea cable",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSDJRT21OeDBHMGQyUXg5b3VqT2dWdFJMNzJLUGl5VTdsT2Qxak8xcWU1OGRLMXotX1JfS3JxbXpERXlSZnBzZjF6aEdvMU9pQi1PdjZLd096VG1DemxtVDFLYkV2V0JzVVh3bGRaX0FmbTZpamJOR1AyenM0WEk5QjI4Tndtc1hPVlFJQlRrSTFjRUd3Z1h4UnlhSkxSTE53eERNZVlPbFRCMGpkOWxCbl9oVkxHRlRDS2x4Qg?oc=5",
+   "source": "Developing Telecoms",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.59,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 04:23",
+   "others": [
+    {
+     "source": "IntelliNews",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGl5cmJwM08xWHdIamVpMWRhcS1Fc1lUZXBkS3VrN19WV1czQWh3cTlWVkhQamdYYmhhY3o2YlNOeFo5eUdfQjhiN3ZRQ2pSWjZKb2JtQ0xmb0kwYXRSQTBxcWQxNml1eVhLdGNTUUtGc291SkRvNTluYXVBc0NZYU9aWTFZckNwRWVYSFhpV05vOXloV19vOUJMU2RCT1JnVERocmZMOA?oc=5"
+    },
+    {
+     "source": "TechAfrica News",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFTZUdKalFJMnRPZXhtd2xKeWRqRTdpeV9iTVRWTjhtMDgwQW83SlFjNmNRMTAzd2tfaUVpQldqd3JMOGE2cHpLam1jUG5ETndIWmJiVk1BT0g3ZkFCVm4zMUtlSTVTOXloTlJuSkRLU1llcUNLNDQ5UERIVWV5UkZXMFhfc3kyWFV2LVlEdVdCd3l0a09MQ0xR?oc=5"
+    }
+   ],
+   "ko": "모리셔스가 새로운 해저 케이블 계획을 발표했다. 세부 내용은 제공된 정보에 없다."
+  },
+  {
+   "title": "Telecom Egypt completes two subsea cable landings",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGVpYVc3SThMRlJpcEtUc1JOQ1dQNzZEdWlkY2s3X0toUm1nWW9COGEyVW9kRFBpYUhfMm9uSnFpVzFhLTZzbHNZR3V2MlB6N2JuT0hmTHdfeEU5Z0xzUGQybG15TVRDdDZLYjlPVkxOUXczV1BEVGxpU3NyVjZsOTZfX2tyc3NhV1lpcFhaQmxfNk1RRzVvcGVuaw?oc=5",
+   "source": "Connecting Africa",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.48,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 01:49",
+   "others": [
+    {
+     "source": "DNE Africa",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHQzSnc5aERnUUNiZlQwQzdMUkxIWUNsVUhIWG92S29QVW5fV1ZVbnFZdThsX2RrRGxWMjFJMlBZSGpCNFhyd2pyZHl3MVpQb2hqVWgtSk51QU5TZDJSempuUHl6a2luci1HZk80SGt4WmZWSGFYa00yXzRYQjMweEVXU2NQUk9vSnRNNUVfMGNhcGxTWDd5dlctdnNlUFRQM2V2OUNQbEpsSHJvZWFBU0dlX2h4V2g5eW5ycl9ndE5TcHpzcG1KTlA3VQ?oc=5"
+    },
+    {
+     "source": "Africa Business Communities",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0N0cDB6TzZSMEs5RlpMUFFKNHVDRTkwYVdBeERZSC1HeVhhcHdyVUpNZVhnTmNINVZ5YXgwWEhkODEzX2dES19uTGZSMUV2ZFZrX0pNZjd3UlIxZFEwMzJHZkNreU5tcko4RUJIMkxpVlhvZTVub1JRbzJyS0h4ZnBCczhvYTZNbi11SGVTRFhoSHZYN0NWcHh1VkRuOElxdFZUemd2NA?oc=5"
+    }
+   ],
+   "ko": "Telecom Egypt가 해저 케이블 상륙 2건을 완료했다. 세부 내용은 제공된 정보에 없다."
+  },
+  {
+   "title": "Testimony: Tim Teter told Jensen Huang “right away” of Nvidia's October 2025 Megaspeed sales block, contradicting Huang, who said he learned “quite a bit later”",
+   "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+   "source": "CNBC",
+   "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 5.89,
+   "outlets": 2,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 14:04",
+   "others": [
+    {
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMG15RFdPVjhoWGZDbDJUMUk2Y2Y4dTdZa2h2UkdQNndJTGNTUWVXZEdFWlVHeEVidTRtYmVkdWhLNFc5RFhHd2RxQWVjVlRNelFXZXNhQXVLZ2tuZkNSQjRCUGtIeVZ3Y0Q1MmFnZFNrNVdETjFHY2RuOGxqY2wwNlJOLVRqNGlJVVdqYll5RjktV2tkZGhtVzVtWDNLUHFhaVpBc016WnVUcWQ5eXNKdGRobjV2LXdzTmo1X2hycy1ZcGpkMGhSLVhrUVNZMngyaFN4QmJmNA?oc=5"
+    }
+   ],
+   "ko": "하원 위원회가 공개한 증언록에서 Tim Teter는 2025년 10월 Megaspeed 판매 차단 사실을 젠슨 황에게 즉시 알렸다고 말했다. 황은 훨씬 나중에 알았다고 밝혀 진술이 엇갈린다."
+  },
+  {
+   "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M",
+   "source": "Bloomberg",
+   "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView,…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "반도체·아키텍처"
+   ],
+   "score": 5.78,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 06:25",
+   "others": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+    }
+   ],
+   "ko": "애플이 로봇 팔로 화면을 움직이는 HomeView 로봇 버전을 2027년 말 전에 출시하려 한다는 보도다. 6월 WWDC에서 미리 공개될 가능성도 거론된다."
+  },
+  {
+   "title": "Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips",
+   "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&reflink=desktopwebshare_permalink",
+   "source": "Wall Street Journal",
+   "summary": "AI data center buildouts are rapidly driving up the prices of SSDs , GPUs, and RAM, but these semiconductor-hungry projects are also having a knock-on effect on other industries dependent on chips. A new WSJ report now states tha…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 5.47,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 22:57",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram"
+    }
+   ],
+   "ko": "WSJ는 AI 데이터센터 수요로 2027년까지 신차 가격이 평균 300달러 오를 것이라고 보도했다. GM은 칩 확보를 위해 45억 달러 안전 기금을 활용한 것으로 전해졌다."
+  },
+  {
+   "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia",
+   "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?accessToken=zwAAAaLruQAZk88o4wGGsw1DttO7B8A2Ebo5stPnQ2AOwjxOENOWC0IdaJ-PoNO8hCR4-otFxNOyd3riaJjPLwE.MEUCIQDxjaoTdMWBHXk8ZDtaHoOthQCmQCFMziN0eEN44fLPpAIgMImvCYfLZuMDYgWhoQ6PELynIA1APvCZgQ8Bsw5-E9E&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902",
+   "source": "Financial Times",
+   "summary": "Nvidia has halted AI GPU shipments to Singapore, Thailand, Malaysia, and Indonesia just as the Bureau of Industry and Security (BIS) introduced new rules that restricted Chinese firms’ access to overseas AI data centers . Because…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 5.47,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 23:00",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development"
+    }
+   ],
+   "ko": "중국 밀수업자들이 동남아 단속 이후 영국, 프랑스, 독일, 덴마크에서 엔비디아 AI 칩을 사들이고 있다는 보도다. 엔비디아는 동남아 4개국 출하를 중단했다."
+  },
+  {
+   "title": "Meta says it will no longer require government officials to sign NDAs for data center projects, joining Amazon and Microsoft, and has moved to end active NDAs",
+   "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html?unlocked_article_code=1.WVE.mxTz.sX5-suCV3H8v&smid=url-share",
+   "source": "New York Times",
+   "summary": "Instagram, Facebook, and WhatsApp owner Meta says that it is ending its policy of secrecy with government units when it comes to its data centers. According to The New York Times , the company will no longer require officials to…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 5.43,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 22:10",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities"
+    }
+   ],
+   "ko": "Meta는 데이터센터 프로젝트에서 정부 공무원에게 NDA 서명을 요구하지 않겠다고 밝혔다. Amazon, Microsoft에 이어 기존 NDA도 종료하기로 했다."
+  },
+  {
+   "title": "Unsealed indictment: DOJ charges Chinese exec Shuwei Shao with conspiring with a Super Micro co-founder to divert Nvidia-powered servers to China for Megaspeed",
+   "link": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+   "source": "Associated Press",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.58,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 01:40",
+   "others": [],
+   "ko": "DOJ가 중국 임원 Shuwei Shao를 기소했다. 그는 Super Micro 공동창업자와 공모해 엔비디아 기반 서버를 Megaspeed를 통해 중국으로 빼돌린 혐의를 받는다."
+  },
+  {
+   "title": "Sources: Amazon is favored over Google and OpenAI to build the UK's largest data center, in Teesside with 1.4GW by 2029, after Anthropic exited exclusive talks",
+   "link": "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site",
+   "source": "ITV News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.49,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 23:30",
+   "others": [],
+   "ko": "Amazon이 Teesside에 1.4GW 규모 영국 최대 데이터센터를 짓는 사업에서 Google, OpenAI를 제치고 유리한 위치에 있다는 보도다. Anthropic은 독점 협상에서 빠졌다."
+  },
+  {
+   "title": "Leading US data center developers are increasingly turning to “behind-the-meter” power supplies, requiring complex negotiations that create lucrative legal work",
+   "link": "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9",
+   "source": "Financial Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.19,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 16:15",
+   "others": [],
+   "ko": "미국 주요 데이터센터 개발사들이 계량기 뒤 전력 공급인 비하인드 더 미터 방식을 늘리고 있다. 복잡한 협상이 필요해 관련 법률 업무가 늘어나는 추세다."
+  },
+  {
+   "title": "Sources: as Nvidia races to meet a new earnings report deadline, some board members mull a further delay; the finance team expects to finalize it on December 9",
+   "link": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+   "source": "Semafor",
+   "summary": "The chipmaker’s CFO expects to finalize its delayed filing on Wednesday.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.02,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 12:15",
+   "others": [],
+   "ko": "엔비디아가 실적 보고서 제출 기한에 쫓기는 가운데 이사회 일부가 추가 연기를 검토한다는 보도다. 재무팀은 12월 9일 확정을 예상한다."
+  },
+  {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "source": "ibtimes.co.uk",
+   "summary": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 4.36,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 557,
+    "comments": 291
+   },
+   "hf": null,
+   "published": "12/09 03:09",
+   "others": [],
+   "ko": "젠슨 황 청문회에 참석한 상원의원 19명이 Anthropic 관련 정치 기부금 120만 달러와 연결됐다는 분석이 나왔다. 연구자 Kevin Bass가 제시했다."
+  },
+  {
+   "title": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more",
+   "link": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjcxMDE1NiwiZXhwIjoxNzk3MzE0OTU2LCJhcnRpY2xlSWQiOiJUUFBOOEdLSVVQU0owMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.nPw5EOH_1y9j6dxWGzQkyn6l7vJD-FDi4Zbrq7STcYs",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 4.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 16:30",
+   "others": [],
+   "ko": "젠슨 황과 Tim Teter의 의회 증언을 비교한 Bloomberg 분석이다. Megaspeed와 수출 규정 준수 역할 등에서 두 사람의 진술이 엇갈린다."
+  },
+  {
+   "title": "Five Takeaways From Jensen Huang’s Marathon Interview With Lawmakers",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVNmTTY4Q3NIbk5mVFFuV2FMQlg3N2ZNaHlEMG40X1RBTUQtNTVVMklHZkpRR2Z5SGxSLXQ0SmVjTkw2SEhPWXdVc0NBZ2xrcHJ1a0IyYnBiek5yWjZieWc0RmZYR1hVelVkbklwa1BDZHRBQzg0YzQ0ajVoUnZBN18wSmFnOTdhQTFFdGNHUkhLa00wbldjQWt4ZGhBNkxGQmwyMVJxXzFoWEVFdjdYOVJ3?oc=5",
+   "source": "WSJ",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 4.02,
+   "outlets": 4,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 19:29",
+   "others": [
+    {
+     "source": "The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5"
+    },
+    {
+     "source": "NBC News",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0hRXzdZQmRiRzg3M25wS0tlaTI5WlVhSDUxazZyakllUWw3eGZoOGpGUlU3dDhEVzJjWGNxMi03NW5uTU0wa29jR1p4ZFNMajhDbVdXeDhkUGRNODhxYW5pczk4WjZWRXU1TGViZzY5d1lSd3hLR0hPb2ZvOVhBb0NKelBFRnJkclpBdUhGdXRDWHFtbjNwUG54a3dickJOdjUyV3NhT0FnRTF1U3NDZVdLRjNqZjVIaGpMNl82Z3RmdVBr?oc=5"
+    },
+    {
+     "source": "Modern Ghana",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50NWhmaTd5Rk9KTDZ2SE1zR2t5Y1BmOUJfaDVkTGJ1LUZIZkU1VXhOM2FZMTAtY0RZT3BOX2hYV3hpdEpmNXVScHI3S3VOREk3cHRhVHR5N0lsbS1ZNzJF0gFcQVVfeXFMTzJJS0diNFFTZ1czbFMwTlBGODZQR29HWlBWSFhnN3Z2NWpuUHJPZ1Fkc3VJYkl6LUxEWWwwMU5VbGcyUnFFUGhEdS1UT1dWd21yZFF4S0xuS2I4Ymw?oc=5"
+    }
+   ],
+   "ko": "WSJ가 젠슨 황의 의원 대상 장시간 인터뷰에서 핵심 다섯 가지를 정리했다. 세부 내용은 제목 기준으로만 확인된다."
+  },
+  {
+   "title": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 3.81,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 07:20",
+   "others": [],
+   "ko": "Bloomberg에 따르면 엔비디아 이사회가 황을 CEO로 복귀시키면 사퇴할 의향이 있는지 Teter에게 물었다. Teter는 회사에 남아 돕고 싶다고 답했다."
+  },
+  {
+   "title": "Elon Musk's latest interview releases major predictions: The AI singularity has arrived, and SpaceX is poised for a manned lunar landing in 2028.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXBHRjllU0d5VmRDU0FIeTZIaWdPajY2RXRhLVFsWHFLS2JqVlcwdF9EOGdBb2tmT1V6R2lrbFpkOXR4VzBUMy1PbHdsRlRjY2Z3NjhSRlN5NkFZTlZfY3FQNlItZF9RbUcxaU1PQURsNWRmd2o3a3ZkLTdHclpIQTctcThKaXB3dUZVWHZYZXNSV1J4UGFTOTJfOWhYWk1WTG1aY1BrandiUQ?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 3.34,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 00:47",
+   "others": [],
+   "ko": "머스크는 AI 특이점이 이미 도래했고 SpaceX가 2028년 유인 달 착륙을 추진한다고 예측했다. 예측이므로 실현 여부는 불확실하다."
+  },
+  {
+   "title": "Nvidia lawyer says Megaspeed — firm linked to Chinese ‘spy’ who had affair with Jensen Huang — raised no ‘red flags’",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1ZBRWplWnJRQngxYVhoRnV3U1pZcUxWaWJrUUg4SzFLQjJWRVBLTnpIcEZjbnNOaF82b0t4U0V5Z09TMjdwRGFDRmt5RVlRMWV6UE9YU1VzLVhtTERsOVRnVXRTQkl3Q0s5eGJYb1lkZTRrSFBZRWxpekxaX3lZVElENm1TazlMZTFjQk5obklZa1h5UURqYW9oN1lYVnZlUTRTM3d3Ri1uYUM0dVRhYQ?oc=5",
+   "source": "New York Post",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 2.71,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/08 09:32",
+   "others": [],
+   "ko": "엔비디아 변호사는 젠슨 황과 염문설이 있던 중국 스파이와 연결된 Megaspeed에 적신호가 없었다고 밝혔다. New York Post 보도다."
+  },
+  {
+   "title": "트럼프, 젠슨황 추궁한 의원들 비판…\"변화 이끄는 기업에 피해\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b2hhX2w2NEpTUUJFbTFzLVdlWHItLWt3bUozNmdLX3U4YWdJU3l2RWYwc1JRMjBGdkFDbmx4QnpVaTZiY1BGaVhBNXlkVTlTeUx0WEpjemVqc3fSAWBBVV95cUxQMXktczZCcnRjT29uUWVFZTIyUTM2ZFlLQnVPRFoyUEMxMG9qdzR4REM0YXVLNUFVcmN5SmdLYUtoVlh0UWs5Q1FFby1RYklKYzk0NUFnTE5lYVkyUXhPcHA?oc=5",
+   "source": "연합뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.58,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 04:10",
+   "others": [
+    {
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TDY5S1hnOGs1UmZuSDZhTEkyYm0tdnJUUFVqd3FsLTR2Vk5ObVFLMkNsRjlpamxRRmtwTXV0MUw4ZmhxRktTVlEyT1hJOXdEUkhOb0FOYThiZDBOZGtkbUVYdEh1LWl20gFuQVVfeXFMT2hYdFE0cEQzZEowS2pUSkVhY084djV4QktRWV9DYTZ6TVl4Z3ltZlJqSUNYWjFiX1ppOHJrNGc3UVdEN1lnUjF2MzZBeXUxVGpIR1RyRG16Vl9tWENfeHRIQ2c4Z19PR3FrRWt0YVE?oc=5"
+    },
+    {
+     "source": "SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lZ2c0b2NuWXJtUFZ3NURsblFJaFUzX0JybWpsZ0p0eGR1a0Y3TG5jOWJwUy1rdkd3eUU3YVRKYUJvTW5qdXo5TEJhY2NDVl9NRm4zeHVoTTbSAVhBVV95cUxPZWdnNG9jbllybVBWdzVEbG5RSWhVM19Ccm1qbGdKdHhkdWtGN0xuYzlicFMta3ZHd3lFN2FUSmFCb01uanV6OUxCYWNjQ1ZfTUZuM3h1aE02?oc=5"
+    }
+   ],
+   "ko": "트럼프 대통령이 젠슨 황을 추궁한 의원들을 비판하며 변화를 이끄는 기업이 피해를 본다고 말했다. 연합뉴스 보도다."
+  },
+  {
+   "title": "트럼프, 젠슨 황 거듭 옹호…\"상원의원들, 엔비디아에 큰 피해\"",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtMThQWGhMQlJ0NTRuMThpMFA5dmszZDdpQ1RfZktfbzB2UTFFV25NWGJwakNxeENPWldHbDBnLW1iZ2VqYkdSNTNHQ00waHdCeU02Z2R4c1lCaEk2LWhyS0ZlYmpGY19XMzg5VWU4Y0VIRjA2d0ZQQtIBeEFVX3lxTFBtMThQWGhMQlJ0NTRuMThpMFA5dmszZDdpQ1RfZktfbzB2UTFFV25NWGJwakNxeENPWldHbDBnLW1iZ2VqYkdSNTNHQ00waHdCeU02Z2R4c1lCaEk2LWhyS0ZlYmpGY19XMzg5VWU4Y0VIRjA2d0ZQQg?oc=5",
+   "source": "뉴시스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.42,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 00:11",
+   "others": [
+    {
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yRjVFdUlNS2VHODU3Rzk5ajFic1Q5VnZrZWFFRVN4RS1JMUV5WEZsY3c4aDNrY0xfcnBpb1NaWmpRRnVHdkFVZGZsMmxFdGQ5bF9kdUk1eF8?oc=5"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVN5WFBSLUdvcHFsa2szbzBMRll5MFZnVnpSVEwyQ1ZiRnZJbDl2eUlXdEswOEpIN25WaDhNemtTbTVfcG5BazFuZUpJWmtxLVdsUTl2dmwyUQ?oc=5"
+    }
+   ],
+   "ko": "트럼프 대통령이 젠슨 황을 거듭 옹호하며 상원의원들이 엔비디아에 큰 피해를 준다고 말했다. 뉴시스 보도다."
+  },
+  {
+   "title": "'4,700조 규모' 합병 불발됐다…머스크 'AI 제국'에 제동",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BOTducFZCMkIyTC1TOXBaT2IzODNZVGVkSEJ2ODBVQ1dKZ3Y3Z3F4VUVWVTY5dk1LMnVGakZQc0g5NkpsX2dSZTNOUHVmcUxPbE45b1BJeXVwTU5aN3BMUFVvSXhTZU1PalHSAWZBVV95cUxQd19aQUwwM3d4WWF4QjJKRHVVcVhJSi05TVJmVGttbkZQaENQVjg0elpEaFQwdWJ6Wm5KYjFGTldOanhQOVVYa09FTkZsRW9DS3E2T2JlSmJ0ZHVzYTd0TkZtdjltR2c?oc=5",
+   "source": "SBS 뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 2.11,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 00:01",
+   "others": [
+    {
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQUtXdG9jYm4yRkFWSmxaeVh0MlZHdmtzWHN4bzdjZnY2Y1dkS0VOczFCMnJYT253dDV1ZElmQmRZRGlSY2k0VzJFcU9aeV9rT1ZpSEZUa1I5bGFmcGd2YUVwZHY3NFdvblhOaXM0UDU4RnA1TWE0SVV4UVNqUGxyWGdoeF80Yy1feWFlZC1xR29VeUdhdTFibzg2VGNNbGd6cGJOV21iMWdxRldlR3JYUGFRWXQwUmpUU3FCa1diWllSdkNobjFLM2RQbE9pd2xSQlBSYmx5UEU?oc=5"
+    }
+   ],
+   "ko": "4,700조 원 규모의 합병이 불발되면서 머스크의 AI 제국 확장에 제동이 걸렸다는 SBS 보도다. 세부 내용은 제목 기준이다."
+  },
+  {
+   "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+   "link": "https://arxiv.org/abs/2612.11007",
+   "source": "arXiv",
+   "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these r…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yichen Liu, Guodong Lv, Yintianrun Zhang 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 5.33,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 32,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "ReEmbody는 새 로봇에 학습 데이터가 없을 때 다른 로봇의 데이터를 제로샷으로 옮겨 쓰는 교차 embodiment 학습 방법이다. 기구와 행동 인터페이스 차이를 극복하는 것이 목표다."
+  },
+  {
+   "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+   "link": "https://arxiv.org/abs/2612.02290",
+   "source": "arXiv",
+   "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 5.24,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 30,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "GigaEvo-Robotics는 실패한 롤아웃을 재사용 가능한 기술로 바꾸는 에이전트형 진화 프레임워크다. 장기 조작 과제를 시뮬레이션과 실제 로봇에서 수행한다."
+  },
+  {
+   "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+   "link": "https://arxiv.org/abs/2612.11709",
+   "source": "arXiv",
+   "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identi…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei 외",
+   "accepted": "",
+   "org": "The Hong Kong Polytechnic University",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 20,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "WorldGround3D는 다양한 프롬프트로 단안 영상에서 3D 객체를 찾는 모델이다. 카테고리명이나 점, 박스 같은 단순 프롬프트를 넘어서는 것을 목표로 한다."
+  },
+  {
+   "title": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M",
+   "link": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+   "source": "GeekWire",
+   "summary": "The Seattle-based UW spinout, whose self-driving vehicles are used by the Army and Marine Corps, plans to more than double its output.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 4.66,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/09 03:40",
+   "others": [],
+   "ko": "Overland AI가 3.6억 달러를 조달해 기업가치 15억 달러를 인정받았고 시리즈 B를 4.6억 달러로 마감했다. 군용 자율주행 차량 생산을 두 배 이상 늘릴 계획이다."
+  },
+  {
+   "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+   "link": "https://arxiv.org/abs/2611.39809",
+   "source": "arXiv",
+   "summary": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and ope…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chang Dong, Jiatong Xia, Wenxuan Song 외",
+   "accepted": "",
+   "org": "RoboProbe",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.45,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 16,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "EVA라는 개념 프레임워크는 가상 에이전트에서 물리 지능으로 나아가는 전환을 제시한다. 점점 현실적인 환경에서 재귀적 자기 개선을 거치는 방식이다."
+  },
+  {
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "link": "https://arxiv.org/abs/2612.09775",
+   "source": "arXiv",
+   "summary": "A circuit-level continual editing method, CaKE+, improves large language models' use of updated facts in multi-hop reasoning while preserving unrelated knowledge and general capabilities.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yunzhi Yao, Ningyu Zhang, Buqiang Xu 외",
+   "accepted": "",
+   "org": "TongyiLab",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 13,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "CaKE+는 회로 수준의 지속적 편집 기법이다. LLM이 갱신된 사실을 다단계 추론에 더 잘 활용하게 하면서 무관한 지식과 일반 능력은 보존한다."
+  },
+  {
+   "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+   "link": "https://arxiv.org/abs/2612.00957",
+   "source": "arXiv",
+   "summary": "Simulation is a proving ground for robot learning and evaluation, yet building high-fidelity simulated worlds still demands costly manual effort. Despite rapid gains in coding agents, it remains unclear whether they can turn real…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Bingxuan Li, Siqi Song, Rui Yang 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 11,
+   "published": "12/08 21:00",
+   "others": [],
+   "ko": "RoboSimReady는 코딩 에이전트가 실제 관측으로부터 로봇 상호작용용 시뮬레이션을 만들 수 있는지 검증한다. 시뮬레이션 구축의 수작업 비용을 줄일 수 있을지가 핵심 질문이다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   0,
+   2,
+   6,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "AI": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "통신·전송": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "반도체·아키텍처": [
+   5,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "빅테크 리더": [
+   27,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "로보틱스": [
+   2,
+   8,
+   28,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ]
+ }
+}
