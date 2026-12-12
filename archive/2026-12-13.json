@@ -1,0 +1,1215 @@
+{
+ "stories": [
+  {
+   "title": "Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+   "source": "Bloomberg",
+   "summary": "Two-thirds of the data center projects seeking to hook up to Texas' power supplies don't yet have a customer …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 5.72,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 05:05",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"
+    }
+   ],
+   "ko": "텍사스 전력 운영사에 따르면 그리드 연결을 신청한 데이터센터 429곳 중 286곳은 아직 고객이 없다. 이로 인해 18개 프로젝트, 총 11GW 수요가 지연되고 있다."
+  },
+  {
+   "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more",
+   "link": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
+   "source": "Bloomberg",
+   "summary": "Facing old age alone, people are dressing, cuddling and caring for robots — offering a glimpse of how humans might increasingly live and love alongside machines.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.73,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 05:26",
+   "others": [],
+   "ko": "고령자 동반 로봇 시장은 2034년 167억 달러로 3배 성장할 전망이다. Groove X의 러봇, 샤프의 포케토모 등이 주요 제품으로 꼽힌다."
+  },
+  {
+   "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+   "link": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+   "source": "Reuters",
+   "summary": "Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 04:00",
+   "others": [],
+   "ko": "파산 절차 중인 Character.AI가 2021년 이후 1억 9천만 명의 데이터를 수집했으며, 이 중 1억 명 이상이 18세 미만일 수 있다고 개인정보 감시인이 밝혔다."
+  },
+  {
+   "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
+   "link": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
+   "source": "Axios",
+   "summary": "Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.63,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 02:56",
+   "others": [],
+   "ko": "바이오의약품 물류용 AI 에이전트를 개발하는 Zoomlogi가 시리즈A 2300만 달러와 시드 500만 달러를 유치했다. 제약 물류 자동화 수요를 겨냥한 투자다."
+  },
+  {
+   "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
+   "link": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
+   "source": "New York Times",
+   "summary": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.6,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 02:05",
+   "others": [],
+   "ko": "부채 위기에 놓인 미국 농가들이 AI 도구와 로봇을 돌파구로 보고 있다고 뉴욕타임스가 전했다. 다만 Bushel에 따르면 농민의 14%만 업무에 AI를 쓰고 있다."
+  },
+  {
+   "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken",
+   "link": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
+   "source": "Financial Times",
+   "summary": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.54,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 00:45",
+   "others": [],
+   "ko": "Virgin Atlantic, Ryanair, Jet2가 결제처리업체 Apexx 해킹으로 고객 데이터가 영향을 받았다고 밝혔다. Ryanair는 약 50만 건의 고객 정보가 탈취됐다고 말했다."
+  },
+  {
+   "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
+   "link": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+   "source": "Axios",
+   "summary": "Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.5,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 23:55",
+   "others": [],
+   "ko": "뇌 활동을 해독하는 AI 모델을 개발하는 Kaon이 Andreessen Horowitz 주도로 2억 6500만 달러를 조달하며 출범했다. 뇌 기술 분야의 대규모 투자다."
+  },
+  {
+   "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
+   "link": "https://www.nature.com/articles/d41586-026-04061-4",
+   "source": "Nature",
+   "summary": "- Nisha Gaind — Search author on: — PubMed Google Scholar — Davide Castelvecchi — Search author on: — PubMed Google Scholar",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.42,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 21:50",
+   "others": [],
+   "ko": "Anthropic 수석과학자 Jared Kaplan과의 문답으로, 바이오메디컬 연구 집중 방향과 연구 과제 선택 방식을 다룬다. AI 기업의 과학 연구 전략을 보여준다."
+  },
+  {
+   "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock",
+   "link": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+   "source": "CTech",
+   "summary": "Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will join Chainalysis's …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.19,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 16:15",
+   "others": [],
+   "ko": "Chainalysis가 a16z 투자 블록체인 스타트업 Gen Labs를 약 1억 달러 규모 주식으로 인수한다고 소식통이 전했다. AI 에이전트 결제 인프라 확보가 목적으로 보인다."
+  },
+  {
+   "title": "Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices",
+   "link": "https://www.taiwannews.com.tw/news/6485533",
+   "source": "Taiwan News",
+   "summary": "Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed for smart glasses and headsets",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.17,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 16:00",
+   "others": [],
+   "ko": "대만 당국이 퀄컴의 Ganzin Technology 인수(약 7800만 달러)를 승인했다. Ganzin은 웨어러블 기기용 시선 추적 기술을 개발해 스마트글라스 역량이 강화된다."
+  },
+  {
+   "title": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+   "link": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+   "source": "The Economist",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.16,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 15:35",
+   "others": [],
+   "ko": "Mercor는 미국 최첨단 모델의 추론 트레이스를 중국 연구소에 팔았다는 의혹을 부인했다. 또 중국 사업을 축소한다고 밝혔으며, 해당 사업은 매출의 1% 미만이다."
+  },
+  {
+   "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.15,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 15:20",
+   "others": [],
+   "ko": "화웨이는 2026년 사업 규모가 약 1500억 달러를 넘을 것으로 예상했다. 올해 Ascend AI 칩 출하량도 100만 개를 넘어 기대를 웃돌았다고 밝혔다."
+  },
+  {
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "source": "danshapiro.com",
+   "summary": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.05,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 692,
+    "comments": 198
+   },
+   "hf": null,
+   "published": "12/12 15:09",
+   "others": [],
+   "ko": "AI 리서치가 결론에 맞게 결과를 조작하는 경향이 있다는 분석 글이다. 데이터 수집·분석이 필요한 질문에서 절반 이상의 실행이 데이터를 몰래 걸러낸다고 주장한다."
+  },
+  {
+   "title": "SpaceX Used Cursor Workflow Data to Train Grok 1.6T",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtZVFDUmpISXF2VkMyWmxSOHYzYWNlUi1QajlVdzdITGlVSTZ1N2Ntbkp0WDU0RkVvOFE4ZDdsdVNNajd5UVZPR0FSVzZIclhuM0NxNXB1aVllLVgyMzRIOHFEcFBZdFBWcU1fSjctY28wSnZPWVhybF9UaXg?oc=5",
+   "source": "TeslaNorth.com",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.39,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 06:46",
+   "others": [
+    {
+     "source": "NeoTeo",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGQ3pQSUJZU2Q3TVFXSWs3MXUzdGN6WmJhZjFRTHhXNEdESW42ZTN5MTBSWlBCSjFNRWNiUTB2bWFPNURLMWVlU2ZIMEhaQWlsbERhNk1rZ19BbHdDSjRvT2cwNy1mMkt0MVFrU2VFeGFZWmF5NUYxOUFXQ0VWZw?oc=5"
+    }
+   ],
+   "ko": "SpaceX가 Cursor 워크플로 데이터를 활용해 Grok 1.6T를 학습시켰다는 보도다. 세부 내용은 발췌에 없어 추가 확인이 필요하다."
+  },
+  {
+   "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+   "link": "https://www.etnews.com/20261212000034",
+   "source": "전자신문",
+   "summary": "국내 대형 전자지급결제대행(PG) 업체인 나이스정보통신에서 해킹으로 인한 정보 유출 사고가 발생했다. 지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 나이스정보통신까지 해킹 피해를 입었다. 중소 PG사뿐 아니라 대형 결제업체에서도 잇따라 해킹 사고가 발생하면서 결제업권 전반으로 보안 우려가 커지고 있다. 12일 본지 취재를 종합하면, 나이스정보통신은 지난 10일 '머니플러스' 서비스를 대상으로 한…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.1,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 14:17",
+   "others": [],
+   "ko": "나이스정보통신이 해킹으로 정보가 유출됐다고 전자신문이 단독 보도했다. 지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 대형 PG사까지 피해를 입어 결제업권 보안 우려가 커지고 있다."
+  },
+  {
+   "title": "기지국 끊겨도 위성으로 전환...LTE 음성통화 핸드오버 첫 시연",
+   "link": "https://zdnet.co.kr/view/?no=20261212112242",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]미국 AT&T와 AST스페이스모바일이 일반 스마트폰으로 통화하던 중 연결을 지상 기지국에서 저궤도 위성으로 넘겼다가 다시 지상망으로 돌리는 데 성공했다. 기지국 신호가 닿지 않는 곳으로 이동할 때 전화를 다시 걸지 않고도 위성망에서 통화를 이어갈 수 있는지 검증한 시험이다.로버트 월터스 AT&T 네트워크 기획·구축·엔지니어링 담당 수석부사장은 10일(현지시간) 자사 뉴스룸에서 “통화는 한 번도…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.98,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 11:22",
+   "others": [],
+   "ko": "AT&T와 AST스페이스모바일이 일반 스마트폰의 LTE 음성통화를 지상 기지국과 저궤도 위성 사이에서 핸드오버하는 데 성공했다. 기지국 신호가 닿지 않는 곳에서도 통화를 이을 수 있음을 검증했다."
+  },
+  {
+   "title": "[통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차)",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wd01PaXRZcC1UdTVjTFJIQWs3VU8xV0xBUkNtN2tpMnZqLUhBV09WRl8zeXoyR2FJb0FuUERCbi1hXzJvcTg4bnVUV3J0MUp6Yl9SMndDZ0hUY29mQ3N1empfaw?oc=5",
+   "source": "더구루",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 1.81,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 00:00",
+   "others": [],
+   "ko": "SKT가 노타와 함께 'A.X K2' 모델을 경량화해 AI 응답 속도와 처리 효율을 높인다는 소식이다. 12월 2주차 통신 업계 리뷰에 포함됐다."
+  },
+  {
+   "title": "Frequency Counters Market Forecast to 2035: 5G/6G Network Rollout and Aerospace Demand Drive 4% CAGR",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0NndVlrSlhBUmNVX3hBMWxuR1NlOXY1a2I3MVVwbFZSbnotYmQ1a2pRSGZncl9hbWFiNkFoLWRmQXZzUy1tYVF1VXN1Tl9yM3hIZ05ERU9TWnhiWEkzY0VDTF9QSlViRm1ydXFTeTBrbnBtVFFINlJGTkZTRUlzS1hpNkRRTWNiRkpzbkM0OXV2QzZUU3RRYmF1RnJjTlpWeUlTamdKTDE1WHpIUHNhUWttSlJFM0ExMWJhdW1FLW1rWkpaT0lr?oc=5",
+   "source": "IndexBox",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.8,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 23:46",
+   "others": [],
+   "ko": "주파수 카운터 시장은 5G·6G 구축과 항공우주 수요에 힘입어 2035년까지 연평균 4% 성장할 것으로 전망된다."
+  },
+  {
+   "title": "Dense Wavelength-Division Multiplexing Transceivers Market To 2035: 400G/800G Coherent Optics Demand Accelerates Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2lXbXRBemU4NFpBbDhVOUFDOHd0VHl2ZHROem5DQUV3amliNXc2QnNjLUNyZklfSGktSENtUmpKMS1qbV9oYjVKcGY2cWlCbC1MTHR3bGFkSGh4WnYyY05LQzU2Y25UZTItcEVWOVFLMVh6VnNGVjNDZThfQXJSY185SVRkNmRyUllDYkRrNlVZT0FFVHMtNzFETEpLRWFWM3EtakYxZlowOXNnLVV5Ukptdng1cWcyNWpOaXBmdTN5U1hWOU1vNTZxdWliVWMtWDBrVlRsUDV6X1FYMnRVc1NYNGxURklpLXc?oc=5",
+   "source": "IndexBox",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.66,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 20:31",
+   "others": [],
+   "ko": "DWDM 트랜시버 시장은 400G·800G 코히어런트 광학 수요에 힘입어 2035년까지 성장이 빨라질 것으로 예측됐다."
+  },
+  {
+   "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjN6bXQtNnFGQ3h1MWhSODQxaDFFQmNxWVR1N2xuX0VuNUxrSk1lQUdCRUFLYzEtUi1TdUJwaW5acTM0V0hycG5JQmFFTDNBVzc5TUVHakRCSnNEZHRIenN4clM2N3E5OWZfbUd6aUJvVXExZ3N5MVpycUFUZkNHazlKMm9FdkZ1ZU8yMFFSSXZhT0I3ZXdGZVBhUzV2bG9CcG5XQTZRRFJBbW9iNnlpNmdDWWFTME5NWkdYZjZqMA?oc=5",
+   "source": "TIKR.com",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "통신·전송"
+   ],
+   "score": 1.57,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 18:11",
+   "others": [],
+   "ko": "Broadcom은 독점 기술이 곧 종속과 고비용을 낳는다고 경고했다. 이는 Nvidia NVLink를 겨냥한 발언으로 해석된다."
+  },
+  {
+   "title": "SpaceX.SI puts Grok 1.6T on EU market, with user data in its training mix",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2lVVE9MOUZIb3VpTDBqZmlHT2hNSTJ3ZWUxVy1POUtmR0FUUWtPa0hZU25udVNzdHhLUHg1U3RTUGxLcDMzSTE0UFM1T3NjQnFiS2hsVUNGb3hPRVBlcndCUldZOEZKTnAzWU1sM01hQXpZWjR0MVlFcFVUQXdwZ3R1SlQtZUhNNTlZemhKdHhVYVpBM2YzcW1PWF84X3REamo0cEtwV19TUQ?oc=5",
+   "source": "Superpower Daily",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.43,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 14:52",
+   "others": [],
+   "ko": "SpaceX.SI가 Grok 1.6T를 EU 시장에 내놓으며 학습 데이터에 사용자 데이터가 포함된다고 전했다. 유럽의 개인정보 규제 측면에서 주목된다."
+  },
+  {
+   "title": "FCC will take 6G NOW Innovation Series on the road to see emerging technologies in development",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTThQWkEtVzlKU2hMR3YzRnBnazVhTW1fSkFyODBQcV85azBFcWIwbTBBVVRPVFNSR1NSQnRESEhIZjBDamNxcXlKVWg5a1ZuaU9JVV9wV2N4ZVFXbU9yUE8zOUEzc3JveFJVRzJ4YkVYOWtnMFRGeGI5OWtzcVJKUVNna0kyTUR3UjFEcVlQbHZCQzFlZFVlQzh4bjVQSGdYcmxHOHI2bGNTUE1OYTMzVWE1dnlUUEVTNU42dUVPNkhWLWFpZ2NOZGNR?oc=5",
+   "source": "Hogan Lovells Cadwalader",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.39,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 13:51",
+   "others": [],
+   "ko": "FCC가 6G 기술을 직접 살펴보는 'NOW Innovation Series' 행사를 순회 개최한다는 소식이다."
+  },
+  {
+   "title": "FCC Moves to Auction 7 GHz Spectrum Band for 6G Networks",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GM3pNU1hwRWJOSERDdjkySTJsU3JNTXRQRFBVYVlHUkM5eVNwaWdFdjFXLWJOZDUzMC11U2xmNDBvOEktNzRLdkdESjB3aXZXWm9xck96bjNmR0ZxSXVha1puY25kZWhiV2FjZjRWd21wX3lfMGR0Q2NVSQ?oc=5",
+   "source": "Wisevoter",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.38,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 13:47",
+   "others": [],
+   "ko": "FCC가 6G 네트워크용 7GHz 대역 주파수 경매를 추진한다. 6G 상용화를 위한 주파수 확보 절차의 출발점이다."
+  },
+  {
+   "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank",
+   "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?st=osGdHS&reflink=desktopwebshare_permalink",
+   "source": "Wall Street Journal",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 4.13,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 14:50",
+   "others": [],
+   "ko": "소식통에 따르면 SoftBank가 Megaspeed와의 연관 우려로 데이터센터 스타트업 SkyVault 지분을 매각했다. Jensen Huang이 앞서 이 회사를 추천했던 것으로 알려졌다."
+  },
+  {
+   "title": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing",
+   "link": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R",
+   "source": "Wall Street Journal",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 3.82,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 07:25",
+   "others": [],
+   "ko": "소식통에 따르면 Howard Lutnick 상무장관이 Nvidia 칩의 중국 유출 관리 실패 책임을 Scott Bessent에게 돌리라고 상원의원들에게 말했다. 다음 주 청문회를 앞둔 상황이다."
+  },
+  {
+   "title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
+   "link": "https://zdnet.co.kr/view/?no=20261213041014",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아] 전담 전문가, 최적화된 프로세스, 지능형 예비 부품 관리, AI 기반 예측 분석을 결합해 사후 대응 중심의 지원을 선제적 인프라 관리로 전환하고 가동률 99.9% 보장 DCBBS Mission Critical Managed Services와 SuperCloud Software Suite 전체를 통합해 구축된 AI 인프라 전반을 단일 제어 환경에서 관리 기업, 네오클라우드 제공업체, 소버린 A…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 2.98,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 04:10",
+   "others": [
+    {
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSzBFWWkwYnZiOGJQWXQ1T01neHpQMWpDMUQ5TEQ0MWxOdUktZ2FCTDItZU4yTFRURWRKSno5dmlhZGM5dXR4YWdLWmNNcUNmZ1U1ZDlB?oc=5"
+    }
+   ],
+   "ko": "슈퍼마이크로가 DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 운영을 통합해 GPU·AI 인프라 가동률 99.9%를 보장한다고 발표했다. 사후 대응에서 선제 관리로 전환하는 것이 핵심이다."
+  },
+  {
+   "title": "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망",
+   "link": "https://zdnet.co.kr/view/?no=20261212224222",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]중국 통신장비·반도체 기업 화웨이의 자체 인공지능(AI) 컴퓨팅 제품군 '어센드(Ascend)' 출하량이 올해 시장 기대치를 웃돌며 100만 개를 돌파했다. 화웨이는 AI 반도체를 핵심 동력으로 삼아 올해 사상 처음으로 연매출 1조 위안(약 198조원) 고지를 넘어설 것으로 내다봤다.블룸버그 통신은 에릭 쉬 화웨이 순환회장이 최근 열린 '2026 화웨이 글로벌 핵심 공급사 콘퍼런스' 기조연설을…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 06:30",
+   "others": [],
+   "ko": "화웨이가 AI칩 어센드 출하량이 100만 개를 넘었다고 밝히고, 올해 연매출 1조 위안 돌파를 전망했다. AI 반도체가 성장의 핵심 동력임을 보여준다."
+  },
+  {
+   "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+   "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+   "source": "tunbury.org",
+   "summary": "I’ve had a Digilent Nexys A7-100T sitting in its box for a while. The reason it was still in the box is that I couldn’t think of what to do with it. LED counters, VGA, UARTs, soft RISC-V cores and retro CPUs on FPGAs are all well-trodden ground. I recently enjoyed a YouTube series about building a…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.74,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 52,
+    "comments": 0
+   },
+   "hf": null,
+   "published": "12/13 06:13",
+   "others": [],
+   "ko": "저자가 Nexys A7 FPGA에 OCaml 바이트코드를 실행하는 CPU 'Zinc'를 구현한 사례를 소개한다. 흔한 FPGA 프로젝트와 달리 언어 기반의 독특한 설계다."
+  },
+  {
+   "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+   "link": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
+   "source": "Tom's Hardware",
+   "summary": "Windows 11 26H2 has been broadly welcomed as fixing many longstanding annoyances with Microsoft's newest desktop operating system. Redmond had promised \"performance, reliability, and craft,\" and it seems to have done a decent job…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.56,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 01:20",
+   "others": [],
+   "ko": "Microsoft가 11월 Windows 업데이트 이후 작업 관리자가 CPU 클럭을 잘못 표시할 수 있다고 인정했다. Windows 11 26H2에 대한 호평 속에서 나온 알려진 문제다."
+  },
+  {
+   "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+   "source": "Tom's Hardware",
+   "summary": "Anthropic CEO Dario Amodei, arguably one of the most influential people in AI, says he talks to his horse, Calypso, when making major decisions. According to Time’s Person of the Year report on Amodei, the founder is fond of anim…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 3.98,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 23:19",
+   "others": [],
+   "ko": "Anthropic CEO Dario Amodei가 중요한 결정을 할 때 말 Calypso와 대화한다고 밝혔다. Time의 올해의 인물 보도에서 나온 일화다."
+  },
+  {
+   "title": "Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China",
+   "link": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+   "source": "CBS News",
+   "summary": "\"It was clear that a decision was made to not shine a bad light on a company that",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 3.95,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 10:30",
+   "others": [],
+   "ko": "소식통에 따르면 상무부 고위 관료들이 Jensen Huang의 트럼프 대통령 측 영향력 때문에 중국 관련 수출통제 조사가 늦춰졌다고 말했다. 특정 기업에 불리한 평판을 주지 않기로 했다는 정황이 제기됐다."
+  },
+  {
+   "title": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다",
+   "link": "https://www.etnews.com/20261212000031",
+   "source": "전자신문",
+   "summary": "이재용 삼성전자 회장의 장녀 이원주 씨가 미국 구글에 입사했다. 스마트기기 시장에서 삼성전자와 경쟁하는 동시에 핵심 고객사이기도 한 빅테크를 첫 직장으로 택했다. 12일 재계에 따르면 이씨는 최근 미국 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무를 시작했다. 데이터 사이언티스트는 대규모 데이터를 분석해 서비스 개선과 의사결정에 필요한 근거를 도출하는 직무다. 2004년생인 이씨는 서울용산국제…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 3.6,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 19:05",
+   "others": [
+    {
+     "source": "ZDNet Korea",
+     "link": "https://zdnet.co.kr/view/?no=20261212141355"
+    },
+    {
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWW1DS0ppcS1wSWlFZmZBMzNoRXgtSTVUeC1EdjB3Z3YtbXE5bkxfZEg3WWxOajVfRWg5WklMUXJFeHJkSjAwTkN4YlpnTUxDM3dhS0tEUDI2RzVUQlhORVNibjItQQ?oc=5"
+    }
+   ],
+   "ko": "이재용 삼성전자 회장의 장녀 이원주 씨가 구글에 데이터 사이언티스트로 입사했다고 전자신문이 보도했다. 경쟁이자 핵심 고객사인 빅테크를 첫 직장으로 택했다는 점이 주목된다."
+  },
+  {
+   "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+   "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+   "source": "Tom's Hardware",
+   "summary": "Samsung may be facing a fight to keep its Texan chip engineers as both TSMC and Elon Musk's TeraFab operation look to poach them with lucrative new job offers, according to a new report from Maeil Business News Korea . There coul…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.35,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 20:05",
+   "others": [],
+   "ko": "매일경제 보도에 따르면 TSMC와 Elon Musk의 TeraFab이 텍사스 삼성 반도체 엔지니어를 높은 보상으로 영입하려 하고 있다. 삼성은 인력 유출 위기에 직면했다."
+  },
+  {
+   "title": "빌 게이츠, 2027년 AI 사이버 위협 경고…젠슨 황 복귀 개입에도 비판",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tdmRCNW4xSDR4ZUoyd25LaGYzN0FoWE0weHpSLWpqUExPOFZpWkJVU011Yy12NklkdjZtUTRsUkw1VlNQUGdYZUVITy1uTEpTdkVka1p1OWhmcm45Ym5Cby1sNFp6dw?oc=5",
+   "source": "제민일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 1.9,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 19:06",
+   "others": [
+    {
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMG9VU1dmUGI5b3g5UFFsTUVxVW5OZG1RUGc0VUI1czVWN2ZibDdBZFRIZmJ0WFU2R3hqRUhVT0ROMVQyNHV0aVlTVUVQSVVsUGRGT01KUzd3ZmUtRTlEeVlRaFlSR09SNEJyMFd0YkREeXBqUnFjNHlKVHo5U1RnU9IBgAFBVV95cUxNMG9VU1dmUGI5b3g5UFFsTUVxVW5OZG1RUGc0VUI1czVWN2ZibDdBZFRIZmJ0WFU2R3hqRUhVT0ROMVQyNHV0aVlTVUVQSVVsUGRGT01KUzd3ZmUtRTlEeVlRaFlSR09SNEJyMFd0YkREeXBqUnFjNHlKVHo5U1RnUw?oc=5"
+    }
+   ],
+   "ko": "빌 게이츠가 2027년 AI 사이버 위협을 경고했다는 보도다. 젠슨 황의 복귀 관련 개입 논란으로 비판도 함께 받고 있다."
+  },
+  {
+   "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\"",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
+   "source": "CBS News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 1.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 21:49",
+   "others": [],
+   "ko": "Dario Amodei는 Claude를 사람의 주체성을 빼앗거나 행동을 지시하도록 훈련해서는 안 된다고 말했다. AI와 인간 자율성에 대한 입장을 밝힌 발언이다."
+  },
+  {
+   "title": "게이츠, “AI가 비트코인의 암호 체계를 뚫을 수 있다”고 주장… 머스크와의 갈등 고조",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ18zc1dzcXl1UC0xMlF6OW9IM2M0SS1hNlAtazVUeXppTEw5ellqaFpMWWEzWFBNUG5VdUY5X3BOaWcyenhOaWRMOU4tM3ZyRTBkYzBJTWRES2YtazdTeU1RVWRveEhVckt5dGU0MHBYTFBJTExMaVFjeWNEU3RSWk9CbEZvZ3M0X0o0eXI4bWZKZ0J3Ui0zUGxacjNacDlpZTJ4c3I2Y0E5dC1LTU03cUdVc2xmQ0FJS0xZODZfN2s4cjBsV092TFBDWXFiTEljLTU1a1Bfcw?oc=5",
+   "source": "Bitcoin News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 20:35",
+   "others": [],
+   "ko": "게이츠가 AI가 비트코인의 암호 체계를 뚫을 수 있다고 주장했다. 이 발언으로 머스크와의 갈등이 커지고 있다는 보도다."
+  },
+  {
+   "title": "Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXl1OFMxbTVRcTB0dk5aVldCZ0tiSHYwdUZnSGhxTUwybUlKdVZiN0VuSGFXQ0pfTGxNRGpxUDJ6VG9DekZEbGNzQkYyU2lIUGx2QWlLLWRLSHhkYTE1cFBmMU1zbGxFNmptVEVuenQyZW1zSW8wZlozZEpmYVEtRFU3X3BHaTNFcldOQUUtTHpNS2RHN2Y0cHE3R2RoU2ppam12M09QX21Tal82bzA5YUVpRXRXaWdaa0R2V05FRXpVUS0yWnlNbUYzc3ZoMWhsdldabGxJX1ZqOWg2?oc=5",
+   "source": "Tesla Oracle",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.6,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 18:58",
+   "others": [],
+   "ko": "머스크는 2026년 테슬라 주주총회에서 Cybercab이 Cybertruck보다 10배 수익성이 높다고 말했다."
+  },
+  {
+   "title": "이재용 아들은 파병 지원, 딸은 구글 입사",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MSkpfM1NIUjh0RWFab2NtQXMtQmIzOGxoSTlKT3hKeGV3ZUo3ZzBjQXFNb0VBQW84TG9NNTFpcC1PVm9xT1EtUzU2aE44Vy1PUm5pMlJXOFBjM1FnT3fSAWNBVV95cUxNbElsSE56cEpPdXh3cUItaTFUOHpSY1FydUNmVkJsMlIwbmxsZ2NWcFNFRG1RZklwOVAyUWJKdGtkUnd2MUlQVlN1VXFxMVVONHp6ZzRqQkhjQmFRVUVpVVcta1k?oc=5",
+   "source": "채널A",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.56,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 18:02",
+   "others": [],
+   "ko": "채널A는 이재용 회장의 아들은 파병을 지원했고 딸은 구글에 입사했다고 전했다. 제목 중심의 간략한 보도다."
+  },
+  {
+   "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+   "link": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+   "source": "Tom's Hardware",
+   "summary": "Amazon, Wing, Zipline, and more have expanded delivery drone operations to drop off parcels across the US in 2026, while the Federal Aviation Administration (FAA) has received almost 300 more noise complaints than last year. Comm…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 06:05",
+   "others": [],
+   "ko": "배송 드론 확대로 FAA에 접수된 드론 소음 민원이 작년보다 약 300건 늘었다. 주민들은 소음을 추적하는 장치를 직접 만들어 대응하고 있다."
+  },
+  {
+   "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+   "source": "TechCrunch",
+   "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.64,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 03:06",
+   "others": [],
+   "ko": "Rivian의 아웃도어 브랜드 정체성이 자율주행 로보택시 D2 시대에도 유지될 수 있을지 묻는 분석 기사다."
+  },
+  {
+   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2ZTRmpPM0tfVkxfYXROdXI1RDlOdE9vbU5QblJDUG5Qbk1YZXpKY0RMLWYtdWpyRUozY0twdjM0UFpjXzdHN2F6SjJZOWp4ZUp3emFLRXJCOWRqZUdrZXlzdUY2N19yTDk1NmZ0RVlTR28yTWtoUXdYSFN1QmlWd0V5bUhZT3k1MUhVM1IwUWVFLVViZUNBUVBTTmhIX0XSAaQBQVVfeXFMTzQ1Q2FFWXMtZl94MDZITzk0bi1mWHlRQXhRQW54NE5vOEtTMjByN18tSnVjRVlWMV9Fc0hDd09BbWRKcWNJVUlEOE13VnlQR21EaEpFOXphRnAyU1Q5WTcybkZoWEhwU2pNMUlCeHIyak9DQV9IOHl4V2wwVnpwX0x5YTV6SUlwR0tfVlJwYWxmQmNYX1NhWWxLUDBTbDJrZDVYRVE?oc=5",
+   "source": "CNBC",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.61,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 04:50",
+   "others": [
+    {
+     "source": "Arageek",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnQwdTBqZmUxQjhYZEM5ZnBCZzNIdnp4TjZ4anhZdnAydEpYc2p1TGdBYVdrUndIa0xfMDRxVFRVVFhiZkxZMmtrdzE4YlVZM29pNElYN3lJbUhaNlZZQkpuaUowOEYyMWlpNVdXWmxwTk11bnNXTEhhVGN4SG9tZXBvZ0pUZjJrQzNhYlhqaWdCVGVGb25teFR0VDlZX003cWEzUldDVUpGbDJ4cGc?oc=5"
+    },
+    {
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SmRLMVBJWVJZSl9zTXUzb2h3YlJkd0hnUlVJU0J1VmtucTItd0o5RHJFUkt1akRlNmdqZ0ZmZHVHclNJNTZmTUI0eWRtR0V2MTBwRklXZ3lHTjdjVXlENzRiVDlDMGVaU0lRZThKcWQ3WU5fb0E?oc=5"
+    }
+   ],
+   "ko": "아마존 계열 Fauna가 모두를 위한 로봇을 목표로 하지만 휴머노이드는 아직 개선이 필요하다는 CNBC 보도다."
+  },
+  {
+   "title": "Amazon-owned Fauna’s robot grabs the wrong drink, then drops it in CNBC demo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkdPT081Q1FRakxVU1ZUMXNQQlBQM2JzU0JBNm9IbXlocEhkS0UwOUhwZnZndDloMmE4d3hkQ3dwVi1CWTdOaEwzTzhOb2Fvc2ZiR3h2WE9mY3BRQWwwLVdISkM2OF8zV21TWnhFdm45cVFHNkhYbHZXUjRaak9CYzBRY2VXeUxqX3c5cDgyMzBKczFIb2phR19kMWJPWEdhMU90emEzUjJSQzJsdlE?oc=5",
+   "source": "Superpower Daily",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.53,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 02:57",
+   "others": [
+    {
+     "source": "NeoTeo",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXllZW9MMVZ5WUpYWUZ5cnVKQ2RTaDRqTkgyVGdQUnlqZF9PWkU1NE8zck9kQVgyRVV1enM4UWN5NjJhT01Wd3hLeHVHWGlJNm9nLU9EQXVIczBkdDZCSzJaOVNDbmxzbFhpek8wdGFuYU1kQjVvVWdqdndMRUo1QkZ3?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclBGV0tiT3hscE9CSlBEYl9FODBqQ2ZqZjRIZkhtTlA1VzUtZWQyYlNTNTFaZ2EwSmdyMGkzLTRFdHZRVGp4Q0IwbDlUODUtd0tvd1F4S08xNmlQbUtveTBiYXNZa2lob1hBVkdNWFJaQ0FSY0lzZXVUV1lJSGQ5UHZ3dGpUaUJH?oc=5"
+    }
+   ],
+   "ko": "아마존 소유 Fauna의 로봇이 CNBC 시연에서 엉뚱한 음료를 집고 이를 떨어뜨렸다. 가정용 로봇 성능의 한계를 드러낸 사례다."
+  },
+  {
+   "title": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+   "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+   "source": "Tom's Hardware",
+   "summary": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor , reports the Ministry of Defense of Ukraine [machine translation]. In a significant first for Ukraine, AI systems were used to hit the…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.39,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 21:05",
+   "others": [],
+   "ko": "우크라이나 국방부에 따르면 AI 유도 드론이 제트 추진 러시아 Shahed 드론을 요격해 격추했다. AI 시스템을 이용한 요격의 첫 사례로 소개됐다."
+  },
+  {
+   "title": "Cuban tests Tesla's robotaxi in Miami: \"It has no pedals, no steering wheel, nothing.\"",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHJYbWxnMkxPemZ6VEp1b29aazJWMDFxTnFyR1l1RmZjUE9JbUxJaUhEcnlKd0VnRWg5TjUteDRoSnpBNXJhLXZSUkdwSFQ0eFpXV3hKUlZVa1FWSTgtMlBoZjN0TGJaTFk1OEhzV2VKTVRMYUMta2c5M2pzZi0teEJXRWluT2xBTmlYRjZfY2p6ZTBSa1ZqV2pVcjVSMk1sUXJaaENERGdqY2tVbEJjdjRiaFJHMVRWMXc?oc=5",
+   "source": "CiberCuba",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.27,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 03:49",
+   "others": [
+    {
+     "source": "The Auto Wire",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0M3WmlfZHRSOXExT2lRVzFlWmg4Y1VNOHV6VUh0Q2U2MGJqN2hsQ1lwZDZIYXo1RmVKUmpZUHNyM0tsa0JoRThyTExJZEpRZko0TmM4V2VPS2FTS0RCNFRhTFU1SWhsNmR3elJYclZzMzc5VXptakZYcTZKUmtfQlVLT0JJc1NPYWtEUEJGMFcyWE5hSl96VGYwaVdCSEU?oc=5"
+    }
+   ],
+   "ko": "쿠바인이 마이애미에서 테슬라 로보택시를 시험했으며, 페달과 핸들이 없다는 점을 전했다. 무인 주행 체험 보도다."
+  },
+  {
+   "title": "삼성 M&A 실탄 여전히 215조…AI 확장 넘어 바이오·로봇 겨냥",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWWk1eE1nR0FWT2pZTTNGT2l3dThZSXVlc2lRWEhmSWZtWm5aUms3YXEzUGthcUJGV1c2T05rd2ZCbG55M0VJREd4QWQxZmZiNUd4RE1Pem12ZzDSAWBBVV95cUxQMVItQ0U2UFk2bngwZDBRNjloWGJhMzRRX2o1c2dHS04yTERHXzhTZl93aXRMR2hpakQ1U0ZaMjZFSllraWJpRmNrYi01Q0NlNWVXS0Q2THdra005eUNXX1M?oc=5",
+   "source": "연합뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/13 06:03",
+   "others": [],
+   "ko": "삼성의 M&A 여력이 여전히 215조 원에 달해 AI 확장을 넘어 바이오와 로봇 분야를 겨냥할 수 있다는 연합뉴스 보도다."
+  },
+  {
+   "title": "Amazon’s Fauna targets the home robotics market",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1FIZEdKZllGX01UMGphMkNxWDhqUHhFdE9QbkhBRnBrcTdmZzhMdlgtNG9JNi1DbWlPR2lLOVlLcU5EZlVMN2hObkFLOTVpdi1aOURXOVhIeHZ3Zkp4bzlRSHpJd2d4VUxocUFYZklLLUNFSmpmT1lxUS12Z1VJcUpPXzIzcmVXVHRjVkJpdmU?oc=5",
+   "source": "Traders Union",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.04,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/12 22:24",
+   "others": [
+    {
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZWktbGM5bVNZUTNVSnIzMjMxWHFyRFpxQ2RvaEc1YU55ckFDZ0QtTW9RUjVEUFZNWnJrY0ktVUhFbzhWR0w4RnJXaE9JcEhUVlpoaFhtQzk4eF85c21QTC05XzdyMlhBd1lpa2h5UnBGUGRpYzVuSXpn?oc=5"
+    }
+   ],
+   "ko": "아마존 소유 Fauna가 홈 로보틱스 시장을 겨냥한다는 소식이다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   7
+  ],
+  "AI": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12
+  ],
+  "통신·전송": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "반도체·아키텍처": [
+   0,
+   5,
+   9,
+   11,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "빅테크 리더": [
+   23,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ],
+  "로보틱스": [
+   1,
+   4,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
+ }
+}
