@@ -1,0 +1,1203 @@
+{
+ "stories": [
+  {
+   "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+   "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+   "source": "Yahoo Finance",
+   "summary": "The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 5.76,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:05",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    }
+   ],
+   "ko": "미국 상원이 AI OVERWATCH, MATCH, Chip Security법을 묶은 수출통제 패키지를 빠른 절차로 통과시켰다. 하원 표결은 월요일로 예상된다."
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "link": "https://github.com/LEXUGE/robotic",
+   "source": "github.com",
+   "summary": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.85,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 1309,
+    "comments": 564
+   },
+   "hf": null,
+   "published": "12/20 21:37",
+   "others": [],
+   "ko": "Anthropic 관련 소스 네트워크를 차단하는 내용의 GitHub 저장소가 공개됐다. 웹사이트에서 Anthropic 트래픽을 막으려는 도구다."
+  },
+  {
+   "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+   "link": "https://tej.as/blog/who-controls-ai",
+   "source": "Tejas's Blog",
+   "summary": "On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:05",
+   "others": [],
+   "ko": "Anthropic이 자사 모델은 예외로 둔 채 LLM 사전학습 연구를 차단한다고 발표해 비판이 일고 있다. 경쟁 저해와 안전성 저하 우려가 제기됐다."
+  },
+  {
+   "title": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts",
+   "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "source": "SemiAnalysis",
+   "summary": "Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou Ontiveros, and Dylan Patel — In our last report, we took readers inside Envision's 800MW campus …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 05:05",
+   "others": [],
+   "ko": "중국 내몽골에 약 34GW의 데이터센터 용량이 계약됐지만 실제 인도는 약 4GW에 그친다. 전력망 연결과 토지 쿼터 제약이 건설을 늦추고 있다고 분석했다."
+  },
+  {
+   "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
+   "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
+   "source": "The New Stack",
+   "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 03:55",
+   "others": [],
+   "ko": "Anthropic이 인수한 자바스크립트 런타임 Bun이 v1.5를 출시했다. 선행 컴파일러로 Claude Code의 메모리와 CPU 사용을 각각 40% 줄였다고 밝혔다."
+  },
+  {
+   "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude",
+   "link": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+   "source": "The Information",
+   "summary": "After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.65,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 03:25",
+   "others": [],
+   "ko": "Jellyfish 집계에 따르면 Grok Build(구 Cursor)에서 Grok 점유율이 8월 약 39%에서 11월 약 19%로 떨어졌다. 사용자들이 Claude를 선택한 것으로 나타났다."
+  },
+  {
+   "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated",
+   "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab",
+   "source": "Financial Times",
+   "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.51,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 00:01",
+   "others": [],
+   "ko": "유럽 정책 전문가들은 AI로 일자리가 자동화되면 노동세 수입을 대체할 방안을 미리 연구해야 한다고 주장했다."
+  },
+  {
+   "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research",
+   "link": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
+   "source": "Fast Company",
+   "summary": "“You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.34,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 20:00",
+   "others": [],
+   "ko": "찬 저커버그 이니셔티브의 Biohub이 5월 단백질 생물학 오픈소스 세계 모델을 공개해 AI 기반 의료 연구를 추진하고 있다."
+  },
+  {
+   "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows",
+   "link": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?accessToken=zwAAAaKSN6_mkc9WV8GGE5dHitOaVobQnqDsvw.MEQCIBSFnrflhOIgmyrVQIqiRPAgWLw4XtrTXhC89HxxowfIAiBovde2lXn1CVwXEpgatyMSoB550OU3BieW0ISwUSVCMQ&sharetype=gift&token=76616871-6eed-4a81-98ed-8667ff2c3400",
+   "source": "Financial Times",
+   "summary": "Shortages of water underline anxiety about the build-out of AI infrastructure — When US tech group Amazon started work …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.17,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 16:00",
+   "others": [],
+   "ko": "S&P 글로벌은 인도 데이터센터의 60~80%가 이번 10년 동안 높은 물 부족 위험에 직면할 수 있다고 전망했다. 주민 반발도 커지고 있다."
+  },
+  {
+   "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia",
+   "link": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts",
+   "source": "Fierce Biotech",
+   "summary": "Terray Therapeutics has raised $157 million in series C funds to scale its AI platform and push new drugs through development.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.16,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:45",
+   "others": [],
+   "ko": "AI로 소분자 신약 개발을 가속하는 Terray Therapeutics가 Apandion 주도로 1억 5,700만 달러 시리즈C 투자를 유치했다. Nvidia도 참여했다."
+  },
+  {
+   "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc",
+   "source": "Bloomberg",
+   "summary": "Sixth Street has led a €75 million ($80.7 million) equity investment in Enmacc, a digital trading platform for energy and environmental commodities.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.16,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:40",
+   "others": [],
+   "ko": "독일 에너지·환경 원자재 거래 플랫폼 Enmacc가 Sixth Street 주도로 7,500만 유로를 투자받았다. AI 에이전트로 거래를 체결할 수 있는 점이 특징이다."
+  },
+  {
+   "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3",
+   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+   "source": "Nikkei Asia",
+   "summary": "TOKYO — Noetra has developed foundation models for robots and other physical artificial intelligence applications …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.15,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:30",
+   "others": [],
+   "ko": "소프트뱅크, 소니, 혼다 등이 참여한 일본 소버린 AI 컨소시엄 Noetra가 물리 AI 기반모델 2종을 공개했다. Qwen3보다 성능이 낫다고 주장했다."
+  },
+  {
+   "title": "한국 이동통신 세계 1위...아시아 유일 톱10",
+   "link": "https://zdnet.co.kr/view/?no=20261220121050",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]한국이 전 세계 125개 시장을 대상으로 한 모바일 네트워크 경쟁력 평가에서 두 분기 연속 종합 1위를 차지했다. 유럽과 오세아니아 국가들이 상위권을 차지한 가운데 아시아에서는 한국이 유일하게 10위권에 이름을 올렸다.영국 시장조사업체 오픈시그널이 발표한 올해 3분기 ‘글로벌 네트워크 우수성 지수’ 보고서에 따르면, 한국은 전체 단말 기준 종합 1위를 기록했다. 노르웨이와 덴마크, 네덜란드,…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.02,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 12:10",
+   "others": [],
+   "ko": "오픈시그널의 2026년 3분기 글로벌 네트워크 우수성 지수에서 한국이 두 분기 연속 종합 1위를 차지했다. 아시아에서 유일하게 톱10에 들었다."
+  },
+  {
+   "title": "[6G 비전 페스트 결산]6G 산업 주도권, 표준화·규제개선 서둘러야",
+   "link": "https://www.etnews.com/20261218000316",
+   "source": "전자신문",
+   "summary": "지난 8일부터 11일까지 인천 송도에서 열린 '6G 비전 페스트 2026'은 우리나라 6G 기술력을 국가 차원에서 글로벌 무대에 공개한 첫 사례로 주목받았다. 6G 관련 유·무선 통신 기술뿐 아니라 인공지능(AI) 무선기지국(AI-RAN), 네트워크 자동화 등 차세대 네트워크 기술과 이를 접목한 피지컬AI 등 서비스까지 선보였다는 점에서 의미가 크다. 통신강국으로서 한국의 6G 기술력을 성공적으로 공개했지만…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.95,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 10:30",
+   "others": [],
+   "ko": "6G 비전 페스트 2026 결산에서 한국이 6G 산업 주도권을 잡으려면 표준화와 규제 개선을 서둘러야 한다는 지적이 나왔다."
+  },
+  {
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "source": "News On AIR",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.86,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 01:08",
+   "others": [],
+   "ko": "인도가 6G 기술 관련 글로벌 이니셔티브에 24개국과 함께 참여했다. 세부 내용은 제목 외에 확인되지 않는다."
+  },
+  {
+   "title": "Vietnam is strengthening cooperation with China in Internet resource management and promoting the deployment of IPv6, IPv6-Only, AI, IoT, RPKI, and 5G/6G.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTlpajhMSHdFOTFwMllSM3hnX0NvSElrbjFFYnRaMTlDT181R3ZtQ2VNWVNKbjdoTTlBbGJGZWl3UG4tRUVVT1ZmUEwxa0F2a1p0dEl1aXJYVzZRZG5DUVJUTTZvRG9MMVVvdFg2bGVCVGlHeDBlYVJ4Z0NtV29SNWRRRVU4WFg1RDVuUHk5b3o1NmtuNFlnSXN1X3N3Wnc3Q05pSnJwQjJOMTViX25GV19BN2d2dzluMkgxbUR5MEtwNjI2YVRlWHpGbWpUYmZUblRoam40bnBySmhkaUtvVW5PR29BZHp1QzlB?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 1.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 22:47",
+   "others": [],
+   "ko": "베트남이 인터넷 자원 관리에서 중국과 협력을 강화하고 IPv6, AI, IoT, RPKI, 5G/6G 도입을 추진한다고 전했다."
+  },
+  {
+   "title": "China Mobile Starts 6G Factory Trial at TCL Plant in Wuhan",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4aXR6WlRaaHVtUWhqR2ZBWGxxZmdBOVRzMllpcUtEUlphc1k0eDRGV0ljaDVlMzZrTW5KZVhvWDBPbGFaVVVIUDhWcnYyUDh4ZEJSeHpyNXRIcTNtMk1HTmx3QUYzNUhGV2RhU1Vmam1lUVMw?oc=5",
+   "source": "ShiftDelete.Net",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 21:57",
+   "others": [],
+   "ko": "차이나모바일이 우한 TCL 공장에서 6G 팩토리 시범 사업을 시작했다."
+  },
+  {
+   "title": "Citing national security, Germany decides not to use Huawei technology for 6G.",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mZW1EbEhHM016UERzdGdGaFgyaUdvQzI5ZjBxbXBQSjlublBSaFQ2WTh0X3ZUSFdkSHlYNEpBSnlpd2JLZlZJeWdIeW90MmRnSGt6OVZXdkhpSGZ4Ny10cmJIc3lLRHBQQnZvMA?oc=5",
+   "source": "TechPana",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.54,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 17:35",
+   "others": [],
+   "ko": "독일이 국가 안보를 이유로 6G 기술에 화웨이 기술을 사용하지 않기로 결정했다."
+  },
+  {
+   "title": "Tesla’s Robotaxi Just Put Starlink Inside Its Roof",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAweFNaTF9zYW5oTVhmWDU2cUx2SHdOU1BOYWhNRzhtQ1RDQWU5ZG9VbnNXSXRjYzJJWC0yYUtaTmRpZ2xQdFB0SWM1TWxMZ0IycnNpRnJSWXhTaXJ4TXg3UEN3RktiNXphWllQSzFQSkRkUHhOMlNVOW9yNA?oc=5",
+   "source": "Motor1.com",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "로보틱스"
+   ],
+   "score": 1.52,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 17:05",
+   "others": [],
+   "ko": "테슬라 로보택시 차량 지붕에 스타링크가 탑재됐다는 소식이다."
+  },
+  {
+   "title": "Charting an India-Netherlands Partnership for Subsea Cable Protection",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcE5WMlc2MHpuZUlkWkVNSVB2dV9lUXZJaEFGSVRneVd5aE5LQjI4Y0plS1dMTVRNVEhjd2lnQnh1aFFMZmhtZHNUMEk3S09aYW9BbjQzS2p4UjdBWTE0STFRcnhyLXhfNUNQZGdIOHdKdW1McGZ2R1hxMU11Yk1DMV9lX1RHZVgxYUxNb0c3Q08tbjFDT3JiXzhNdXRITWFBMkljU0JCQQ?oc=5",
+   "source": "orfonline.org",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.44,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:02",
+   "others": [],
+   "ko": "인도와 네덜란드의 해저케이블 보호를 위한 파트너십 방향을 다룬 분석 글이다."
+  },
+  {
+   "title": "Google announces new subsea cable 'Equiano', connecting Africa and Europe",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWtOM1habWRxdmxLX2NxQ3pUZnJwUERLQnR4aDkxNlFLUXRhOW1tWVRQOEw1MUNrQ18xb1o1U0hDUXFnVmN5RC1uTElmVmRsY2RjSmROYkFLX042anNXNWNybUtCWExyQWk2dC1mdnR0ci12M0dJQXlYUUhXbUMyWWF6a0x3dlVnMVpaLTBXRUNMNW1yWS10LTFGQnBKNE9hYk5FSHlJWkxQdDlJY0xZdUZUeHY?oc=5",
+   "source": "Yeni Safak English",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.43,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 14:49",
+   "others": [],
+   "ko": "구글이 아프리카와 유럽을 잇는 신규 해저케이블 Equiano를 발표했다."
+  },
+  {
+   "title": "Did AI Optics Optimism Just Shift Credo Technology Group Holding's (CRDO) Investment Narrative?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNW0wTzY1SVlCdklzVUZyV0JpZEhmMEMwZlpUbUMtaVJGc0JLS3NGOHppcXI3UTloVWgtdXgzRC0yVUtUNHRsa1lMQWxUa3BrblRyX0ZUZEVDbGtPeW5lUWZlVEQxQk5Zdk9ZX29kVmJMVnlXanhaa1hfUzJHUXdPTjA3eEVYa1pydERVSVAtajhPRi1lLUJsUERJaEgzVEVQa1ZmYldISjF3NC12ZmxOQXVWLW1WYzJISVpFdzhrbWoybmxCYXdpLWNIb01waE56LW9Vbm1NOGdaOHJMODV6Vy1uN1Nxa0ZHb0Y00gHwAUFVX3lxTFBpS2JUam1CdHNEWkpuWnY2M2dqTm0xek5UeU9XSnJFRkFheGtPWFE3QlRKbllBYmNiU1k2Uzk3YlFvcEhZa1RBeDUzU1k5YW1JdjBuU3g4MklJU3gyUUFYQVAwMko0V1oyVWtpMTQ4V2lPT1NLLXVpaVVoQVo4YUtfU0I0R2RhbWdaSjZSRk5ZaURYWUt0c2EyM1RWUW1TU0k0Y0hQM2RNd2lEcGx1eDhHOGJLU1hjWnlGOWpGLXFSakFOYy1PRXdvV2Z5VGdxYzhkYVg5aUFWV21GUTc4aVZsQUxkTU9KcmxYS0hWek9rSg?oc=5",
+   "source": "Simply Wall St",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 1.11,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 07:09",
+   "others": [],
+   "ko": "AI 광학 수요 낙관론이 Credo Technology(CRDO)의 투자 서사를 바꿨는지 분석한 기사다."
+  },
+  {
+   "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand",
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+   "source": "Nikkei Asia",
+   "summary": "TOKYO -- Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen ($186 mil",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.14,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:15",
+   "others": [],
+   "ko": "키옥시아가 도시바의 필리핀 SSD 조립 공장 TIP을 약 1억 8,600만 달러에 인수해 AI 수요에 대응한 공급 능력을 강화한다."
+  },
+  {
+   "title": "[글로벌 핫이슈] 美상원, ‘中반도체 수출통제법’ 만장일치 통과-삼성·SK에 악영향 우려",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94bk92SXVYUERXcEJfbHJHcUZRQmdWbW9hVVExRWMxeDFyVjd2MWZlTk5zZ0xiaGlkM0RscDNwRHFqb3p6bWd6bFhCNDNSbmh0LUdQbnBmWGVUejhFQ2w0?oc=5",
+   "source": "포커스온경제",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.99,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:47",
+   "others": [
+    {
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEFMa1hSMEYweHhMRTFlVk5TV0hXUktzMjFGZml6WERRSTRRY1p0b1p5dmJOdlBYaHlTR0l0TWdUc3psdlV1b25YdkZPZ2JUWlFUUDZTdVRqUkpq?oc=5"
+    },
+    {
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFBRQVFjbVYzMmhNRVdnVmxiZk14SGpBN1pZbmx3bTVYYXBCMnhGYkpDekVERGd0ZExtbXNfUGxwRGN3ZUpnNzZHdFlfYXhPR2hSaVdHc1RpZldMNzVMUlFNZnVQSlowNHEzMXprTGpyYVFkejA1M0ZtSlB4M0xieUVvS1c4V2ZwRFROVkJ0MDB0dDcwWExZVmphNUgwUdIBsgFBVV95cUxNXzllT09TQmowWnFDVWNUSkdnTUYzc0UwQmIwMDFYVDVDSzFtdUVxT1JGUmZRc0YxVzlBc3ZaWFBnQ1NGN3czUTdIXzc2dkdLZW1ZTXFleGZ1Z1VoLW5FXzQ0bHNNYTlETGhwRHhoNEdnUWVCYWhzOF9QSUU5WEgwNE9RTHVUeUM0ck0xMnRqSm83LWpMTXgtQXVfVVEta0MxQjA0cWQzVTNudGswMk1FX0xB?oc=5"
+    },
+    {
+     "source": "경북매일",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BS0t3a0Y5RXg2REdIQWg5Ym92VmVuM25UeXNFY0ZaMUtROXljMHZ4LUJEYUdBYzljUGZJSlB1OUhURFVhQzJuS1dUTEx5dHJMWnlja1VQVUFyZw?oc=5"
+    }
+   ],
+   "ko": "미국 상원이 중국 반도체 수출통제법을 만장일치로 통과시켰다. 삼성과 SK에 악영향이 우려된다."
+  },
+  {
+   "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NM3NockctemROeDJXRExNQmwxY2pYZ19FdlFlcWZ1dmN3LXgtYU95VHFERnEtOFcyU0Jndm5mZk5pT3E5aE5uNG9HV1lYQQ?oc=5",
+   "source": "전자신문",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 2.68,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:31",
+   "others": [
+    {
+     "source": "시사주간",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05eks5MGVRd3V2NzJWcy15c3RUcXoydkl5WXdwY09IeWxTLUJzTUpRUFJWNGNNZFJheWhKbmIydlVGVnMwcWVScnBsNjhJOWxzeEk5UFZTQkRKamhGNXNsUHV0T19jQQ?oc=5"
+    },
+    {
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmF6V3Yyd3hjOXJDbDA4MlRGZVRlV3VWOVpPMlZXalFWU090ZzFoNHprajlNZ2ZvNjF6YXdEaGk0ZENIUVpGQTJFQVEyU2NNY1lpUkpkUEpXbHFIc244ZVN5NEdUZFRQMWhKZ3dMVFA4bWh6SFBwT0pRN3hwRGI2eA?oc=5"
+    }
+   ],
+   "ko": "미국 상원이 대중 AI 반도체 수출통제를 강화하면서 한국도 영향권에 들게 됐다."
+  },
+  {
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "link": "https://github.com/gianklug/esp-dect",
+   "source": "github.com",
+   "summary": "Contribute to ESP-DECT/esp-dect development by creating an account on GitHub.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.67,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 148,
+    "comments": 49
+   },
+   "hf": null,
+   "published": "12/20 11:43",
+   "others": [],
+   "ko": "5달러짜리 ESP32-S3로 DECT 기지국을 구현한 오픈소스 프로젝트 ESP-DECT가 공개됐다. 별도 DECT 칩이 필요 없다."
+  },
+  {
+   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+   "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+   "source": "Tom's Hardware",
+   "summary": "Ubitus, Visual Technology, and NHP Solution, Japanese AI firms based in Tokyo, have just been added by the U.S. Department of Commerce to its Entity List, meaning they could no longer easily acquire controlled technologies like t…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 2.57,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 01:31",
+   "others": [],
+   "ko": "미국 상무부가 Nvidia 지원을 받은 일본 AI 기업 Ubitus 등 3곳을 칩 밀수 이유로 Entity List에 추가했다."
+  },
+  {
+   "title": "Fuck Dario Amodei",
+   "link": "https://fuckdarioamodei.com",
+   "source": "fuckdarioamodei.com",
+   "summary": "Dario, fuck you!",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.69,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 186,
+    "comments": 81
+   },
+   "hf": null,
+   "published": "12/20 07:57",
+   "others": [],
+   "ko": "Anthropic의 다리오 아모데이를 비난하는 사이트가 공개됐다. 본문은 짧은 욕설 문구뿐이다."
+  },
+  {
+   "title": "엔비디아 이사회 \"젠슨 황 복귀는 어쩔 수 없는 선택\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90QUNYcVRwUmUxRFFydFVUbjVJd1BUQmpGeWlneWdTMC1LcmY1MWI3V2hxOFhvWGxvaXFrbUV4bWhVVkhkaGJMOWRQSW1HQWNCNTFwNA?oc=5",
+   "source": "JTBC",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.37,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 15:47",
+   "others": [
+    {
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZnVZbHlJUm42R1lrTUltbFFBdVN6UjhrbHo0X3Q5cEtFWlRZS0wtYmVGY1ZxeFRUVjZBOUQ3dmtWQ013dHJJSDZWVzZldG11TGhBYWFGX051UQ?oc=5"
+    },
+    {
+     "source": "뉴스웍스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tRzVScmtJR2gzU0RBOFpUR3hXNzltdkxSR1ZZZ2VmYkdCLWpWcVM4WFQ2MjVNVXJVZ3dvVmxlQUdqamFmc3pMckdVcThXb2FNS0pBQ2ZSVV93LWltZzNicVlHWThGZEtFT0NzZWlYd9IBc0FVX3lxTE8wVzNaUUFkQ1gwR1FRTFRlVHdvVlVrOWVMaGlqUVdCUzJkbi1vQTJKY3dpeGFJMDhzR19VdmJKcG5vZ05qTzc1a3cyNXM0T0FqbFhneXN4T1BzSEhYckNmYWhTTUxuNkRUV3JXTk1iNTJrWGM?oc=5"
+    },
+    {
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFYjVSa25Celp3Yk92VndXQWp5dlIxYm4zNXdYNmlvUHRWLUFFNHF3V3dvUGxvb1dCQm1QVGFKcDluS1lLRVN5WXlMdVZHUnVhaDhCYUhxY9IBUkFVX3lxTE5jUFFrMmdCRERWMVRHLU5HQXpaaWZzVzVkUE9SV05GaVlIUTVna01uQlEwcmN5VFpSYm9NNV8tTnlDemJkWDBMZmZIT25fSVRfUUE?oc=5"
+    }
+   ],
+   "ko": "엔비디아 이사회가 젠슨 황 복귀를 어쩔 수 없는 선택이라고 언급했다는 보도다. 세부 배경은 발췌에 없어 확인되지 않는다."
+  },
+  {
+   "title": "머스크 \"나 건드리면 배후까지 찾아가겠다\" 민주당 조사 예고에 정면 선전포고",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CdU5SNWVTdzBLR1FtYzZpYnREWWZLY0ZRWGxiai1VeS1uN2VjTzRkQzVFQThMWmVfX2ZHT0hOM0dGNEZkVmRVdEJnMFJoaFRiZ2dGeVRBVFJfZw?oc=5",
+   "source": "Radio Seoul",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.86,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 01:13",
+   "others": [],
+   "ko": "머스크가 민주당의 자신에 대한 조사 예고에 강경하게 맞서며 정면 대응을 밝혔다."
+  },
+  {
+   "title": "에이수스 시충탕 회장, 젠슨 황 위해 안타까움 표해... 동남아 D1 출하 자발적 중단",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CUHNlM3phUVhJdGkxOTByY0xlN2kyZDJJaTNIVHFpNDZqME1yRm1hb2FobGFKMk5wV0Fyd2p0ZDUyNTdwT01Xbjc1OEtVTno3Yk5RZ2Y4ZTVjdjJCVElIVmh0dnd2OFBoUEdFSHAtZzdHX0RNancxODRvZw?oc=5",
+   "source": "VOCO News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.69,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 21:14",
+   "others": [],
+   "ko": "에이수스 시충탕 회장이 젠슨 황 상황에 안타까움을 표하며 동남아 D1 출하를 자발적으로 중단했다."
+  },
+  {
+   "title": "Nvidia board 'does not intend to reinstate' Jensen Huang - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWtjSE1NZ0dlck9UMFF1eUxQUGZLU09CRmY3TGZZcmQ3cFVKbWhlVjNoSFB2eTE1VzFZWDN1bEJwaFNURFgxZVBCMFNzSXJtbDhDRW1OTXp4YWNKRy00b3hlam40OWx3X3RWN2FQM3QteDdGbTNfR2R0TUoxVEdmcXJTRTIzZ25aOFFDSGFHVG40Y1d2dEM5VHBNWnBlZXBHcmNxYWloYUVjNDTSAbABQVVfeXFMTmhESzlMa1ljNzgyd3A5Wmd5QlhYQVBER094Y1RDeDRWZVJJZWxNUUl5NU1Sem1fcnZaNnhsQWlfNXJZT21iQnJfeFppcjJId3J6d1VnVHVJXzBrZE9LSllWc0UzSkUzRjNuSFNQazhNVUJYbndYanZNVUkxQmw0Z25RUlp1SjRNWFhnalVFTXJBVVpSVjVoSDR2TlJ6ZEozYU9LSFBJSl9KVnlIXzlCaV8?oc=5",
+   "source": "Breaking News, Latest News and Videos",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 1.63,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 19:47",
+   "others": [],
+   "ko": "Nvidia 이사회가 젠슨 황을 복귀시킬 의도가 없다고 밝혔다는 ABC 뉴스 보도다."
+  },
+  {
+   "title": "이재용 부회장 아들, 국제중 부정 입학 논란에 자퇴키로",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kNnZwRzdpUmctM19OWEtKM0dBZEZRWVJpRE1TMUNIYWRlbFYxZTBfRWNGZ195Uk1taDFFUTVRR1NoYzdtSXBMbjlqNUxCVGs1bnc4OA?oc=5",
+   "source": "JTBC",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.62,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 19:34",
+   "others": [],
+   "ko": "이재용 부회장의 아들이 국제중 부정 입학 논란으로 자퇴하기로 했다."
+  },
+  {
+   "title": "엔비디아, 젠슨 황 영상 게시하며 앤스로픽 저격? \"연구 제한은 당혹스러워\"",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CTVBkNEFwLVdrVGJaWW14X19JNkZwc2VXdHdLbU9SckhmWHdPNi1jUC1zRWpPTV9Kem5sM0dKM3FpTGZhdl9nUjhVWU5FRnM4Znp4NEM2dXNlVXRQM3VWRUxicFMtM2VXRlJ0UjBNckpCcXpnS29QT0xyYw?oc=5",
+   "source": "VOCO News",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 1.61,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 19:15",
+   "others": [],
+   "ko": "엔비디아가 젠슨 황 영상을 게시하며 Anthropic을 겨냥했다는 보도다. 연구 제한이 당혹스럽다는 메시지를 담았다."
+  },
+  {
+   "title": "美 4개 주, 스페이스X CEO 일론 머스크와 메타 저커버그의 AI 경고를 연방법원에서 그들 회사에 불리한 증거로 제시",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMGZ5U29ZVzNCQjBzRXNNZTdkUFFNeXdOOE0zNWN0VFVGeGhlUk5mLUh3UUgxeUJnS1l1TXp4UUU5eFdBTmdoZE5IVFN4akxaT2FwSDZpMGRHM3lXOFJDZGVYQ1ZvQnpvV0JzNjJxQjh1NGRXdFBfbENyOWNyVUlYZW1qWnFjeXFVQkdVR1hFNnA0ZHdYYmVDdHdzel8xUU5JUFdlMURlOWdrYWVUQzJNdG5zRHJiWnBBdXY5dGxJNVF3OWZHOEFjZnZRNUVTUGl5LVBURER1YUFPQURSRXRBT0kxTmhpYTRSSmlkdkFBa0w1bXpUbG5OM0xpTzNHZHFsY0VoVnBnSlpHM0hfR3Zzc2RBOVdpWU5OdWRQUEpmNXN2X2Fo?oc=5",
+   "source": "Martin Cid Magazine",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 1.38,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 13:41",
+   "others": [],
+   "ko": "미국 4개 주가 머스크와 저커버그의 AI 경고 발언을 연방법원에서 소속 회사에 불리한 증거로 제시했다."
+  },
+  {
+   "title": "“AI에 권리 부여할 수도”…아모데이 “개에 인격 안 주지만 학대도 안 돼”",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wWklGdEcwajNEbkpWa1pXZmFWbW1LaVR3NTdaY0dENmxIcDkzbUVaYjVTOXNhaUVOb1VKZjctaXFONi1nd2YwY2lPM21aSkV0RlNqdHZQYm45UzBwYUxma2tB?oc=5",
+   "source": "미주중앙일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.23,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 10:08",
+   "others": [],
+   "ko": "아모데이 Anthropic CEO가 AI에 권리를 부여할 수 있다고 언급하며, 동물 학대는 안 된다는 입장을 밝혔다."
+  },
+  {
+   "title": "LG이노텍, CES 2027서 피지컬 AI 센싱·핸즈 솔루션 전시",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67096",
+   "source": "디일렉",
+   "summary": "LG이노텍이 CES 2027에서 로봇과 자율주행 등 피지컬 인공지능(AI)에 적용할 수 있는 솔루션을 선보인다고 20일 밝혔다. 센싱, 통신(커넥티비티), 엣지 AI 컴퓨팅, 제어 등 핵심 원천기술을 담은 피지컬 AI 제품 40여 종을 전시한다. LG이노텍 관계자는 \"사물 인지를 시작으로 정보처리와 판단을 거쳐 물리적 행동으로 이어지는 피지컬 AI 에코 시스템 전반으로 전시를 구성했다\"고 말했다. 로봇용 센…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 3.43,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 22:12",
+   "others": [
+    {
+     "source": "ZDNet Korea",
+     "link": "https://zdnet.co.kr/view/?no=20261220093941"
+    }
+   ],
+   "ko": "LG이노텍이 CES 2027에서 센싱과 핸즈 솔루션 등 피지컬 AI 제품 40여 종을 전시한다고 밝혔다."
+  },
+  {
+   "title": "70kg 짐 싣고 시속 36km 질주 …'바퀴 달린 中 산업용 로봇'",
+   "link": "https://www.etnews.com/20261218000262",
+   "source": "전자신문",
+   "summary": "무거운 짐을 싣고 바퀴 달린 네 다리로 거친 지형을 누비는 로봇이 등장했습니다. 중국 로봇 기업 딥로보틱스는 지난 16일(현지시간) 산업용 로봇 '링크스 P50'을 공개했습니다. 회사 측에 따르면 이 로봇의 최고속도는 시속 36km를 넘습니다. 70kg의 짐을 실은 상태에서 한 번 충전으로 최대 30km를 이동하거나 최대 4시간 작동할 수 있으며, 짐이 없으면 최대 40km 또는 6시간까지 운용할 수 있습니…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:00",
+   "others": [],
+   "ko": "중국 딥로보틱스가 산업용 바퀴형 로봇 링크스 P50을 공개했다. 최고 시속 36km로 70kg 짐을 싣고 최대 30km를 이동한다."
+  },
+  {
+   "title": "Tesla launches Cybercab robotaxi service in Miami",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTjdiMktVUnM2WFc5bWxZLTZmaDhkeWRsQ01Hd3N0c2NMV1d3THFoWXcwZ18wMDl2NHA1VTdxV1p4Q2hXWHZFRVFUUmdmYTQ4SExJbUNrQUtYUQ?oc=5",
+   "source": "Mashable",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.64,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 05:28",
+   "others": [
+    {
+     "source": "Drive Tesla Canada",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkblF3bmNaU29PTG5WY1p6dGRTOWVLRHVHZjBJM21wbXgtUy1hcS04N21pdi1ZLW4tQlNyMDZpc0NLQU5yNlo1dUNsRTFkVjlSOTFxRnkzRk9FbzJnRVZUd3RPT2lDRjM5Y2R3bVVydmxsaVFpRVQtRkljcXZYS0k?oc=5"
+    },
+    {
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeDhST2t1Nk1Vb05Vc0c4ejdNWFQ4UjhIRTVMMGFMVWxReVVObk5DODZpUmV6ZUVqNFFsY0c4MEs2aERpUHFaSW5paHVPMVRienRlSWRHZ0cyeDhDSVRZZlN5REd0RG9XaXpfOU9wWnMwV3d5SnMtUW11UHFtLU5KdjBBREFOa1poUkc5d3hXLS1mT0VFdTlLQXp5eGI0Vmt2aXY0Z0RZVHh2UzNBU3FtT1lPdVFqWHFlcThCVVZpV093SVdBTVdxT0ZpcWtqdzByM1lsZUpUbTRUckk?oc=5"
+    }
+   ],
+   "ko": "테슬라가 마이애미에서 Cybercab 로보택시 서비스를 출시했다."
+  },
+  {
+   "title": "Tesla’s Robotaxi Counter Passes 16 Million Estimated Miles",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDN5eDFwQnRqc0pqX3loWXhOYjlFRnREUjdfdkxTRUZQM0ZWRXFnOWVLVndIelVkWVNBMjZadEVMcWR4VlctXzUtSEZNRXhWVUxnQ0tFLVE4SVZsOXo0Nmg3ejBUYS04QzdEQUNNcjJycEtRU05mZERfYlhCQ3MxbkVBWW9hNWVSRUVfbQ?oc=5",
+   "source": "Tesla North",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.56,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 03:35",
+   "others": [
+    {
+     "source": "Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWVrTUtkbC12azdSb0ZNTTh6WTFrQWhnWGdjNFNOZ3ZSMTdweE1RV0haRjZoTTdnaExyLS0zeWo2YWVGekhXcUtXZ2x1UW9UaDZZRU4wd1lfWUtQWkpvUWtwSDNCeVZxMENSMDdYajRJbldnYVhQZnRBX09BUHQ1VlF4d1RadGtCcjRRLW5XcHlFVkJnQU5v?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTF9pT21QVnc1TjA0bmstSWxhTnl0R2tIbzEycXhXdzFSZmYzcmJfd3VfWW9wTW5aU3NETjIxSWZhX1RoY25sOUFwNzZkdUx0T1hpSVhILVVGZndsVU9sSG1maEJXdU9Gb05xLVBLZFBkbXFzMXc?oc=5"
+    }
+   ],
+   "ko": "테슬라 로보택시의 누적 주행거리 집계가 1,600만 마일을 넘었다고 전해졌다."
+  },
+  {
+   "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+   "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+   "source": "Tom's Hardware",
+   "summary": "Ukrainian forces have started using airborne drones to deploy ground-based attack drones to destroy Russian emplacements. United24 Media reports that the country used this technique during Operation Whale, a ten-month counteroffe…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.55,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 01:05",
+   "others": [],
+   "ko": "우크라이나가 공중 드론으로 지상 공격 드론을 투하해 러시아 참호를 파괴하는 방식을 쓰고 있다고 보도됐다."
+  },
+  {
+   "title": "Drones achieved 12-hour flight time using ground-based 225W laser power",
+   "link": "https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month",
+   "source": "Tom's Hardware",
+   "summary": "Japanese startup SolaNika has claimed a 'world record' flight endurance feat, with its electric drones remaining airborne for 12 hours straight [machine translation]. While the drones only had small capacity batteries, they took…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.45,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 22:40",
+   "others": [],
+   "ko": "일본 스타트업 SolaNika가 지상 225W 레이저 전력 공급으로 드론이 12시간 비행했다는 세계 기록을 주장했다."
+  },
+  {
+   "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
+   "link": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai",
+   "source": "Tom's Hardware",
+   "summary": "Students at the University of Texas at Dallas built a robotic arm for an aim-training game. The project uses computer vision and some code to make the robot move the mouse to the targets. The project is part of the robotics class…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "로보틱스"
+   ],
+   "score": 2.4,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/20 21:30",
+   "others": [],
+   "ko": "텍사스대 댈러스 학생들이 컴퓨터 비전으로 마우스를 움직이는 로봇팔로 에임 트레이너 게임을 플레이했다."
+  },
+  {
+   "title": "똑똑한 AI 두뇌도 눈부신 조명·그림자 앞에선 무용지물… 31조원 ‘로봇의 눈’ 시장 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1VRXzVNTnNDQS1SN2FZanIyMFd4c0VXVEFFOW1ialZFZ3J0MEZheTAwSEVtcXROYkxFM3BNZzd6djZoT0l0MS1lQzNmenJ2RnVsdUxTendMZUlMOS1OdXpqMEdUcVE5SFpoVHY4TkNYZWpiYWlWWnNzSVlmTVp0M05mQQ?oc=5",
+   "source": "조선일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 06:07",
+   "others": [],
+   "ko": "강한 조명과 그림자 앞에서는 똑똑한 AI 두뇌도 한계가 있어 약 31조 원 규모 로봇 눈 시장 경쟁이 치열하다."
+  },
+  {
+   "title": "‘로봇 1위’ 中, 美에 역전당하나… 범용 AI·수직 통합으로 판 흔드는 패권 전쟁",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzlOd3cwRTNoRFJiV2F5YkJVNkQ2LXRWX2ZlWWZQN2kyU2UySFMxUl81ZjU0UnJhOHFqTm1sMnNZN1N2QUtGLUhkd0NEMFB2N1Axd2RDTjBHRllMQjRJbWlHRUVkVGNucVVXdjhjTVI2XzdnTzRkVlpzZUxIanM2UWVR?oc=5",
+   "source": "글로벌이코노믹",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.04,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/21 05:35",
+   "others": [],
+   "ko": "로봇 1위인 중국이 범용 AI와 수직 통합을 앞세운 미국에 역전당할 수 있다는 패권 경쟁 분석이다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [],
+  "AI": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "통신·전송": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "반도체·아키텍처": [
+   0,
+   3,
+   4,
+   8,
+   9,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "빅테크 리더": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "로보틱스": [
+   11,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ]
+ }
+}
