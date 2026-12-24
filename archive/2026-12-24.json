@@ -1,0 +1,1310 @@
+{
+ "stories": [
+  {
+   "title": "SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract",
+   "link": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
+   "source": "Reuters",
+   "summary": "Elon Musk's SpaceX (SPCX.O) acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "로보틱스"
+   ],
+   "score": 9.5,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": true,
+   "hn": {
+    "points": 297,
+    "comments": 320
+   },
+   "hf": null,
+   "published": "12/24 06:40",
+   "others": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+    }
+   ],
+   "ko": "SpaceX가 10월 우크라이나에서 Starlink 속도를 80mph로 제한했다고 처음 인정했다. 미 공군 계약에서 허용되지 않은 드론 사용 의심이 이유라고 밝혔다."
+  },
+  {
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "link": "https://arxiv.org/abs/2612.36899",
+   "source": "arXiv",
+   "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "DreamX Team, Yong Wang, Xiangxiang Chu 외",
+   "accepted": "",
+   "org": "alibaba",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.3,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 94,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "WorkX는 온디바이스와 클라우드 추론을 함께 써 데스크톱 에이전트의 프라이버시와 비용을 개선하는 AI 어시스턴트이다. 턴마다 모델을 선택해 클라우드 사용량을 줄인다."
+  },
+  {
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "link": "https://arxiv.org/abs/2612.35514",
+   "source": "arXiv",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Runpei Dong, Xialin He, Saurabh Gupta 외",
+   "accepted": "",
+   "org": "Amazon Frontier AI & Robotics",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 7.04,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 78,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "SIMON은 코딩 에이전트의 추론, 도구 사용, 지속 학습을 활용해 휴머노이드 로봇의 동작을 자기개선 방식으로 생성하는 연구이다."
+  },
+  {
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "link": "https://arxiv.org/abs/2612.35593",
+   "source": "arXiv",
+   "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emergi…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji 외",
+   "accepted": "",
+   "org": "Nanjing University",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.64,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 84,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "MiniSkydive는 실시간 컴퓨터 사용을 위한 오픈소스 풀듀플렉스 에이전트를 탐구한 논문이다. 기존 오픈소스 에이전트가 턴 기반이라 실시간 요구를 충족하지 못한다는 문제를 다룬다."
+  },
+  {
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "link": "https://arxiv.org/abs/2612.30173",
+   "source": "arXiv",
+   "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manip…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Wei Wang, Xinchen Yu, Junchen Zhu 외",
+   "accepted": "",
+   "org": "galbot",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 6.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 55,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "AstraBrain-Agent는 사람과 동시에 상호작용하며 역할을 수행하는 실시간 에이전트 로봇 시스템을 제시한 논문이다. 기존 연구가 단일 객체 중심 조작에 머물렀다는 한계를 지적한다."
+  },
+  {
+   "title": "An Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules",
+   "link": "https://x.com/saprmarks/status/2135505059924656192",
+   "source": "@saprmarks",
+   "summary": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It's been a few months since I've seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.04,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 85,
+    "comments": 70
+   },
+   "hf": null,
+   "published": "12/24 05:58",
+   "others": [],
+   "ko": "한 Anthropic 연구자는 회사 안에 직원 수의 10배에 달하는 AI 에이전트 '그림자 회사'가 있어 대부분의 업무를 처리한다고 설명했다. 직원들은 주로 에이전트와 대화하며 일한다고 전했다."
+  },
+  {
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+   "link": "https://arxiv.org/abs/2612.35410",
+   "source": "arXiv",
+   "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Xintian Li, Zhishuai Zhang, Lu Jie",
+   "accepted": "",
+   "org": "Tsinghua University",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.95,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 35,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "BeyondDRC는 LLM이 만든 아날로그 IC 레이아웃을 기본 검증 너머로 평가하는 벤치마크이다. 통과한 레이아웃 대부분이 물리적 스트레스 테스트에서 성능이 떨어진다는 결과를 보였다."
+  },
+  {
+   "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1 …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 5.76,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 06:05",
+   "others": [],
+   "ko": "Cloudflare의 사이버공격 대응팀 문의가 12월 1일 이후 3,000% 늘었다고 밝혔다. 해커들이 자율형 AI 도구로 공격을 수행하는 경향이 커지고 있다고 분석했다."
+  },
+  {
+   "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+   "link": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+   "source": "CTech",
+   "summary": "The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.69,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 04:25",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    }
+   ],
+   "ko": "Palo Alto Networks가 AI 에이전트로 사이버공격을 모의해 취약점을 찾는 이스라엘 기업 Terra Security 인수에 합의했다. 인수 금액은 약 5억 5천만 달러로 전해졌다."
+  },
+  {
+   "title": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.54,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:45",
+   "others": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+    }
+   ],
+   "ko": "AI 펜던트 업체 Friend가 월 199달러의 AI 에이전트를 출시했고, 에이전트를 탑재한 개선형 펜던트를 999달러에 내놓을 계획이다. 저조한 판매 이후 전략을 바꾼 것이다."
+  },
+  {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "link": "https://arxiv.org/abs/2612.37744",
+   "source": "arXiv",
+   "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chongjun Tu, Wei Cheng, Peng Ye 외",
+   "accepted": "",
+   "org": "Fudan University",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 5.52,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 37,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "Nested-MoE는 하나의 사전학습 MoE 모델에서 메모리 예산별 모델 패밀리를 학습하는 방법을 제시했다. tier별로 체크포인트를 따로 만들 때의 저장 공간 문제를 줄이는 것이 목표이다."
+  },
+  {
+   "title": "Looping Can Improve LLM Self-Assessment",
+   "link": "https://arxiv.org/abs/2612.36998",
+   "source": "arXiv",
+   "summary": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Shiyu Ni, Minghao Tang, Sunhao Dai 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 36,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "루프 구조 LLM에서 반복 연산을 늘리면 명시적 추론을 늘리는 것보다 비용 효율적으로 자기 신뢰도 보정이 개선된다는 연구이다. 다만 과신 문제는 여전히 남아 있다."
+  },
+  {
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "link": "https://arxiv.org/abs/2612.37602",
+   "source": "arXiv",
+   "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in ph…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Wangyu Feng, Ziyu Chen, Zheyuan Yang 외",
+   "accepted": "",
+   "org": "Yale NLP Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 29,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "AlienLab은 AI 에이전트가 실험을 통해 새로운 과학 법칙을 발견할 수 있는지 평가하는 벤치마크이다. 대학 수준 물리 실험을 바탕으로 한 116개의 3D 실험실로 구성된다."
+  },
+  {
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "link": "https://arxiv.org/abs/2612.36271",
+   "source": "arXiv",
+   "summary": "Directly supervising predicted upsampling kernels with oracle kernels derived from high-resolution–low-resolution feature affinity produces transferable universal feature upsamplers that prioritize semantic coherence over low-lev…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "MinKyu Lee, Eunseo Koh, Kangmin Seo 외",
+   "accepted": "",
+   "org": "Sungkyunkwan University",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 25,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "RwR은 고해상도-저해상도 특징 친화도에서 얻은 기준 커널로 업샘플링 커널을 직접 학습하는 방법이다. 재구성 손실 없이도 의미적 일관성을 우선하는 범용 특징 업샘플러를 만든다고 제시한다."
+  },
+  {
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "link": "https://arxiv.org/abs/2612.31345",
+   "source": "arXiv",
+   "summary": "A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Rui Li, Zexin He, Chengkai Jin 외",
+   "accepted": "",
+   "org": "MMLab@NTU",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 21,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "AuroRUA는 VLM을 오픈소스 로봇 사용 에이전트로 학습시키는 방법이다. 반성 기반 자기학습을 통해 시뮬레이션에서 실제 미지의 객체와 과제로 일반화된다고 밝혔다."
+  },
+  {
+   "title": "Versatile photonic integration of modulation-free stabilized lasers",
+   "link": "https://www.nature.com/articles/s41586-026-11487-3",
+   "source": "Nature",
+   "summary": "A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "David A. S. Heim, Kaikai Liu, Kwangwoong Kim 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:00",
+   "others": [],
+   "ko": "변조 없이 안정화되는 레이저 구조를 단일 칩에 통합한 연구이다. 소형 휴대용 정밀 레이저의 실용화 가능성을 높였다."
+  },
+  {
+   "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+   "link": "https://www.nature.com/articles/s41586-026-11481-9",
+   "source": "Nature",
+   "summary": "Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "Connor M. Holland, Callum L. Welsh, Yukai Lu 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:00",
+   "others": [],
+   "ko": "광학 핀셋 배열에 포획된 극성 CaF 분자에서 스핀 압축 상태를 구현했다. 계측 응용에 유용하며 포획된 분자의 코히런트 제어가 좋다는 점을 보였다."
+  },
+  {
+   "title": "SKT, Singtel extend AI network partnership",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE51elhSd0FWcG9yQWhlV3VHek5RRUlfTGZ6bmJMVTdyZGNLZjZlWERxZVZTVGV5TU9Fb0NGWkRfdUtsUmxJa0F1X1c4RUprVVJfalJnUzFpS1otZFNXUE85c2dUbkdocVF1Z1ZvNmJxZ2RfcmVFU2JidDU0cjRjOG5SUUptaC1jZEpfMUNUZXo5QW5HbFQ4bkFR?oc=5",
+   "source": "Korea JoongAng Daily",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 3.44,
+   "outlets": 6,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 03:04",
+   "others": [
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43TndiY0x1SmxzU3Zud0FxTURuRm5Jem9RNlhoTjB1TjY4c2o4TWZ1eDhWcll6VzdMZVgtMXhlaGN1RDZWZnpSREZJdzVmOUQ5aV9xMkhSRWtmTnZkWnBNZVlySEhHX1NoZGg2U29qSTVLTW9jTFE?oc=5"
+    },
+    {
+     "source": "Tech in Asia",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1pVTGVveXVsb3IwTlR5V3h4MHdGZTYtRnB0a2c2aHpIM0hmMjZIVk9jU3kweGZ6MklvQjJLR3hpM2xyZFZOV25XX3g5a2RqNS1nRlVqV3RpVlBMUUVucE1zYUEySk4tNWFrQlNrQWo2bFc3LXBTQnEtVzlmZEZrcWpXRQ?oc=5"
+    },
+    {
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPWUlONE5sRXdVQUJ1OWdrTi1ySHQ0ei04T2hqVUpmV05tSGRibmExUjMwdGl0ZkY2WF96YTZQUU41VEdNN1ZLNFh1c0c3OUdUdW5BQzdGNXVtOEhSVnBkc2F5c3NhOURHLWFUcmZpR1czUVBIUTdBSWZ30gGOAUFVX3lxTE16eUI1YW5pWnZHZWUtX3VSMEl3QU1kRFoyRmMxbmJLUUdPRkV5YUJJVkQ5VDRZMkRFWnB6YlhhMzdKQVZFLTU3THhnSFZTOUpkSWdDYW9sNDhpRkZQdjNicXRacEtxMVZobFRTc0luVW41VjU0RHpsN3ZXVTZ5UFl5S2QyYm9vTnlwUkJueGc?oc=5"
+    },
+    {
+     "source": "CXO Digitalpulse",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUtIUUQxeXlzQUZpYlV3SENzV0cwTjNSbzZLVmljSDU5QzhOY1lBVUdxX053ZTJvQVJOS3pEMlB4SzBCeXQzdnp2dnpiVXFiZGN1WnRWMUYtVWdGdXJQTzJpZXV5R3BmcXJmUkl4UEFjRzBFem1aZzJxQzJJdlZuTUh2SjcwRXhSa0NMVXJyQlByX3l2SmJLYWpBUmlkS001WjdESmJTWUtXbXlEbEtScnE1QzBVSXFoVU45WG0xUXpGOUFiN21ON09XQVM4SE9SQTV3?oc=5"
+    },
+    {
+     "source": "The Daily Scrum News",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSThmVHJBZHlMVlg3Ujh0dlF1SjNDWnZ1ZnlucTh1V1laNTlKZzZoWVFhTTkxakwwZHVwclN2Y01fVmRwbl9jaUxDel9vSGxKTkZBcHRJWWcxU1drYXd5R1ZtVnVnNTBINDBoWGQ2SS1FS1BZVGh4SEwza2gzcjViTWVTZjhuZG5PdnlPNFRjeWJvNGtlQzJjeDNrNl9HWEF2MTB5aHY2SlZvNUFmbklHN0VpS3ZuQQ?oc=5"
+    }
+   ],
+   "ko": "SKT와 Singtel이 AI 네트워크 파트너십을 확대했다는 소식이다. 구체적인 내용은 발췌에 없어 확인할 수 없다."
+  },
+  {
+   "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+   "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
+   "source": "Tom's Hardware",
+   "summary": "Keychron has recently announced a new lightweight mouse to their lineup of Hall Effect switch peripherals, and now we can place pre-orders for the new Keychron G6 HE Ultralight, with the new mouse retailing for $89.99 directly fr…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 06:36",
+   "others": [],
+   "ko": "Keychron이 49그램 무게에 8K 폴링과 40K DPI를 갖춘 G6 HE 울트라라이트 무선 게이밍 마우스의 사전 주문을 시작했다. 가격은 89.99달러이다."
+  },
+  {
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "source": "Ars Technica",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 06:00",
+   "others": [],
+   "ko": "SpaceX가 의회 조사에 대응해 우크라이나에서의 Starlink 제한 조치를 설명했다. 미 공군이 우크라이나 드론 통신 제한에 동의했다고 밝혔다."
+  },
+  {
+   "title": "Starshield and Starlink in Ukraine",
+   "link": "https://www.spacex.com/updates",
+   "source": "spacex.com",
+   "summary": "SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.58,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": {
+    "points": 42,
+    "comments": 11
+   },
+   "hf": null,
+   "published": "12/24 05:11",
+   "others": [],
+   "ko": "SpaceX가 자사 웹사이트에 Starshield와 우크라이나의 Starlink 운용에 관한 글을 게시했다. 발췌에는 회사 소개만 담겨 구체적 내용은 확인되지 않는다."
+  },
+  {
+   "title": "FCC opens early payout path for $835M in Dish Wireless settlements",
+   "link": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+   "source": "Light Reading",
+   "summary": "The FCC cleared a faster payout path for more than 900 Dish Wireless claimants. Payouts will dip into a $2.4 billion trust the FCC set up as a condition of EchoStar's spectrum sales to AT&T and SpaceX.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.49,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 23:30",
+   "others": [],
+   "ko": "FCC가 Dish Wireless 정산금 8억 3,500만 달러의 조기 지급 경로를 열었다. 900여 명의 청구인이 대상이며 24억 달러 신탁에서 지급된다."
+  },
+  {
+   "title": "7GHz spectrum auction needs a 'use it or share it' rule",
+   "link": "https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule",
+   "source": "Light Reading",
+   "summary": "The US and China disagree on whether 6GHz or 7GHz matters more for 6G. Dean Bubley has a different guess: most mobile operators won't make much use of either.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.47,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 23:00",
+   "others": [],
+   "ko": "7GHz 대역 경매에 '사용하지 않으면 공유하라' 규칙이 필요하다는 주장이다. 미국과 중국은 6G에 6GHz와 7GHz 중 무엇이 중요한지 의견이 엇갈린다."
+  },
+  {
+   "title": "방사청-대한항공, 해상초계기 통신 체계 현대화",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67354",
+   "source": "디일렉",
+   "summary": "방위사업청은 지난 22일 대한항공과 1390억원 규모의 'P-3C 해상초계기 연합해상전술데이터링크(Link-22), 공지통신 무전기(SATURN) 체계 개발 사업' 계약을 체결했다고 23일 밝혔다. 해당 사업의 목적은 해군이 운용 중인 P-3C 해상초계기의 전술 정보와 음성 통신 체계를 최신화해서 한미 연합 작전 수행 능력과 우리 군 간 합동 작전 능력을 강화하는 것이다. 기존에 탑재된 연합해상전술데이터링크…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 18:51",
+   "others": [],
+   "ko": "방위사업청은 대한항공과 1390억원 규모의 P-3C 해상초계기 통신체계 현대화 계약을 체결했다. Link-22와 SATURN 무전기를 개발해 한미 연합작전 능력을 높이는 것이 목적이다."
+  },
+  {
+   "title": "젠슨 황, 복귀 후 첫 인터뷰...'AI칩 임대' 사업 구상 밝혀",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqT2MzdURNbUd4QlNhWmJVdUVvLWlwdmhMZ0VKOXBwT210bVVpOS0taEI2Y283M01PcEZiaVlmZDJzZXpUS2tYWERCSE5wTTVURWxSUFlNU3Jqd1ZfWXc3bA?oc=5",
+   "source": "KBC광주방송",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 4.53,
+   "outlets": 7,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 10:02",
+   "others": [
+    {
+     "source": "KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54bE9HdGtqVGxidnI5MG44QXhaMTVRbzZ2NTBoQ05qRGRYbktuLW52SkxHcThmOEo5UXRHUU9EVkhnOGFMaE13elNTcnB6SVpiQ1ZTakVuTUpPdFE?oc=5"
+    },
+    {
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5STG5hNDNReFlRaEdXbkJXdGFGQ1pzdldENlRtOVRRdUxndFVRUUpVeE4tNWZhX0k4ZmoxcWZMN1MtTi1uV2tpNGtvS2tXMDBYbzNqUDNOaEdVdk3SAWBBVV95cUxQM0M2Uml4MUNlc3lYN0FjNlJXRjMzbEJBX1Z6d1B5Z0NyZHpLby1NdjlBdUd5Yy1QVXl4SGhzR05kUkRqVEdycXBneDduSlUySkN4RkYwNVN3YnBoazA2NHo?oc=5"
+    },
+    {
+     "source": "서울신문",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCTk85bnp6eGRvWXBoQUlNWG0tc1JsQ0RxRFJOc1ZRcnVkUE1KZUdJbExBNmJRaGtGX2JsZHlsVGhGN1drUm94SkFHakFIcG5NbzhBYkRZS2tSSTVwdUlvUzNHRzZBM3pUd19EemYtTmpxdzBQQlVJ?oc=5"
+    },
+    {
+     "source": "MBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByUkJFSDlXUVpnZnhFTEU4Qmw2WDlpV283TWU5eGhFcDBrOERTbU9VUUk1TmdPX2JPNlcyRDBQOEJDZTdma29kSEdpR2cySjl0NkRxbURaWUoyYXBxT1dMTTZ4eE1YMnJSUVJQclpsTHZKNE9uNEHSAXZBVV95cUxNRzJ3eXRIMW81RjRRbmxZYWVPb0x2WW5LbDdVTlBIS1FvdmlTU2MtemExdU5ybUFGaDBGRVVnbXA1OFhYVkMwSjJaQThFSjNFM2IzYzNxemw1QW9fc1Bpd0RORkZXTkZmdTFJWlY3OXFTM1RJdk53?oc=5"
+    },
+    {
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xd2dkVVUwaXQzMDNmMDNxN1BXdTlUSXI2UGM4NGsyRmI1SEc2ejBtRkdLMWxnM2g1Q09TdmFJNXRSbzdrdmtOLTdkMjRCR1pzazZxVUJuSFZKLVQ5ZURMRdIBeEFVX3lxTE43aGtfeGpmZXYyRTN3eFZjZ2pyaVFVX1F4S2N0OXowaEJlZHl0Z3ZiSkNvSDlueUxSeW1zOUxsTjVBcmNrRGFFekRvOWRlY0dsckFlWUVDekRyb1pjMDM1LWt3Zjg2VFF3eXdXal9fT2xIQ0VrQ3I0RQ?oc=5"
+    }
+   ],
+   "ko": "젠슨 황 엔비디아 CEO가 복귀 후 첫 인터뷰에서 AI칩 임대 사업 구상을 밝혔다. 발췌가 없어 세부 내용은 확인되지 않는다."
+  },
+  {
+   "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data",
+   "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "source": "SemiAnalysis",
+   "summary": "PolicyAnalysis is back! We had no intention to become a think tank, but... here we are. — Lets recap the last few weeks:",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.49,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 23:35",
+   "others": [],
+   "ko": "사상 최대 규모의 수출통제 패키지가 통과됐지만 미국의 칩, 모델, 데이터 우위에도 의회가 중국과의 AI 경쟁을 방치하고 있다고 비판했다."
+  },
+  {
+   "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia",
+   "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276",
+   "source": "Financial Times",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 4.42,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 21:55",
+   "others": [],
+   "ko": "PwC 미국 CEO가 젠슨 황과 행사 무대에서 위스키 한 병을 마셨다는 보도가 나왔다. PwC가 엔비디아 감사를 맡고 있어 엔비디아의 공시 지연 직전이라는 점이 주목된다."
+  },
+  {
+   "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 18:45",
+   "others": [],
+   "ko": "Dealroom에 따르면 엔비디아의 2026년 투자액은 700억 달러를 넘고 148건의 펀딩 라운드에 참여했다. 전년 97건에서 크게 늘었으며, 올해 9개월간 주식 매입은 580억 달러였다."
+  },
+  {
+   "title": "Sources: China weighs new rare earth export curbs, including a ban and extending controls to foreign chip tools with Chinese rare earths, over a US chip bill",
+   "link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+   "source": "Reuters",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.27,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 18:20",
+   "others": [],
+   "ko": "중국이 미국 칩 법안에 대응해 희토류 수출 규제 강화를 검토 중이라는 보도이다. 외국 칩 장비로 규제를 확대하고 금수 조치를 포함하는 방안이 거론된다."
+  },
+  {
+   "title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw",
+   "source": "Bloomberg",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 4.07,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 13:30",
+   "others": [],
+   "ko": "중국 AI 개발사들이 미국의 칩 규제와 증류 단속에 대응해 화웨이와 알리바바 칩으로 전환하고 실제 학습 데이터를 찾고 있다고 보도했다."
+  },
+  {
+   "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China",
+   "link": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?st=mHrJHQ&reflink=desktopwebshare_permalink",
+   "source": "Wall Street Journal",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 13:10",
+   "others": [],
+   "ko": "AI 연구자 Andrew Gritsevskiy가 공개 오픈소스 파일에서 알리바바가 중국 내에서 쓰는 제한 대상 엔비디아 AI칩 참조를 발견한 경위를 보도했다."
+  },
+  {
+   "title": "A neural clock underlying an auditory memory",
+   "link": "https://www.nature.com/articles/s41586-026-11469-5",
+   "source": "Nature",
+   "summary": "A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "Andrew H. Bahle, Ila R. Fiete, Michale S. Fee",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:00",
+   "others": [],
+   "ko": "노래참새 HVC 핵이 청각 기억의 저장, 회상, 노래 생성에 관여한다는 통합 모델을 제시하고 검증했다. 청각 기억의 신경 메커니즘을 이해하는 데 의미가 있다."
+  },
+  {
+   "title": "On-chip training and planning with cognitive maps on a memristive chip",
+   "link": "https://www.nature.com/articles/s41586-026-11456-w",
+   "source": "Nature",
+   "summary": "A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "Tong Wang, Wenhao Song, Yukun Yang 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:00",
+   "others": [],
+   "ko": "멤리스티브 칩에서 인지 지도 학습과 계획을 칩 내부에서 완결하는 시스템을 시연했다. 웨어러블, 드론, 로봇 같은 엣지 기기에 적합한 하드웨어 효율적 구조이다."
+  },
+  {
+   "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+   "link": "https://x.com/sama/status/2135841878721589325",
+   "source": "@sama",
+   "summary": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does no…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 4.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 06:30",
+   "others": [],
+   "ko": "샘 올트먼이 '소수의 기업'에 집중하고 AI가 사람보다 똑똑해지는 정도를 제한하는 등 연방 AI 기관의 원칙을 제시했다. 정부 관심이 시급하다는 주장이다."
+  },
+  {
+   "title": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT. Offscreen, Garfield has shown himself to be magnetically openhearted. In a soulful conversation last month, he talked about what he thinks is the point of the whole wondrous adventure of life. Watch the full interview: https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-interview.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F764886503&smid=fb-nytimes",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkFiMGVZcG1tcDhBUW1mNXBuT05DMWo4d0JqOW12SVpBTkFQbXlNSEZOUTJzSTFIQ29GYmJuVVhqd1pZNzZoNFNDQkhUWEpFZk1JOUgwN2hoQkZQR3k3T1VtN1Z3eW1pUkFrY0xPSjJ6RTZnSURYM1lnSjdpTG9OVUdHQlYxZk1FVFEzbVZnenNKRGVXeTdxT0VpZndDYU9tT1JMNDU1MmV2c0pjVkE3bENXbkN1S0xNWmdIX09fa3ZsbDJUc0diWnJJTjF5amZ5NWVRbw?oc=5",
+   "source": "Facebook",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 3.4,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 02:10",
+   "others": [],
+   "ko": "뉴욕타임스가 영화 '아티피셜'에서 앤드루 가필드가 샘 올트먼을 연기한다고 소개하고 가필드 인터뷰 영상을 공유했다. 발췌에 AI 기술 내용은 없다."
+  },
+  {
+   "title": "Jensen Huang's First Interview Since Returning Gets a Cold Shower: Mohamed El-Erian Says NVIDIA's \"AI Central Bank\" Status May Be in Jeopardy",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbXpRV3FoeHBWVDRYc2pmYXh5bVdYOWdVaTIwa2RzTFhldU9Mend3X3R5R0RqNm9QM2hCNW9qWU5nNGJuNGJ4UVdPOEpRandlVnI2WXJnenQ0Y3ZFa045Wk4zWjRsb1VJUEJhRTA3OWpUaG41LWc?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 3.4,
+   "outlets": 3,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 11:55",
+   "others": [
+    {
+     "source": "富途牛牛",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0h4VEJndGNZdWZiaDlmSlFYY3ZpU1hZYXI0U0E2bTZkMmNNR3A5SXdldVlJbkxPemt6U24zblQ5X2xXUm1SUjB5YTc0RldvQVRFdnBHUkZwYzNjNkplbDRLeV96UTJnYldSb3RtZUVZZmNEQWdnd3dHU1VMUGx3WllsWGhJZWh4b0hDWm9QZS1ZNkZZVXFZdG1PMnlvOGZCT2p0T0wtZ2I?oc=5"
+    },
+    {
+     "source": "联合早报",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUFVdFRwdGY4aElzQlk5NWNVaVIyWW9IRHhIejBtQmtodXR3ZzlOdWFka1hfWk9NdlNDVXV4eUd1eFlBVU0wc01UVy01VnI5b1B3MkY1V01LbFRLZWxHTW90UjB4YmphNGxaYkZJcVBYcG8yYzB5TlZKLXpBQTk3dmJnTnFZaklUMEVZejJuQWJmZWhWcGVyb1FRSzgwSm42elMzUkViMnM3b3QwT1dNQmhNb0FWOTFGdWhNdGhlXzgxUQ?oc=5"
+    }
+   ],
+   "ko": "모하메드 엘에리언은 젠슨 황의 복귀 첫 인터뷰 이후 엔비디아의 'AI 중앙은행' 지위가 위태로울 수 있다고 경고했다."
+  },
+  {
+   "title": "젠슨 황, 복귀 후 첫 인터뷰서 “모두에게 상처 줬다···행동으로 신뢰 회복할 것”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wTUFwekJRcmtXSlUyTjBPRnl2MGtrNi1BZGktdUczYmt1V1Z4cHNBU3VNY2NsV2pBZy1lNXg2WGdma3YwcVg5VEZjZUhHR214YTE0dXA5eTlSYU5GZTgySHJFeTV6Y3g5WTJickViVUE?oc=5",
+   "source": "투데이코리아",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 3.05,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 17:45",
+   "others": [],
+   "ko": "젠슨 황이 복귀 후 첫 인터뷰에서 모두에게 상처를 줬다며 행동으로 신뢰를 회복하겠다고 밝혔다."
+  },
+  {
+   "title": "젠슨 황, 복귀 후 첫 인터뷰서 '국가 안보' 언급 늘린 배경은? (NVIDIA, 젠슨 황, 국가 안보, 컴플라이언스)",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PV1NuM2RCVGpaSUFBNWoySTBGdUNFNHRlb3hHZmpIVTZURUw5dU4zbjhBcUh6N1lqVUx5d0lQU1FkelBDVmxzOGlqV1pwLURlZHJZaFc4c3V6eHRRRXNKOEFSVHJSTzl4UGxVYk53?oc=5",
+   "source": "민심뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "반도체·아키텍처"
+   ],
+   "score": 3.0,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 16:33",
+   "others": [],
+   "ko": "젠슨 황이 복귀 후 첫 인터뷰에서 국가 안보 언급을 늘린 배경을 설명했다는 보도이다. 발췌가 없어 구체적 내용은 확인되지 않는다."
+  },
+  {
+   "title": "젠슨 황, 논란 후 첫 인터뷰... \"CEO 승계 계획 만들어놔...정보기관 출신도 채용\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3Q0RHV3YkwyUFFzd09WbDZMcFp3WldEelJqUW9jYlZpNHJIYW44cE5mNG9XSUJDVkRSOUFwWHRiS25sVHh1SGlqY3pibnZmQ0d3b0ZwbGYtVVdKdkI5V09LNEkxMlN4Zm9NV21Lc2RYZDhUM19TNWFtc1A4VDRPZloxUQ?oc=5",
+   "source": "조선일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.94,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 15:14",
+   "others": [],
+   "ko": "젠슨 황이 논란 후 첫 인터뷰에서 CEO 승계 계획을 마련했고 정보기관 출신 인재도 채용했다고 밝혔다."
+  },
+  {
+   "title": "젠슨 황, \"AI칩 임대 키우고, 임시 최고 운영팀 만들 것\"",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpM1lxb1J4WF9FMG5Bd2IxdTlBR1Uzc0RBNzVtODZQVkpwOEVBMjJQbjJNQ2xLLV91VmdwZHh0clJ4dTlQdFhVd2dyWlZIRGdwSVBDVEFtaV9KdE1OMVczQ01R?oc=5",
+   "source": "매일신문",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 2.38,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 16:02",
+   "others": [
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DS05KaC12eDdFcmhTY1poUmJ0SVlmZlBZbm1YOG16SVVaMHY5NmxzV0RKQ2pGVjBobktSNFpFRGVBV3MxWEk2alYzMEdqZHF3dXRIMDlLRV9LVjQ5b1NEN3cxYUV6LUV3cGN6LWVWVVhVc1NKTmc?oc=5"
+    },
+    {
+     "source": "YTN 사이언스",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFRDS2kwQUhObzhPa1lDcWJQQV9GZ2k0WDhVQ0lFVk9lbWxQRDBZZHhhd1g1X2QyWlJoMUdmbGtkVGN4clBVcG5iU08zVGo5T1FMNUpWOW9IeE5lQ0h0Z0M4NjQzQkN3cnZLZkJqbnZFdUVWY05UZk1fM21GbVpDRlotOVFxYjVjV1BNVg?oc=5"
+    },
+    {
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uaVRkOUtzc3RQX25YQXRsLXhPcTM3MXJCOXBkbGhIYUlPQ3RMMTRMQUkwT1VNMkFVUzBjVEdUVTd6Q1p2ZmhWaUYyRzhRcnRRenYwTUtFOGVfWUdCbzl5N0RjRjhhbksx0gFuQVVfeXFMTWY0a2dsZXRKOXFVMEhIUTRtWmJCY1J4MFppQW5IUDVhYmdKbmUzWGdPWVNFVGUzbzJkdG5KcV82SGZpSEM1Um02bWtyVmdnblRieVR4U1hoQ1M2Rm1HMWhNM2MxekMzekxLX3kwWWc?oc=5"
+    }
+   ],
+   "ko": "젠슨 황이 AI칩 임대 사업을 키우고 임시 최고운영팀을 만들겠다고 밝혔다. 발췌가 짧아 세부 계획은 확인되지 않는다."
+  },
+  {
+   "title": "젠슨 황 \"CEO 공백 대비 '임시 최고운영팀' 마련했다\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zOERBMVl2aWVtWUhwUzQ0eG5BT0hvVmp4UTdmVGhyNTFnT0l2LU1za0dES1dZbkUzaXdpUjdVbHNuVzNPSWpiZ2pRNjVQbnR2Yk1RektSZzdYZjDSAWBBVV95cUxQVVd3THdabVRodUNob1U3cFlvM1JaemJNclRPWVJiUWRNMWF4OW5aV2UtSDlxY0hUbVR6Mms4TnV5SGRQV1o0Z0VIemVva2ZuNDB4SDdtNlA4OE4tc19BNVk?oc=5",
+   "source": "연합뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.3,
+   "outlets": 4,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 14:09",
+   "others": [
+    {
+     "source": "부산일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejNyMjE0TlZPVklvc1BZT0NrWERwT3BMbzRPekRTR1pCamVtcDVDVlJ0UE15bHdFYUxSVkRsT0YycFJoRUprVThGUTNRanZEWGRxUDJmbF9VOGxrTlA0X3A5aWlSU2NJX0ZlLTRLUk1lMHFC?oc=5"
+    },
+    {
+     "source": "IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lWmlVN18wTTBfRk4xUE9valloeEUxdXlwcGpJUThQbEV6aUdsRHhfcE1lQnhhX1VCUFliNUw5UmxZOUUwck5FWlN5VmpSWFlxckxsMWlEajhOVUZEalBJM3hBNm5vYW5JUTlFdHhib3XSAXRBVV95cUxNak1IeVUxYncyTFRfcEpKUzgtcWZoVUxnQUlNSml4TlBQcHJWWlBaQUJjTnNmcmdqUmxheE9rVndxNjlnS0R5VFdKMk5zZEtMTzl4azdod3VSSjVOeUp4X2tIVkg3RUhlR1FzckloaU05U2poOA?oc=5"
+    },
+    {
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4SWkxRlVXUnQ5X2JlWW1UcVJ5T0p0VlNZTHhrOFRSWDZFOWI1cXY5V2dGclcwMG1hem4wR2FSLXlEa0ptQm10TnZHcmJnS01ueHVWRTRn?oc=5"
+    }
+   ],
+   "ko": "젠슨 황이 CEO 공백에 대비해 임시 최고운영팀을 마련했다고 밝혔다. 엔비디아의 경영 체계 변화를 보여주는 소식이다."
+  },
+  {
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "source": "The Verge",
+   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactor…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 5.27,
+   "outlets": 7,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 06:22",
+   "others": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    },
+    {
+     "source": "Firstpost",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQUVmVEpLMmpZZGgzQzNVYm1JaC1SS0ZoM1FBWXJJYzZya2VELWFKUE91WlFTMmE2WllUckVibE1fYkpVaHhnV2VRNllESG01UFpzZWJqMXBsZVZEWENBb29aOVA4dDZRT19pempEV09HOVNGaFZ3OHhoUUxWOENiT3FMYl8yZTlXalVsTHNBbDN3TDE5dnh6dnpVX1gzU2dKd2MzS190ZGVIYUl6MWtvU09kMk10azhpWmdyamg1dkZRcHZlZ2Jv0gHMAUFVX3lxTE9JeTJyWEhwLVc1MW54WWlzSVk3dTlFRWpmZ3JldDZZa3liZmpUbkdadjBvZ205QTdGR3VnckdSX0xlVl9RZmgtRTFQZ2dYbDFDNWU1cnJQMVAwaUFUZjhsWjEyTXBIQUFtUDFxSURsZ05DWFkwUzE5a2RDREZVbzVNeTMzeml5TTY0OEEtTlk2Q1lDcWRIR1IydHFRWFNWbVk4bGtWQmVCa3hzM1owdGExT0k2c1VucjlPTDM5UnYxcFBFTk5Fd21YSHZpQw?oc=5"
+    },
+    {
+     "source": "Not a Tesla App",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQck9SZXVVa3R3bWdLWU1aZmRKWjFLVU1OQm9WT0QzczE3bmJlLWFmZlNEVnllQ2djZGpFMlRDcTNJMURkcXpkRWp3TjItNkhHVGc1Mmk0RHVGemc5SVJVbDEzbmxaeVJDZmxaUS10MkdndVJWT2ZSQnhTRGVyOExiTTIwamZnZW1sX3JaTWJ4TklXRndOTmJLbHkwRzg?oc=5"
+    },
+    {
+     "source": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kakhROGxzY29BYXdKbDdQQWt1cms5M3hFSnpHN0VuYmhUaUZqR3NBdFhuOWV6dEZUSkdXWFhLc05uZk1pT29FWkxjemNIeXY1MWpkZzNROUdveFItUmRnUWwwSnBWbV9VTjE0c3Z2eWZYWGFDUURHR2hhV2RiUQ?oc=5"
+    },
+    {
+     "source": "Drive Tesla Canada",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qb0IyQlBQdDBmdmhsWHJ6SXZUal9yWk1qRHE4a1NjMFF4YVhnWmhxVEdVd2ZZdW5XMW1pVGV2cFR0OExiNUFjaXg1cDZtbnR4WHFtakpnRkJXcHBSbVM5YXAtZTFxejhybXlmSzVjc1pFWTIxLUE?oc=5"
+    }
+   ],
+   "ko": "테슬라가 운전대 없는 사이버캡을 개인 구매자에게 처음 인도했다. 차량이 기가팩토리에서 오스틴 구매자 집까지 스스로 운전해 도착했다고 밝혔다."
+  },
+  {
+   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "link": "https://arxiv.org/abs/2612.37522",
+   "source": "arXiv",
+   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for r…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Douyu Wu, Yinghua Hong, Gengxiong Zhuang 외",
+   "accepted": "",
+   "org": "Wuhan Univeristy",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.45,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 16,
+   "published": "12/23 21:00",
+   "others": [],
+   "ko": "이동형 조작에서 전신 협응의 시기, 방법, 목적을 다룬 논문이다. 몸의 움직임이 손의 도달 범위와 힘을 결정하는 관계를 분석한다."
+  },
+  {
+   "title": "Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more",
+   "link": "https://www.dwarkesh.com/p/sergey-levine-2",
+   "source": "Dwarkesh Podcast",
+   "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/23 16:35",
+   "others": [],
+   "ko": "Physical Intelligence의 공동창업자 세르게이 레빈이 시뮬레이션이 아닌 실제 결과로 로봇이 학습하는 방법과 지속 학습을 논의했다. 71분 분량의 팟캐스트 인터뷰이다."
+  },
+  {
+   "title": "400 Humanoid Robots Learn Dishwashing at Figure",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXIyTDN1aHA4UDczSjN4dnBlMmgzY3VFVWZkUWdpU0pxNWp5bDJqUE5Qc3JZNjlVLS03cXE5Y0dxbEJkdDlfeE1UdTRtWXFqMTlDZ252SE1GeXJidjZ0aUVudkJmMU5IdkpmaGxKSHQ5TUtHcHBsazVKSXd6dWFpSG40WktuRGFCNFRQNTFyTUtTR0VDbWtrU3YxOUVVcUNzUEZrdjlITQ?oc=5",
+   "source": "Technology Org",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 4.07,
+   "outlets": 13,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 03:52",
+   "others": [
+    {
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDNxWG5Ya0tyMEx3Tk5ZaEVxeU12LVRvUGFuN0h1aTZiLUF4WFgtSHdCSjRWTDg0aUxkR1NaU1c1NVh1R1otT0pNOWVIcklTc0xJRGU3X245dmFQZnJoQUQ4cEFpd3lCNnk0T2FqbDhTRm1KSU8xNzUtMFhBbHJrVl9wNXhiSWpSTUQzcFVUSUI1VkVzV2VndUl5TXBObU1ORGw2ZkYxTlh1b1U2emg5anNFT2gtVzNCT2xiMFB6TG5obXctdVpMMUlmZW4?oc=5"
+    },
+    {
+     "source": "Gadget Review",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW5ULW8xYzhjdDlvaENDUTMwc0lsNE5wZmlmSVBWVkNsNVZYa2V6UDhoSXktc2hVVnFhOHRETnhFVDBpdjM2X0pVUUpIUVVJbGh1bVY1UTVvaC1jbnFfRDdKZFhZbWViT0s2bUJfVWQxNGVqdE44bTdLR2VHdk5GYmRfb09ZSk82dmw3REg3OVo2SzRoZ2c2WDB6WkNldw?oc=5"
+    },
+    {
+     "source": "Korben",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdEk5RTBBOHpkS19fWk1CZFJKQi1WSHMwUFVLVDR2N1hSOTFfNmtkUDVPRE5WaVpMY2V2azJZOVM1dWVnU0hzS0NSY05nSk9rbkJFV1BEa1VUaUR6X1JQRGpiU2ZnOWJyNnYydGRDeXE2RW55d2oxdlFlS3IwcGhFTw?oc=5"
+    },
+    {
+     "source": "Wowtale",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kTkZGa0ZKa2tyRGY1LXdTOXFxU0dqcHhMcWNMQXhieFFSamFtbUp5ZWJ4eVZ6OVpRUE1KWTV3a2VITXEzRnRISEJNXzhaT2dwQW9J?oc=5"
+    },
+    {
+     "source": "YourStory.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUV3TmRXdlJVTEdSc3FzVDNueVkySWswUHB5WGNDelpFWTMxT2tic1kyWElEWXRvakVMSXR2Q0UtdDFlREh6TkRpbmN1T2EwWUttQ19FeVhxLXkzVzNRQnZpVTQ4MmVERFp1bThnbXhiWkdzR2tXclk1VzBUYWJIbjZ1R0lISm94YUtJ?oc=5"
+    }
+   ],
+   "ko": "Figure에서 휴머노이드 로봇 400대가 설거지를 학습했다는 소식이다. 발췌가 없어 방법과 성과의 세부 내용은 확인되지 않는다."
+  },
+  {
+   "title": "Robotic telesurgery brings surgical expertise across continents",
+   "link": "https://www.nature.com/articles/d41586-026-03946-8",
+   "source": "Nature",
+   "summary": "In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the…",
+   "kind": "paper",
+   "venue": "Nature",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/24 00:00",
+   "others": [],
+   "ko": "FDA 감독 임상시험에서 미국에서 원격 조종한 로봇이 앙골라에서 전립선 수술 10건을 시행했고 합병증은 보고되지 않았다. 원격 수술의 실현 가능성을 보여준 사례이다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "AI": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "통신·전송": [
+   0,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "반도체·아키텍처": [
+   10,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "빅테크 리더": [
+   33,
+   24,
+   26,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40
+  ],
+  "로보틱스": [
+   0,
+   2,
+   4,
+   7,
+   41,
+   14,
+   42,
+   43,
+   44,
+   45
+  ]
+ }
+}
