@@ -1,0 +1,1220 @@
+{
+ "stories": [
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "link": "https://arxiv.org/abs/2612.41450",
+   "source": "arXiv",
+   "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu 외",
+   "accepted": "",
+   "org": "Natural and Artificial Intelligence Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.88,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 100,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "언어모델 에이전트가 자신의 하네스(실행 틀)를 재귀적으로 개선할 수 있는지 평가하는 벤치마크가 공개됐다. 개선 효과가 보지 못한 과제로 일반화되는지 여부는 모델에 따라 편차가 크다는 결과다."
+  },
+  {
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "link": "https://arxiv.org/abs/2612.41291",
+   "source": "arXiv",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. R…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang 외",
+   "accepted": "",
+   "org": "3dgameagentbench",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.81,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 95,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "여러 턴의 대화에서 요구사항이 바뀌는 상황에서 코딩 에이전트의 3D 게임 제작 능력을 평가하는 벤치마크가 나왔다. 최신 요청만 검증하면 이전 기능이 깨지는 문제를 놓칠 수 있다는 점을 지적한다."
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "link": "https://arxiv.org/abs/2612.31967",
+   "source": "arXiv",
+   "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Cheng Yang, Youjin Wang, Kun Liu 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 6.52,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 77,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "기반 모델 에이전트들이 역할, 소통, 공유 메모리, 안전 규칙을 스스로 바꾸는 자기진화 조직을 일반 지능의 형태로 제시한 논문이다. 고정된 파이프라인보다 성능이 높아졌다는 근거를 제시했다."
+  },
+  {
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "link": "https://arxiv.org/abs/2612.32186",
+   "source": "arXiv",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid m…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Mingfei Lu, Xixuan Hao, Zinuo Li 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.43,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 72,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "선형 순환 상태를 유지하는 하이브리드 LLM에서 KV 캐시 항목을 축출하면 성능이 무너지는 원인을 분석한 논문이다. 어텐션 싱크와 순환 상태의 관계를 다룬다."
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "link": "https://arxiv.org/abs/2612.39353",
+   "source": "arXiv",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, t…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang 외",
+   "accepted": "",
+   "org": "Shanghai AI Laboratory",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.84,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 47,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "임의의 대상을 다양한 목표에 맞춰 진화시키는 일반 재귀적 자기개선 플랫폼 Multivac-RSI가 발표됐다. 개선 알고리즘과 실험 환경을 중개하는 통합 루프와 게이트 구조가 핵심이다."
+  },
+  {
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "link": "https://arxiv.org/abs/2612.39578",
+   "source": "arXiv",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yuxue Yang, Chenjie Cao, Yisu Zhang 외",
+   "accepted": "",
+   "org": "Chinese Academic of Science Institute of Automation",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 36,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "제한된 관측으로부터 일관된 3D 세계를 만들어 여러 경로로 탐색할 수 있게 하는 생성형 월드 모델 WorldVerse가 소개됐다. 뷰 기반 모델의 일관성 문제를 해결하는 것이 목표다."
+  },
+  {
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "link": "https://arxiv.org/abs/2612.35524",
+   "source": "arXiv",
+   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hao Fei, Mingyang Hao, Tianjie Ju 외",
+   "accepted": "",
+   "org": "Omni Verses",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 31,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "의료 영상, 생체 신호, 레이더 등 텍스트와 영상을 넘어선 다양한 데이터를 다루는 옴니 모달 에이전트 Omni-Agent가 발표됐다. 기존 옴니 모달 모델이 지원하는 모달리티가 제한적이라는 한계를 겨냥한다."
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "link": "https://arxiv.org/abs/2612.41368",
+   "source": "arXiv",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address thi…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang 외",
+   "accepted": "",
+   "org": "Kling-Keye",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.24,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 30,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "긴 호흡의 도구 사용 LLM 에이전트 신뢰성을 좌우하는 하네스를 진화·확장·내재화하는 방법을 다룬 논문이다. 프롬프트, 계획, 도구, 메모리 설계가 대상이다."
+  },
+  {
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "link": "https://arxiv.org/abs/2612.38897",
+   "source": "arXiv",
+   "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal be…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yin Xie, Yunyao Yan, Weisong Liu 외",
+   "accepted": "",
+   "org": "LMMs-Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.2,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 29,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "LLaVA-OneVision-2.5는 코덱 기반 토큰화와 포크-커밋 듀플렉스 추론으로 오프라인과 스트리밍 영상 이해를 통합했다. 전체 프레임레이트 인지를 효율적으로 수행하는 것이 특징이다."
+  },
+  {
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "link": "https://arxiv.org/abs/2612.41443",
+   "source": "arXiv",
+   "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Guian Fang, Dongyue Lu, Shengju Qian 외",
+   "accepted": "",
+   "org": "Show Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.95,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 24,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "VAE를 쓰지 않는 스트리밍 생성형 렌더러 PixRenderer가 공개됐다. 구조 조건과 특징-픽셀 직접 디코딩으로 품질 손실 없이 빠르고 메모리를 적게 쓰는 사실적 렌더링을 목표로 한다."
+  },
+  {
+   "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5",
+   "source": "Wccftech",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 2.27,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 03:48",
+   "others": [
+    {
+     "source": "MLQ.ai",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmRHcW8zUFNsbkszcFptb01JUjlRZk5GTGRQS09fSGhkYUVpUkZTRzhrRGdSNFFqOElvM0xrOTU4NUU4MkIyTGUwbk9Ham9PVFI0WnU1QmN5THBVbmQ3aXEzZWhOR3pBV0Y2Q2FDN2FUNF9mNUQtdy1hMFJiWGg4NHZSeXBTQmJUcTYxMDRGMmI1bTh1LW9jLTJEVGRZUQ?oc=5"
+    }
+   ],
+   "ko": "중국의 첫 8인치 실리콘 포토닉스 팹이 가동을 앞두고 있다는 소식이다. 공정 수준은 TSMC와 GlobalFoundries의 12인치 라인에 뒤지지만, 90nm 공정이 EUV 장비 없이 AI 반도체 생산을 확장할 수 있다는 점이 주목된다."
+  },
+  {
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+   "link": "https://arxiv.org/abs/2612.41413",
+   "source": "arXiv",
+   "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their ho…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An 외",
+   "accepted": "Accepted for publication in Journal of Network and Computer…",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 10:00",
+   "others": [],
+   "ko": "오픈뱅킹에서 저장된 비밀번호나 전달 가능한 인증 수단 대신 비대화형 지식 증명을 쓰는 종단 간 인증 프레임워크가 제시됐다. 고객 사칭 위험을 줄이는 것이 목적이다."
+  },
+  {
+   "title": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
+   "link": "https://arxiv.org/abs/2612.40400",
+   "source": "arXiv",
+   "summary": "Digital twin driven network management relies on diverse and realistic data to enable learning based prediction, decision making, and what if analysis. While generative artificial intelligence is increasingly adopted for syntheti…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Resul Tugay, Elif Ak",
+   "accepted": "18 pages, 10 figures, 4 tables. Accepted for publication in…",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 10:00",
+   "others": [],
+   "ko": "디지털 트윈 네트워크 관리에 쓰일 합성 데이터를 만드는 확장 가능한 심층 그래프 생성 프레임워크가 소개됐다. 현실적인 네트워크 데이터를 확보하는 문제를 다룬다."
+  },
+  {
+   "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+   "link": "https://zdnet.co.kr/view/?no=20261224223949",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 수십 년간 축적한 데이터와 전문성이 더 중요한 경쟁력이 될 것으로 전망했다.앨러다이스 CPO는 \"한국은 탄탄하고 고도화된 산업 기반을 갖추고 있어 산업 AI 분…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 2.03,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 12:24",
+   "others": [],
+   "ko": "옥타브 CPO는 한국의 산업 AI 경쟁력이 반도체 공장과 조선소 같은 제조 현장에 있다고 진단했다. 산업 AI에서는 모델 성능보다 현장 데이터와 전문성이 더 중요하다고 강조했다."
+  },
+  {
+   "title": "로켓·위성·AI 하나로…우주 패권 노리는 '최초 조만장자' 머스크",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQlp4NVVMQmdHalhZemdRSURfMjBtNXJ0RWNIU21qRWNnbVZ6UzBRcV9YdlJqVGkxc1JLVjVkeVR5eXN1aHk3ZHhSaWVuSEhOM0JZNVU2aXlWV3BNYVpNb1A1d2JUT1M40gFuQVVfeXFMT0xmNHNDb1ZsMmtadlA4b1B5SGRkNmRPbm1XZW84Qy1pREtzSWFRcWxmdTBCV1NpaXdVYXo1THQxalBGN0tibGg1bFl0bFhDc1FOSFhBU0pMRFNSdHpnQ0lCOTF2emRTWDlLTjNEMmc?oc=5",
+   "source": "머니투데이",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 2.03,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 05:13",
+   "others": [],
+   "ko": "머스크가 로켓, 위성, AI를 아우르며 우주 산업의 패권을 노린다는 내용의 기사다. 최초의 조 단위 자산가라는 위상과 함께 사업 확장 전략을 조명한다."
+  },
+  {
+   "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORE84Tko0THAtY09UNFNXSEd0c3Nnb0FmMDR6TDJaeW5PN2ZndFVXTHdhNEI1d0QwY3pkU2NEX1hpMWJySFVRT2txY2RGVTdESzN0SnZZSmtnRS0yYnNSTFpiN0VHUWlBUTZfU1RtbDJ2dXRUTnZQcEJzSzQ0M0NTTGg2T1BTckdLWXJhMTV6YkJwT1ZfQ2FqWWVUWXc?oc=5",
+   "source": "CircleID",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.85,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 00:53",
+   "others": [],
+   "ko": "대만이 해저케이블 수리 속도를 높이려면 보조금만으로는 부족하다는 주장을 담은 기사다. 해저케이블이 통신 인프라의 핵심이라는 점을 다시 짚는다."
+  },
+  {
+   "title": "[통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시(12월4주차)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jMG9OeGZyZDVENUR6S01yYjhOWVJ5WVFwZ1ozZnFkaU9HU2pnWUlMbG5QSWJvRTNzMndTVjJTazVjN2h2SktocmNtclJYZXJTTEhaS3hzazcybVU4cEE?oc=5",
+   "source": "더구루",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "통신·전송"
+   ],
+   "score": 1.81,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 00:00",
+   "others": [],
+   "ko": "LG유플러스가 차량용 AI 에이전트 '익시 드라이빙'을 출시했다는 통신 업계 소식이다. 차량 내 AI 서비스 확대 흐름을 보여준다."
+  },
+  {
+   "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13bU9xWXUzTlVQN201OThCWEZxTkNDaHdUak9IekVjVXU4dXNZa1E2NjhWd0xrX0VTSVRoSlhsNTBodGptT2Fma1VvYmFjYmhEZHRoeVlwS0N4SDFoY2xfTFR0QVNFbFc3eFJ2YW5nVQ?oc=5",
+   "source": "SubTel Forum",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.77,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 23:01",
+   "others": [],
+   "ko": "일본 정부가 해저케이블 보호를 위해 343억 엔을 투입하는 방안을 제안했다. 해저 인프라 보안 강화 움직임의 일환이다."
+  },
+  {
+   "title": "2G scam disgraced telecom sector under UPA, Modi govt taking India to 6G future: Amit Shah",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0xmcHllTHB2VEFyTlFLQ1VRcFNpamtMZkVoSHU4blZNMVJmcTVDRWdsMWY3cTdkQ3B5R2pISFkzMEpVRzZybU1LaXJvay1oVFZtb2RBTFY5WXBDbjJWWHBWUmE3MnJUNGU0V09wUkwzSkZrbVhPY1E3R09EUkQ0Mk5EZS1mTFhmUTY5NW9rcDUtT3pKU2pUUnU2cjE4OG0tRFBCR1BsdnpiQUR3WGVrczM3ZW9TbWtYQWo4NtIBwAFBVV95cUxQbjh4MEhtVDlBcDFoR0JWN0NmXzEyQ0lCLUVzdGtvLTNVcEw2cWVXazFPMVpGNDhlWTJBQko3a2MxNUN1akl0VWVPRFdPdGt4LTExNy16RlNOV2hRRG5kNU1OOVBYYk1Ia1I4SDE0bkNndnJiY2o5U0toMGVUb0ZmMUhTc0k1MXBlelI4RXFETV9hcE1DZ3RIMV9teGNRMXFzRG9hRXI1Ny1hMkJPZlNSZVd0VG91c3gyRWV4NkxfLS0?oc=5",
+   "source": "Daily Excelsior",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 1.67,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 13:35",
+   "others": [
+    {
+     "source": "Bold News",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNk43VzdwRFdUcGotOTYzdk5vbG9oVjZ5UWxCRkdJdVVKYzJwVzdIMjFTYXhHWmx4V2d4c2RLMFdZdUJlcjViN2ZZcExZUGtFdkJjSWY1VEFjYWdOOFZYS3ZWMzN4TFZPNFQzZjBCdnF4LXM0WmxqSVlpNk0wbmhtTTlrOWpoRUJBOTZFZG5IYkdWUjJnamdnbmlGQWUteFZSb3RhZTZSdGc3QUVCTkZ3?oc=5"
+    }
+   ],
+   "ko": "아미트 샤 내무장관은 UPA 정부 시절 2G 스캔들로 통신 분야가 불명예를 겪었지만, 모디 정부가 인도를 6G 미래로 이끌고 있다고 주장했다. 정치적 발언 성격이 강하다."
+  },
+  {
+   "title": "Nokia Prepares for 6G While Focusing on 5G and AI Expansion",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJT3BVZGxQUWJzdkJEM3BDNmFzbW1OVzF2a1U2Tk1QcmlWMUhqUFdwY3hvSFIzS25jekQtNFVTaXhWdUE0eHhOYTdjM2Nnb3FqNGRZMk5ReTB4cHZJcmc?oc=5",
+   "source": "AIMA Media",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "AI"
+   ],
+   "score": 1.5,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 16:34",
+   "others": [],
+   "ko": "노키아가 6G를 준비하면서도 5G와 AI 사업 확장에 집중하고 있다는 소식이다. 차세대 통신 기술 준비와 현재 사업의 병행 전략을 보여준다."
+  },
+  {
+   "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion",
+   "link": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+   "source": "Noahpinion",
+   "summary": "You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.76,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 06:05",
+   "others": [],
+   "ko": "미국 상하원이 통과시킨 새 칩 수출통제 법안이 중국의 기술·산업 패권 전략을 늦출 수 있다는 분석이다. 대만 침공 위험을 낮추는 효과도 있다고 본다."
+  },
+  {
+   "title": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+   "link": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+   "source": "Reuters",
+   "summary": "US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 23:20",
+   "others": [],
+   "ko": "트럼프 대통령이 중국의 AI 칩 접근을 제한하는 법안에 서명할 의향을 밝혔다. 이에 중국은 단호한 대응을 경고하며 반발했다."
+  },
+  {
+   "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling",
+   "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
+   "source": "New York Times",
+   "summary": "For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded Nvidia in April 1993.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.09,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 14:00",
+   "others": [],
+   "ko": "엔비디아의 오랜 주요 고객이던 슈퍼마이크로가 중국 칩 밀수 혐의로 미국에 고발되며 리스크 요인이 됐다는 분석이다. 두 기업이 30년간 함께 성장해 온 배경을 짚는다."
+  },
+  {
+   "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule",
+   "link": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+   "source": "Bloomberg",
+   "summary": "Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. founder Masayoshi Son …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 4.04,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 12:50",
+   "others": [],
+   "ko": "소프트뱅크가 SB에너지 상장을 일시 중단했고, 오하이오 데이터센터 일정이 늦어질 경우를 대비한 대안을 검토 중이라는 보도다. 5000억 달러 규모 프로젝트의 자금 조달에 차질이 우려된다."
+  },
+  {
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "link": "https://arxiv.org/abs/2612.40502",
+   "source": "arXiv",
+   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Lucian Bicsi",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 3.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 9,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "계층 간에 공유되는 KV 캐시에 직접 주의를 기울이는 2KB 토큰 방식이 제시됐다. 긴 문맥 LLM 추론의 메모리 병목을 줄이는 것이 목표다."
+  },
+  {
+   "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+   "link": "https://zdnet.co.kr/view/?no=20261225114854",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]도널드 트럼프 미국 대통령이 최근 미 상·하원을 통과한 수출통제 강화 법안 발효를 위해 조만간 서명할 것이라고 밝혔다. 단, 수출을 허용할 반도체 종류는 대통령 재량권으로 직접 결정할 전망이다.미국 상원과 하원은 각각 20일과 21일(현지시간) 중국의 AI 반도체 및 관련 제조장비 확보를 제한하는 '2026년 수출통제 현대화법'을 만장일치로 통과시켰다.법안에는 첨단 AI 반도체 수출 허가에 대…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 3.31,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 04:57",
+   "others": [
+    {
+     "source": "디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5"
+    },
+    {
+     "source": "포커스타임즈",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FT0J5M0hodHpULXdTUWZLMmFVSFRUZW56UEl4WWlWWGExRmxkNHNNTzVxSjE1N3h3c0dRNkNDVXFvV1RfMmZZTGJvRlA5cG1RMHJBRjhEVjc?oc=5"
+    }
+   ],
+   "ko": "트럼프 대통령이 상하원을 통과한 수출통제 강화 법안에 조만간 서명할 것이라고 밝혔다. 수출을 허용할 반도체 종류는 대통령 재량으로 정해질 전망이다."
+  },
+  {
+   "title": "中, 美 반도체 수출통제법 반발… “단호히 반격” 경고",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5",
+   "source": "천지일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 3.05,
+   "outlets": 5,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 01:00",
+   "others": [
+    {
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUTkxMmFCZ3c2MUNsWjRKOFBMYWc1X1d5ODZSOEx3X0pLNDBpbnJOdW9ib3NDNEJpcUs3XzB0V3FUUHE1UnI5ZFhibVJ5YjU5MGp4NjRLR2VNTWfSAWBBVV95cUxPeFhxQ0lsX1lBMll0cFpuNDdQZHBXMUlHZFI1YjdqYVBSX1lVUHRwaDBIaGRCc0U5YjZtSnFLRnNFZUt0ZUQyOFoxUHZiZG80czZBaUdmS2ttekNxZkg0Z1U?oc=5"
+    },
+    {
+     "source": "라디오코리아",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qNWZKamU3UzR6YWNCcm1LazdKV0huMzZMMW85SkZSTlF3X25aYy1zZXdNZWo0cWFNOUo3RHIzbXRKUGFmRk9IZWo5c05FXzZ5YUN3NEtQQ20tb0dUN1NGckFDY1Q?oc=5"
+    },
+    {
+     "source": "한국일보",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMngyYV9kTUkzbXhsTlJFVmhCUklPakE4SHQwb1huc1ktVnlrdUJEbmIxT2d5M1Y5RXEzazZFanE4VGNlM2FoT1d6ZFVtMmhnZ3dnd19oUHRZSXlfRnVXWHkzZkJVem9RTDRsMDV30gFzQVVfeXFMTkZrLThGdFlqZk9TRHYxcDFuVkZJZHI2SnhNTG9qZXg2LUpkVGN6WHpaUkxLdFNjRDlNSHZuanFVWVhPcEdLNTFXR3h4NnNCVHhfUHMyODVZR1hLM2ViQUhZOGJlbFNORlN5WG5Fel9KMTBuZw?oc=5"
+    },
+    {
+     "source": "https://www.sisaworld.kr/",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5aUZQYXVUUWVCU09uY014czJISnJ1YS1rUDd0UkFKeDRuU2Iwdms1eUpKTkVWS3g5S1VmRjdBVjVTejdmTUMtMHVRdWxzN0ZsVUg1MVExNVA5cTZYUi0tTDZ0eGwzMlNoMGc?oc=5"
+    }
+   ],
+   "ko": "중국이 미국의 반도체 수출통제법에 반발하며 단호한 반격을 경고했다. 미중 기술 갈등이 격화될 수 있다는 신호다."
+  },
+  {
+   "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+   "link": "https://zdnet.co.kr/view/?no=20261225180934",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]삼성전자가 새해 SK하이닉스를 제치고 고대역폭메모리(HBM) 매출 1위를 차지할 것이란 전망이 나왔다. 며칠 전에는 삼성전자가 새해 HBM 출하량 1위에 오를 것이란 전망이 나왔다.시장조사업체 트렌드포스가 24일(현지시간) 제시한 새해 메모리 반도체 업체별 HBM 매출 점유율 예상치는 ▲삼성전자 40% ▲SK하이닉스 32% ▲마이크론 23% 등이다. 2026년과 비교했을 때 삼성전자는 34%에…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.57,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 18:15",
+   "others": [
+    {
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZ0lPQTlKazVUazRWTEtiY1BGcENBTWliRldVM2FTV2lNclRQekE0ODN6Z2R0akZZUUNneU83NVk0UmlUOF9mZDc0aFZLUVZjbU55TWZ3?oc=5"
+    }
+   ],
+   "ko": "트렌드포스는 새해 HBM 매출에서 삼성전자가 40%로 SK하이닉스(32%)를 앞설 것으로 전망했다. 2026년 대비 삼성의 매출 성장률도 크게 제시됐다."
+  },
+  {
+   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "link": "https://arxiv.org/abs/2612.35130",
+   "source": "arXiv",
+   "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which evaluates a…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yi Ren, Zhihang Yuan, Chenhao Xue 외",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 2.52,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 2,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "AI 에이전트가 회로 설계를 위한 EDA 도구 자체를 만들 수 있는지 평가하는 MetaEDA-Bench가 공개됐다. 칩 설계 자동화의 새로운 가능성을 묻는 연구다."
+  },
+  {
+   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+   "source": "Tom's Hardware",
+   "summary": "The city of Inzai, which has been dubbed “DC Ginza” because of its concentration of data centers and is the country’s equivalent of Northern Virginia , is seeing another data center project. Inzai is located around 20 miles north…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.49,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 23:30",
+   "others": [],
+   "ko": "일본 이나시키 데이터센터 인근 주민들이 검은 연기와 열 피해를 이유로 공장으로 분류해 달라는 소송을 냈다. 정부가 판단을 사업자에게 맡긴 점이 쟁점이다."
+  },
+  {
+   "title": "'Tesla FSD Is Mindblowing,' Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZWFvWXV0YkJ2UjZsaEE1bndwVmhDTVVuNTlya0NtbFNoWGdQeEZ5aWx3T0FuYldjWUltdS1jMzVUNlM5ZlZaRF81U1VJb1ZKLV9WdG9TVF9VcG40cFdHUmhtdlZYNkdOaUcyRl82NkZPS19pdmdSQnlsSEhJZTRRdHNUSlFsbHNIemoxaGZNeFpiWUpuT2JpZklkU2E2YW9tcDhTejYtaDBIZHN0cUJ5NXpoSTFhM19MYjhaM2RnV1pmNVRZWndfeUpLekFrMDZaTXotZlBrOUJkVldvb2FLZ0JJUlVTdw?oc=5",
+   "source": "24/7 Wall St.",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 3.7,
+   "outlets": 2,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 02:07",
+   "others": [
+    {
+     "source": "MLQ.ai",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYWNObjZ4NUNlQmcxdzlMN1RUUndyeFdfZ1BtRm56TzFLRkg2WXo0NXNZMEpQS3JwVFMwbkdoV0tLSEJjNVdJcDg3VFV5ckRrUFc4LUYwN3dXNHIxQkdOQVRLYVBXOGQxcld6RFhNWlhFZXZMRGxSRFZmanpHcG0tMndIU3F6OGd2cTJTNWxidnVEdlM3?oc=5"
+    }
+   ],
+   "ko": "머스크가 테슬라 FSD를 놀랍다고 평가하고 사이버캡의 200MPGe 효율을 언급했다. 발언 이후 테슬라 주가가 일주일 새 8% 올랐다."
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being wi…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 2.44,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 22:19",
+   "others": [],
+   "ko": "엔비디아 이사회가 젠슨 황을 다시 CEO로 복귀시킨 결정을 비판하는 칼럼이다. 창업자 신화의 어두운 면을 짚으며 지배구조 문제를 제기한다."
+  },
+  {
+   "title": "머스크, 팰컨9 상단 제작비 약 134억원…스타십 두 단 회수",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSVlQwaHY1ZW1TVDhHZWV6aU5oMDU2bkVhWnAyV2xmYm4wcFdBQVo0c0w2ckU1LUhXUWR3TVZ1M0NyZGRfVFJPQ2RUb21KWHQtZFRJ0gFYQVVfeXFMUGVKNlJJak9BQWZPQUhkTFpYZjZNVHFFYUpXWldJa2xFdzVCZTJVNUdNV29MUDNjY0JMVkVIR0RNUW0yb3Jya0c4LUcxaHNrSVhfTVBGeldMWQ?oc=5",
+   "source": "토큰포스트",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.98,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 04:14",
+   "others": [],
+   "ko": "머스크가 팰컨9 상단 제작비가 약 134억 원이며 스타십의 두 단을 회수한다고 밝혔다. 재사용 로켓 전략의 비용 효율을 보여준다."
+  },
+  {
+   "title": "억만장자 일론 머스크는 인공지능이 2027년까지 인간을 능가할 수 있다고 예측했다.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdk1CbEdhV2pNUDdXeEdCVTRodExHNTNEdFBDWDBzbUstTFM5dmFhZjk4dFFsSHBIS1F2MjJDaXNONXZDcnNVdUlmeUUyRlQwc2ZUbHpndlNZN1ZSTkJCbjZVMkpJTnNFRDlXMTRuR0xqWWtDVmxTZmJJNHlyQ25QTTFtUjlncDRETGJiMDdCSks?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 1.89,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 02:01",
+   "others": [],
+   "ko": "머스크는 인공지능이 2027년까지 인간을 능가할 수 있다고 예측했다. AI 발전 속도에 대한 그의 전망을 전한다."
+  },
+  {
+   "title": "Billionaire Elon Musk's Tesla sells first $29,990 Cybercab robotaxi to a private buyer",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVpDUjEzWTZQQTJwczZHSlgtWjZ0R21kdHNpMWJzcWRkelJpYndiVW5MNno1ZGJmU3p6T1RmUXlCbHh1c0ZvekUwVE44ZHRFVG53WUF0NE5TYzBaaFJ1ZEZHc2o4Y0lMTUVzMDVQUll2RjRTdl9DakpROUNHUFFWMkNCT2JKbVgta2FCQlNRYk1YZS1qUUtyU1E5Rk1qLUk5aWpha1BqcUhLU0paSEpQcHR6SEVyUzFNY3hhMHItQk1ZWmNOSEhF?oc=5",
+   "source": "Billionaires.Africa",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "로보틱스"
+   ],
+   "score": 1.7,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 21:26",
+   "others": [],
+   "ko": "테슬라가 첫 사이버캡 로보택시를 개인 구매자에게 2만 9990달러에 판매했다. 로보택시 상용화의 첫 사례라는 의미가 있다."
+  },
+  {
+   "title": "머스크, 2027년까지 AI가 거의 모든 면에서 인간 능가 전망",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBveVBCSFFFbkJlVjdEWTVMOXE0blgzcG9MeDFiQklXY3RXMW1tMFdMVzdmM2JRdEJVclVIOG1YTDQzLUxIb0dSdV9aeUhyM21T0gFWQVVfeXFMTzg5YUtGOGMyWGlSSHNEeXBKUnVuOWxad3ZZZUotZmFOU2hVQ0t6MFZWVXBYaC1xSkoxUjd6NGlVS0w5bnJ3ZnBOakk3cGR3end4SjNKVHc?oc=5",
+   "source": "토큰포스트",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.54,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 17:38",
+   "others": [],
+   "ko": "머스크는 2027년까지 AI가 거의 모든 면에서 인간을 능가할 것이라고 전망했다. 그의 AI 발전 예측을 재확인하는 내용이다."
+  },
+  {
+   "title": "VC 투자자 터스크... 엔비디아, 새로운 CEO 필요·젠슨 황 퇴진해야",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Walgzd3hvOXRnZ2tqUTNTQmtoSkhaSGN5dUZRcTlrLVBHV0cwWEZOXy1VM3NzUVAzektpZlhxZFBjazZNV0JpZWhpaFNNTkFFZ19aMzZIbzQ5QQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 1.26,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/25 10:47",
+   "others": [],
+   "ko": "VC 투자자 터스크는 엔비디아에 새로운 CEO가 필요하며 젠슨 황이 물러나야 한다고 주장했다. 경영권 논란을 키울 수 있는 발언이다."
+  },
+  {
+   "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years",
+   "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4",
+   "source": "Financial Times",
+   "summary": "China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of millions …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 4.61,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 02:25",
+   "others": [],
+   "ko": "중국 휴머노이드 로봇 업계는 2026년 5만 대 이상 출하가 예상되지만 거품 징후를 보이고 있다. 최근 2년간 약 30개 기업이 문을 닫았다."
+  },
+  {
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "link": "https://arxiv.org/abs/2612.40964",
+   "source": "arXiv",
+   "summary": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrat…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Ye Fang, Shuai Yang, Xin Ma 외",
+   "accepted": "",
+   "org": "ShangHai Moqi Intelligent Technology Co., Ltd.",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.37,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 15,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "하이브리드 신경 시뮬레이터가 영상 생성과 3D 가이드를 결합해 로봇 정책을 학습·평가하는 MoRA-World를 소개했다. 제한된 시연으로 사실적 학습 데이터를 만드는 것이 특징이다."
+  },
+  {
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "link": "https://arxiv.org/abs/2612.41454",
+   "source": "arXiv",
+   "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pret…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Ying Wu, Boxuan Dong, Heshuai Li 외",
+   "accepted": "",
+   "org": "intelligence++",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.11,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 12,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "백본과 학습 데이터를 통제한 비교에서 세계 행동 모델(WAM)이 대부분 과제에서 VLA를 앞섰다는 결과다. 기존 비교의 혼재 요인을 제거했다."
+  },
+  {
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+   "link": "https://arxiv.org/abs/2612.39846",
+   "source": "arXiv",
+   "summary": "A benchmark evaluates vision-language models' ability to reconstruct real-world scenes as executable 3D programs in metric space, showing that depth-assisted reconstruction improves geometric accuracy and downstream robotic task…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Wanshui Gan, Jinghao Yan, Kaixu Chen 외",
+   "accepted": "",
+   "org": "Shanghai AI Laboratory",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.9,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 10,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "VLM이 실제 장면을 미터 단위 공간에서 실행 가능한 3D 프로그램으로 재구성하는 능력을 평가하는 벤치마크가 나왔다. 깊이 정보를 쓰면 기하 정확도와 로봇 작업 성능이 향상된다."
+  },
+  {
+   "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+   "link": "https://arxiv.org/abs/2612.39800",
+   "source": "arXiv",
+   "summary": "A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelit…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Xinyu Lian, Jian Mao, Wanshui Gan 외",
+   "accepted": "51 pages, 15 figures, ICLR 2027, project page: https://yino…",
+   "org": "Shanghai AI Laboratory",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 9,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "부품 단위로 기하, 관절, 물리 속성을 함께 생성해 시뮬레이션 가능한 3D 자산을 만드는 자기회귀 모델이 제시됐다. 최고 수준의 충실도를 달성했다고 밝혔다."
+  },
+  {
+   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+   "link": "https://arxiv.org/abs/2612.40954",
+   "source": "arXiv",
+   "summary": "EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance model and a shared-GPU runtime that improve efficiency…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu 외",
+   "accepted": "",
+   "org": "Columbia University",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 3,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "구현형 AI 정책의 작업 지연 시간과 에너지를 측정하는 표준 벤치마크 EmbodiedPerf가 발표됐다. 공유 GPU 런타임으로 효율을 높이는 방법도 제시했다."
+  },
+  {
+   "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+   "link": "https://arxiv.org/abs/2612.40532",
+   "source": "arXiv",
+   "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "WorldEngine AI Inc., Boqian Li, Changhao Song 외",
+   "accepted": "",
+   "org": "WorldEngineAI",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 3,
+   "published": "12/25 21:00",
+   "others": [],
+   "ko": "프론티어 모델이 실제 양손 로봇에 달린 두 개의 다섯 손가락 손을 제어할 수 있는지 평가하는 WEDex 벤치마크가 나왔다. 동일한 하네스로 모델을 비교한다."
+  },
+  {
+   "title": "Video: 400 Figure humanoid robots learn to wash dishes together",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5",
+   "source": "Notebookcheck",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스",
+    "AI"
+   ],
+   "score": 2.55,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 03:30",
+   "others": [
+    {
+     "source": "news.lavx.hu",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3BlTmxqYUlaQ3V6MHVJTlVCel9Ud0c1ZDFfWHlvQTdrQjZNVUVpWmIxOWU3RHgxUzFMUk9idGVRZG1idWE1YkszMV9YN1k5cVppNGdCT1pWX09MRmNHbENPaHpqU1FxUXBobTZyOTZwamFzNHc0amNKSkpyYlp4YnA5d0Vma2V5ZXJPYkJxTDQxSjJsUDVzLUVn?oc=5"
+    },
+    {
+     "source": "Technetbook",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qS2Z1cVN3OENTMkN0QVZQcVRnakI5RTUxaUlma3pkczFEMFR2VE12anhoSG5saHJwTFdjQktsMXNsMldPUTJDSDJmdFZrWjFud1YtQnIwcXE1SlZfdVA4UEplZk5qNnE0UzZUV25XQUJPRElUbmFTVDg5czBVMUk?oc=5"
+    }
+   ],
+   "ko": "피규어의 휴머노이드 로봇 400대가 함께 설거지를 배우는 영상이 공개됐다. 다수 로봇의 협업 학습 시연이라는 점이 눈길을 끈다."
+  },
+  {
+   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+   "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
+   "source": "Tom's Hardware",
+   "summary": "Wooden computer and thermal paste maker Tech Ingredients has branched out into democratizing drone defense. In a new video on the small business's YouTube channel, it revealed a homemade drone killer with a 1,640ft (500m) range t…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.53,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/26 00:28",
+   "others": [],
+   "ko": "전자레인지를 이용해 약 270달러로 만든 드론 방어 장치가 500m 범위에서 쿼드콥터 4대를 격추하는 모습이 영상으로 공개됐다. 저비용 드론 대응 기술의 가능성을 보여준다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "AI": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "통신·전송": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "반도체·아키텍처": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "빅테크 리더": [
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "로보틱스": [
+   2,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
+ }
+}
