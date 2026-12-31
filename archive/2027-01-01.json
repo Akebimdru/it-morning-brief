@@ -1,0 +1,1252 @@
+{
+ "stories": [
+  {
+   "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+   "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source": "Mooth",
+   "summary": "Copy as Markdown — Picture a careful developer working inside a proprietary Git repository.",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 8.08,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 1236,
+    "comments": 438
+   },
+   "hf": null,
+   "published": "01/01 04:10",
+   "others": [],
+   "ko": "보안업체 Mooth에 따르면 ChatGPT의 Mac 앱이 사용자가 모델 학습과 분석 기능을 꺼도 Git 저장소의 미커밋 코드와 추적되지 않은 파일을 OpenAI로 전송했다."
+  },
+  {
+   "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more",
+   "link": "https://x.com/davidrbellamy/status/2138458339247833340",
+   "source": "@davidrbellamy",
+   "summary": "David Bellamy, an AI Research Scientist, discovered that Claude Desktop on macOS sent private data , including plaintext chat titles, chat URLs, timestamped activity, device fingerprints, and user account IDs, to Sift (formerly S…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.38,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 204,
+    "comments": 48
+   },
+   "hf": null,
+   "published": "12/31 22:57",
+   "others": [
+    {
+     "source": "Tom's Hardware",
+     "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+    }
+   ],
+   "ko": "연구자 David Bellamy는 Claude Desktop이 Anthropic 도메인 아래 서드파티 사기 탐지 도구 Sift Science를 불러와 채팅 제목 등 개인 데이터를 Sift에 보냈다고 밝혔다."
+  },
+  {
+   "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+   "link": "https://river.ai/river-1-base",
+   "source": "River AI",
+   "summary": "Open-Weight Pretraining Beyond Frontier Efficiency — Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 7.14,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": true,
+   "hn": {
+    "points": 406,
+    "comments": 84
+   },
+   "hf": null,
+   "published": "01/01 03:54",
+   "others": [],
+   "ko": "xAI 공동창업자 Igor Babuschkin의 River AI가 총 2.66조 개, 활성 52.8B 파라미터와 100만 토큰 컨텍스트를 갖춘 오픈웨이트 모델 River-1-Base를 공개했다."
+  },
+  {
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "link": "https://arxiv.org/abs/2612.47164",
+   "source": "arXiv",
+   "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon 외",
+   "accepted": "",
+   "org": "worv-ai",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 6.98,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 107,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "WoRV-0는 시뮬레이션에서 학습한 9B 규모 비전-언어 모델로, Adaptive Keypose를 통해 기억·추론·행동을 수행하며 PEAR보다 적은 학습 연산으로 높은 로봇 제어 성공률을 보였다고 제시했다."
+  },
+  {
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "link": "https://arxiv.org/abs/2612.45391",
+   "source": "arXiv",
+   "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Merrick Lei, Yujia Zhang, Longbin Ji 외",
+   "accepted": "",
+   "org": "Tencent",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.98,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 75,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "Reelvolve는 controlled experiments와 계층적 프로그램 진화를 활용해 공간·시간 제어와 영상 품질을 개선하는 재귀적 자기진화 코드-영상 에이전트 프레임워크이며, 새 벤치마크 CVRSI-Bench를 함께 제안했다."
+  },
+  {
+   "title": "Omni Agents' Last Exam",
+   "link": "https://arxiv.org/abs/2612.48994",
+   "source": "arXiv",
+   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jiahao Wang, Yize Zhang, Yukai Huang 외",
+   "accepted": "",
+   "org": "NJU-LINK Lab",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.78,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 93,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "Omni Agents' Last Exam은 멀티모달 모델과 에이전트가 실제 전문 시청각 작업 흐름을 독립적으로 완수하는 능력이 아직 부족함을 평가하기 위한 연구이다."
+  },
+  {
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "link": "https://arxiv.org/abs/2612.47620",
+   "source": "arXiv",
+   "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinica…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "The LYNIC Project Team",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 65,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "LYNIC은 대규모 입원 환자 임상 이벤트 데이터로 사전학습된 의료 월드 모델로, 다음 이벤트의 시점과 임베딩을 자기지도 방식으로 예측해 환자 표현을 학습한다."
+  },
+  {
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "link": "https://arxiv.org/abs/2612.48633",
+   "source": "arXiv",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not o…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Zhixiang Wei, Yongxiang Hua, Yunhang Shen 외",
+   "accepted": "",
+   "org": "Tencent",
+   "cats": [
+    "AI"
+   ],
+   "score": 6.19,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 42,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "Youtu-VL-GUI는 스크린샷, 마우스, 키보드만으로 macOS, Windows, Ubuntu를 제어하는 소형 GUI 전용 컴퓨터 사용 에이전트를 제시했다."
+  },
+  {
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "link": "https://arxiv.org/abs/2612.48821",
+   "source": "arXiv",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi 외",
+   "accepted": "",
+   "org": "Accio",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.87,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 48,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "SkyCUA는 클릭 전 추론 과정이 실행을 지연시키는 문제를 줄이기 위해 직접 행동 예측을 학습하는 이중 속도 프레임워크로, 실시간 컴퓨터 사용 에이전트를 목표로 한다."
+  },
+  {
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "link": "https://arxiv.org/abs/2612.47191",
+   "source": "arXiv",
+   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability discon…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen 외",
+   "accepted": "",
+   "org": "Adobe Research",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.52,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 37,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "PreciseGen은 통합 멀티모달 모델의 다중 객체 구성과 정밀한 공간 편집 약점을 겨냥해 정밀한 이미지 생성과 편집을 가능하게 하는 방법을 제안했다."
+  },
+  {
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "link": "https://arxiv.org/abs/2612.46430",
+   "source": "arXiv",
+   "summary": "A scalable framework synthesizes audio-visual full-duplex dialogue from real-world videos, and a benchmark with fine-tuned MiniCPM-o 4.5 shows improved visually grounded intent tracking and self-revision.",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Kuang Wang, Yunxin Li, Zhaokai Sun 외",
+   "accepted": "",
+   "org": "SLAI-AITP",
+   "cats": [
+    "AI"
+   ],
+   "score": 5.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 26,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "VisualFD-27k는 실제 영상에서 27k시간 규모의 시청각 풀듀플렉스 대화를 합성하는 프레임워크와 벤치마크를 제시하며, 미세조정된 MiniCPM-o 4.5로 시각 기반 의도 추적 성능 향상을 보였다."
+  },
+  {
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "link": "https://arxiv.org/abs/2612.48479",
+   "source": "arXiv",
+   "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular di…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hojung Jung, Youngrok Park, Sihyun Yu 외",
+   "accepted": "",
+   "org": "KAIST AI",
+   "cats": [
+    "AI"
+   ],
+   "score": 4.9,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 23,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "R-DiT는 공유 Transformer 블록과 시간 적응형 재귀로 재귀 깊이를 연산 확장 축으로 삼아 이미지·언어·분자 확산 모델에서 품질과 연산, 파라미터 간 균형을 개선했다."
+  },
+  {
+   "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+   "link": "https://arxiv.org/abs/2612.47186",
+   "source": "arXiv",
+   "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer f…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Zijie Wu, Wenbo Hu, Wangbo Yu 외",
+   "accepted": "",
+   "org": "ARC Lab, Tencent",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 4.79,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 14,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "WorldBind는 표면 기반(surfel) 메모리를 사용해 비디오 월드 모델에서 시점이 바뀌어도 생성된 장면을 지속적으로 유지하는 방법을 제안했다."
+  },
+  {
+   "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+   "source": "Bloomberg",
+   "summary": "The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "반도체·아키텍처"
+   ],
+   "score": 4.72,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 05:10",
+   "others": [],
+   "ko": "미국 FCC가 Nvidia가 지원하는 Starcloud에 최대 88K개 위성으로 궤도 데이터센터를 구축하도록 승인했으며, 이는 11월 SpaceX의 최대 100만 위성 승인에 이은 두 번째 궤도 데이터센터 승인이다."
+  },
+  {
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+   "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "source": "Tom's Hardware",
+   "summary": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly called Manhattan-style layouts), printed in a s…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "통신·전송"
+   ],
+   "score": 2.59,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 02:00",
+   "others": [],
+   "ko": "Samsung, imec, ASML은 High-NA EUV로 구부러진 곡선형 금속 배선을 구현해, 직선 위주 배선보다 칩 주파수를 높일 가능성을 보여줬다."
+  },
+  {
+   "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMnIxRHdwZS13VlFZUVBDMXNNRWIyd2FSaVQ3Qi1uQmdVTWJfZ2NZSmVmUHFpVXNVN2xESEhMQzNMUE1xMGlMc1EwcE5MTWptaFNqMkozVlp3a0YyZUlqMFNIYnJleFhfbE01NzExeG4?oc=5",
+   "source": "TrendForce",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.46,
+   "outlets": 3,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 01:08",
+   "others": [
+    {
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVo4MVEwaTZuMXBsYVo0VUp2U2hhSml1QlpEdjlPdmNuZjR4TnVXamFyNGZzRWc0Z1dfTFBjRnAxYUhka24tZWk0VEUySGFNcEV3a2NycU5JZ21odmlzRTM3OHZET3NnbGM1ZzhvMTZLMUlsT00tTThyS05XVDQtSld6NDdOY3dLUHRkYkN3?oc=5"
+    },
+    {
+     "source": "news.lavx.hu",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbnZmNXB4X1JlTGNRcXhnUHktZnQzR1FMX2F1aGY1Nm9taTlUcVhZQkZiLS1MVzNlYTk5Z2ptQnNDWDVsV0V6ZVhMZDNZMzcyd2hFOE9vRENWLUY1eGVvMFlHaFhSVDJzNFpfZ0x0U1BEN21iWm4zZ1hlVDJVbGRsYnJXdzFWRWV4SDlHNVZyaFVVdw?oc=5"
+    }
+   ],
+   "ko": "TrendForce는 광통신 부품 부족으로 1.6T 광트랜시버 가격이 오르고 있으며, 차세대 제품의 가격 인상으로 이어질 것이라고 전망했다."
+  },
+  {
+   "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+   "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+   "source": "Tom's Hardware",
+   "summary": "Elon Musk has long wanted humanity to become an interplanetary species, and he’s taking another step towards that goal with his proposed Lunarlink satellite network. According to a SpaceX FCC filing , the company plans to put a t…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송",
+    "빅테크 리더"
+   ],
+   "score": 2.34,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 20:00",
+   "others": [],
+   "ko": "SpaceX가 FCC 신청서에서 605기 위성으로 이루어진 Lunarlink 위성망을 제안하며 달에 고속 인터넷을 제공하겠다는 계획을 밝혔다."
+  },
+  {
+   "title": "태어나 처음 아빠와 캠핑 간 아이...통신 기술이 전한 온기",
+   "link": "https://zdnet.co.kr/view/?no=20261231180757",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]아빠와 함께 마시멜로를 구웠다. 생일을 축하하고 엄마, 아빠와 나란히 텐트에 누웠다. 아이가 태어나 처음으로 아빠와 떠난 캠핑이었다.아빠는 지난 2020년 한강에서 실종자를 수색하다 순직한 고(故) 유재국 경위다. 당시 아내 이꽃님씨는 임신 15주차였다. 아이가 태어나면 온 가족이 캠핑을 다니자던 부부의 약속은 6년이 지나 인공지능(AI)이 만든 1분30초짜리 영상 속에서 이뤄졌다.이씨는 “저…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.26,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 18:07",
+   "others": [],
+   "ko": "아빠를 잃은 아이가 AI가 만든 1분30초 영상 속에서 아빠와 처음 캠핑을 떠난 사연을 소개하며, 통신 기술이 전한 가족의 온기를 조명했다."
+  },
+  {
+   "title": "채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창",
+   "link": "https://zdnet.co.kr/view/?no=20261231143411",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]채승언 대보정보통신 대표가 하이패스 보급과 교통사고 예방 기술 개발 등 국내 지능형교통체계(ITS) 발전에 기여한 공로로 정부 표창을 받았다.대보정보통신은 채승언 대표가 부총리 겸 재정경제부 장관 표창을 받았다고 31일 밝혔다.채 대표는 1998년부터 교통·정보통신 분야에 종사하며 전국 고속도로와 국도, 민자도로에 ITS를 구축하고 고도화하는 사업을 주도했다.특히 하이패스 등을 활용해 전국 1…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 14:34",
+   "others": [],
+   "ko": "대보정보통신 채승언 대표가 하이패스 보급과 교통사고 예방 기술 등 국내 지능형교통체계 발전에 기여한 공로로 부총리 겸 재정경제부 장관 표창을 받았다."
+  },
+  {
+   "title": "Bilevel Decision-Focused Spectrum Cartography for Robust Power Control in LEO Satellite Networks",
+   "link": "https://arxiv.org/abs/2612.48873",
+   "source": "arXiv",
+   "summary": "Spectrum cartography reconstructs spatial radio-frequency maps from sparse measurements and supports interference-aware resource allocation in beam-hopping Low Earth Orbit (LEO) satellite networks. Conventional cartography, howev…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Liping Tao, Chee Wei Tan",
+   "accepted": "Extended version of a paper accepted to IEEE INFOCOM 2027",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 10:00",
+   "others": [],
+   "ko": "LEO 위성망의 빔 호핑 환경에서 희소 측정으로 전파 지도를 복원하고, 이를 기반으로 간섭을 고려한 전력 제어를 강건하게 수행하는 방법을 제안했다."
+  },
+  {
+   "title": "Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics",
+   "link": "https://arxiv.org/abs/2612.47700",
+   "source": "arXiv",
+   "summary": "Video conferencing platforms have become essential tools for remote collaboration and online meetings in business, education, and personal settings. Network operators and enterprise IT departments are increasingly demanding visib…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Rushi Jayeshkumar Babaria, Minzhao Lyu, Vijay Sivaraman",
+   "accepted": "This is the preprint version of our paper accepted at ACM S…",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.12,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 10:00",
+   "others": [],
+   "ko": "화상회의 사용자 경험을 패킷 수준의 볼류메트릭 특성만으로 정밀하게 측정하는 방법을 제시해, 망 운영자와 IT 부서의 가시성 확보에 기여하고자 한다."
+  },
+  {
+   "title": "통신 넘어 AI로…SKT의 한 해 발자취",
+   "link": "https://zdnet.co.kr/view/?no=20261231123136",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]SK텔레콤이 올해 보안 체계를 강화하고 고객 접점을 넓히는 등 신뢰 회복을 위한 노력을 이어가는 한편, 인공지능(AI) 사업을 구체화했다. SK텔레콤은 지난 29일 뉴스룸을 통해 올해 주요 경영 활동을 사진으로 소개했다. 독자 AI 모델 개발부터 AI 데이터센터 구축, 전 국민 대상 AI 서비스 출시까지 한 해 동안 추진한 주요 사업을 담았다.SK텔레콤은 3월 MWC2026에서 통신 중심의 조…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.11,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 14:29",
+   "others": [],
+   "ko": "SK텔레콤이 올해 보안 체계를 강화하고 독자 AI 모델 개발, AI 데이터센터 구축, 국민 대상 AI 서비스 출시 등 AI 사업을 구체화했다고 뉴스룸을 통해 밝혔다."
+  },
+  {
+   "title": "Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review",
+   "link": "https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/",
+   "source": "ServeTheHome",
+   "summary": "Today we are checking out Cable Matters' 10Gb Ethernet to USB adapter, a compact USB Type-C to 10GBASE-T adapter based on the Realtek RTL8159 chipset The post Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review appeared fir…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "통신·전송"
+   ],
+   "score": 2.06,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 13:16",
+   "others": [],
+   "ko": "Cable Matters의 USB-C 10기가비트 이더넷 어댑터를 리뷰하며, Realtek RTL8159 칩셋 기반의 소형 10GBASE-T 어댑터 성능을 점검했다."
+  },
+  {
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+   "source": "Tom's Hardware",
+   "summary": "Oracle has been dealt a blow after a 12-year tax break for its $43 billion Saline Township, Chicago, data center was paused just two days before it was set to take effect. An Ingham County Circuit Court judge has blocked the tax…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.64,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 03:10",
+   "others": [],
+   "ko": "Oracle의 430억 달러 미시간 데이터센터에 대한 12년 세금 감면이 발효 이틀 전 법원 명령으로 중단되어, 프로젝트에 불확실성이 커졌다."
+  },
+  {
+   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+   "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+   "source": "Tom's Hardware",
+   "summary": "The investors’ lawsuit against Supermicro is opening a can of worms, with multiple allegations of company employees being aware of Nvidia AI chips being smuggled into China, some of them “for years.” According to CBS News , a whi…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 2.56,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 01:12",
+   "others": [],
+   "ko": "투자자 소송에서 여러 직원이 Nvidia AI 칩의 중국 밀반입을 알고 있었다는 주장이 제기됐으며, 내부고발자가 Supermicro CEO가 뇌물을 알았다고 주장했다고 CBS가 보도했다."
+  },
+  {
+   "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+   "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+   "source": "Tom's Hardware",
+   "summary": "Linux fans with an Nvidia graphics card have always had a tricky choice: use the open-source Nouveau driver with limited performance, or bite the bullet and use the fast proprietary driver that often comes with installation heada…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.44,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 22:20",
+   "others": [],
+   "ko": "오픈소스 Nouveau 리눅스 드라이버가 Nvidia 독점 드라이버 성능의 60% 수준에 도달해, 오픈소스 그래픽 드라이버의 실용성이 개선되고 있음을 보여줬다."
+  },
+  {
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "source": "Tom's Hardware",
+   "summary": "Some chip smugglers are getting desperate. According to The Information , a seller approached two chip smugglers in China, offering them Nvidia servers located in South Korea. However, this wasn’t a simple “load the chips in the…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "AI"
+   ],
+   "score": 2.41,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 21:44",
+   "others": [],
+   "ko": "The Information 보도에 따르면 중국 칩 밀수업자들이 한국에 있는 Nvidia 서버를 중국으로 옮기는 과정에서 데이터센터에 불을 지르는 수법이 동원됐다."
+  },
+  {
+   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
+   "link": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+   "source": "Tom's Hardware",
+   "summary": "Amid the ongoing AI-driven silicon shortages, there's no end to stories about customers who have had to fight tooth and nail to get their malfunctioning gear replaced. Sometimes, even major players need serious encouragement to f…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처"
+   ],
+   "score": 2.38,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "Micron이 8년 된 2TB SATA SSD 고장 건을 4TB PCIe 5.0 Crucial T710(약 794달러 상당)으로 교체해 줬다는 소식으로, AI발 반도체 부족 속 보상 사례로 다뤄졌다."
+  },
+  {
+   "title": "Is Nvidia Still the Best AI Stock to Own?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2xKSVM0alpqWTBXcDFBYlhzbGliV0daR2pyYlNaNnhfRmZjdHVNbk1zR0J0UTQzbkpDSk41ejlBQzYwd3dNeFpLMm43WE5SVkhGakJ6dGdMckdnZkw2UWIzVXhzcF9zdXBobjJLdmcwNUZHZFpSeVoyR2t1UmRuMFdZWEdaTldLcXRpdnVVd2ZoekUx?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "반도체·아키텍처"
+   ],
+   "score": 2.28,
+   "outlets": 2,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 04:05",
+   "others": [
+    {
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWduR3JkZGVuYkRubERBeHAwNjhXT3Q2ZjZzSjkydENVUDkzYnc0bVhCcDF2WkpkcVBnSnVydE04WFVRSnlxc3M0RHR4eENLbWREUmhLT05WbDB6WWdDYWxidWFkOE43UjNOZERXM2k4b3NSVGMxQjJmeDh0V0VxR2VxUnVyWTQ4TGNmZUUwWlRTbm1IR1FDUHlLclpmS0pFYWhTSjVPT1lPOF9SaTliUFNiR3dHV1BybnRF?oc=5"
+    }
+   ],
+   "ko": "Yahoo Finance가 Nvidia가 여전히 최고의 AI 투자 종목인지 질문하는 기사이나, 제공된 본문이 없어 구체적 내용은 확인할 수 없다."
+  },
+  {
+   "title": "Dario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones",
+   "link": "https://x.com/darioamodei/status/2138418069097906601",
+   "source": "@darioamodei",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "AI"
+   ],
+   "score": 5.49,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": true,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 11:35",
+   "others": [],
+   "ko": "Dario Amodei는 Anthropic이 새해 보안을 최우선 과제로 삼겠다고 밝혔고, AI 연구소의 R&D 컴퓨트를 보안 이정표와 연계하는 법안을 지지한다고 전했다."
+  },
+  {
+   "title": "Elon Musk says Tesla will allow pets on Robotaxi rides",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WFpPMzBndXZkNURhVFB3ai1IMzhTV3phYmxsYlhMMGhaLUl1SDdHZElseDlFX0thUnpZMGJlOGRINWp4d2Fib3haZHBnNzJQN3VadXh1SEhsQ25oak84RldGSkhsUFZmTEpPUk1R?oc=5",
+   "source": "Drive Tesla Canada",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더",
+    "로보틱스"
+   ],
+   "score": 3.33,
+   "outlets": 1,
+   "interview": true,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 00:37",
+   "others": [],
+   "ko": "Elon Musk는 Tesla가 Robotaxi 탑승 시 반려동물 동승을 허용할 것이라고 밝혔다."
+  },
+  {
+   "title": "머스크 “극히 미미”…클로드 10만 건은 130조 토큰의 0.04%지만 약관엔 기준 없다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1paDBYUVc2X0RBc3ZzaXVpa1FjN1VJVEdPOXdvRHZWRkRGRGpQbWs0TlJfSTViWTNhQXBHU3RMQjFianU2cjhEdm1wVkQ3aHVZYmthczB3?oc=5",
+   "source": "위키트리",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.94,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 03:05",
+   "others": [],
+   "ko": "머스크는 클로드 10만 건 사용이 130조 토큰의 0.04%에 불과하다고 주장했지만, 관련 약관에는 기준이 없다는 점이 지적됐다."
+  },
+  {
+   "title": "머스크가 버린 파랑새, 주운 사람이 임자일까 [손혁의 IP 전략 노트]",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IdUpqbGUxMWtUQWI3S3BELTJpNjd4cUhnaEE5b0l4aUhheFJWaURGcjlOUWJmcGhwWmxNR2N0S3R3MEl6OHNIWkxFTkp3YlE2ZkE3cWNZa2kzcGVyZzdCV3FHRk9feDBmSmJ2UG9CMXjSAXRBVV95cUxOQ2JZR1NyeHg1Qkl1bGR2YlduTmkzRjZabGtKSUFaSUZZVXA1WGd1cS1ZZzlMR1FaY2lBMFVFb1VtOEJoSEpieEMxZGhZOEczM29qRWVSUjZOaDQ2LVpuZ1NHZWJTYmwyWVVEQXV0QjZLeVhjcg?oc=5",
+   "source": "IT조선",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.81,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 00:00",
+   "others": [],
+   "ko": "머스크가 인수 후 방치한 트위터의 파랑새 로고와 관련된 지식재산권 문제를 다루며, 버려진 상표의 권리 귀속 쟁점을 짚었다."
+  },
+  {
+   "title": "일론 머스크의 '그록', 앤트로픽 AI 몰래 베껴 1년 넘게 훈련",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNGQwRndGS3pWbzVvNFMwYWNnWXFEX1U3TmRCeEQxWXRaS3J5dUdzNmxnX3JjUmJuNmZtN1hXd2dsR0JoZGRVYUZRMTBkdnFSdFVub1l0OW91YUwyUkFSRWVrYk1EaFNLMzJBN0xB0gFzQVVfeXFMTlBQcDJPUUFfc1RyUDRTcW1IT253QlM1TEk1TWU2M3NUdWp3bVZ3cXZJMkxLMEVkSnc0TmxreUxmQ0tWUGFrWE5HaUluNmRnLUxiUjRVRjU3SlZWVUxNUkZYNW9VcWRxRTJncnVhWVF5OVo5Zw?oc=5",
+   "source": "한국일보",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "빅테크 리더"
+   ],
+   "score": 1.48,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 16:12",
+   "others": [],
+   "ko": "한국일보는 일론 머스크의 xAI 그록이 앤트로픽의 AI를 몰래 베껴 1년 넘게 훈련했다는 의혹을 보도했다."
+  },
+  {
+   "title": "젠슨 황 스캔들에 엔비디아 '흔들'…구글·오픈AI, 자체 칩 생태계 확장",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Jby1IODBGWU9vMzY4Vi1fNG1KX2xKZks0ckZTX1Z2WU9ocXBPaGt1QWxuS1JhcGxjeF9QVklsa3ctNm1RNkJOUmZkRnAweTVfbk1oaVFSUTE0ZDlEY3ZSWEEwRzVxMVVf0gFsQVVfeXFMT0dra1E2SXpTTXAwT1ROYVVMTVVzYnVjM1E4OFEzNmkwdlpxVHVRbnRJejZnc3NMWDhza0pxaFV1SFhZR0dkYkFsUlhOTWZpYUpzbWVNeGNwQzhXWWcxLVUzZDRobnRLTFBDOFVC?oc=5",
+   "source": "블로터",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "반도체·아키텍처",
+    "빅테크 리더"
+   ],
+   "score": 1.43,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 15:00",
+   "others": [],
+   "ko": "젠슨 황 관련 스캔들로 엔비디아 주가가 흔들리는 가운데, 구글과 오픈AI가 자체 칩 생태계를 확장하고 있다고 블로터가 전했다."
+  },
+  {
+   "title": "머스크, 트럼프 재선 지원 '대폭 축소' 선언… 테슬라 CEO직은 '확고'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZUhiSFpmTDNWTzhlcTRkZDFiR0NFcno3YXFJNHJsNDBQMkIzSEk3bU5UNkFEUHhrbHZKWWNnR2dxZ0kzWlc5UDh2QkVDc1ZTaTNlM3huZ1poMmg5Qzhn?oc=5",
+   "source": "다나와 자동차",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.37,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 13:29",
+   "others": [],
+   "ko": "머스크가 트럼프 재선 지원을 대폭 축소한다고 선언했으나, 테슬라 CEO직은 유지할 것이라고 밝혔다."
+  },
+  {
+   "title": "일론 머스크,” 2년 내 테슬라 미국 생산 두 배로 늘릴 것”",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzduaThDLW0wRlI3S1pZc1Y1dDZ2b2J5UWU3bVVfOHFmclFaUTdZQUZxNHIxTmk2UHhNZXFYVXJJRmlZV3dkSUNFZEhnYTVqRFc5eEt3eXdBbl9JSjNCcktRMDRaeGViSHZ6Y1FLMzBmVkFfcGpad1hUN3k1VFYzUTJRU01wSVk2OFBYRFFydXc1Z2JpZVVaU21QVmVXRTJwVnpwYw?oc=5",
+   "source": "다나와 자동차",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.32,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 12:10",
+   "others": [],
+   "ko": "일론 머스크는 2년 내 테슬라의 미국 생산량을 두 배로 늘리겠다는 계획을 밝혔다."
+  },
+  {
+   "title": "[이슈] 정용진 신세계 회장, '트럼프ㆍ일론머스크' 만난다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NNVZkc0V1UFF5V1M0Nnc1VXhFMEpsVjdVbE9oNVJUTlFmaC1HbzdFckNrMy1QTVpleHJHeENDdG5KUnJFQkRkdG1lVktwTm5jMU1zMHpoc1NDYldzeHg4R0doZER1NlFncjdBMXhIU18xeUE?oc=5",
+   "source": "오늘경제",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "빅테크 리더"
+   ],
+   "score": 1.3,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "12/31 11:43",
+   "others": [],
+   "ko": "정용진 신세계 회장이 트럼프 대통령과 일론 머스크를 만날 예정이라는 소식을 오늘경제가 이슈로 전했다."
+  },
+  {
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "link": "https://arxiv.org/abs/2612.48731",
+   "source": "arXiv",
+   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks phys…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Hongcheng Gao, Zelin Zheng, Alex Zhou 외",
+   "accepted": "",
+   "org": "HexaFuture",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.29,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 14,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "VisionCoder는 물리 세계를 실행 가능한 코드로 재구성해 멀티모달 LLM의 물리 이해를 강화하는 방법을 제안하며, 단순 물리 QA 학습과 로봇 학습의 한계를 겨냥한다."
+  },
+  {
+   "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+   "link": "https://arxiv.org/abs/2612.48085",
+   "source": "arXiv",
+   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstr…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Guanjie Chen, Runjia Qian, Zile Wang 외",
+   "accepted": "",
+   "org": "Riemann Dynamics",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 4.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 11,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "WeaveWAM은 공개된 사람·핸드헬드·로봇 영상 데이터를 결합해 인과적 월드 액션 모델을 만드는 방법을 제시하며, 카메라 시점 차이 문제를 다룬다."
+  },
+  {
+   "title": "배경훈 부총리 \"AI 강국 굳힌다…프론티어 AI 개발 착수”",
+   "link": "https://zdnet.co.kr/view/?no=20261231182209",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]배경훈 부총리 겸 과학기술정보통신부 장관이 새해 독자 AI 모델의 경쟁력을 끌어올리고 세계 최고 수준의 기술력을 겨루는 프론티어 AI 개발에 본격적으로 나서겠다고 밝혔다.배 부총리는 1일 신년사를 통해 “대한민국이 세계적인 AI 강국으로 확고히 자리매김할 수 있도록 하겠다”며 “지난해 개발·공개한 세계적 수준의 독자 AI 모델의 경쟁력을 한층 더 높이는 한편, 글로벌 선도 모델과 어깨를 나란히…",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.96,
+   "outlets": 5,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 06:00",
+   "others": [
+    {
+     "source": "AI타임스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NDAwYjB4c1g5Z01vR2RDZWEzZFRCS282X2Z1S19Zak95RjBUcXJZSFA3di1ab3NpWkxLOVFjQ25KY3MzTlRjNFY4Yy1lc25kREZfbGdoazdGcXBDNnZyZ2dJZE55ZlZPQkE?oc=5"
+    },
+    {
+     "source": "뉴스토마토",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vVUpQNEotNjJLZGVNc055djJzdmJFQTZURzBRNHo3T1NwZVRHQWF2UGFJMFBUR05Wa2lSb0hMRDZNYktLYW40UGhQQTZBSnd3SURnd1ZLVGVnNFhvSG9PUg?oc=5"
+    },
+    {
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVVDFwSU5YMGQzR1ZtYXJ4cG9PREFKNDhzTWFxR1NtYVNQZ1hpSlFuU2tEYkZEd2VvNjdHREVTQnUzN1pIZ21Uc2p4bEJwZlV1RWZkenEzOHRheFByVEdZ?oc=5"
+    },
+    {
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ucHp6c2NmY1BOdW53eFhzQjF5S0JuTkpNVENxRkYxUkk3NnZVV0JWQ0Fqd0N3MFQzQXg0cjZKX2J0QlhQWFFiUmxjNHFITHFmbkhtQ2NHX01vcUJGWkhBVlZmTl9OUFl5QnVrYmh6am5Fdw?oc=5"
+    }
+   ],
+   "ko": "배경훈 부총리는 신년사에서 독자 AI 모델의 경쟁력을 높이고 세계 최고 수준의 프론티어 AI 개발에 본격 착수하겠다고 밝혔다."
+  },
+  {
+   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+   "link": "https://arxiv.org/abs/2612.44628",
+   "source": "arXiv",
+   "summary": "GoodRUA enhances robot-use agent post-training by allocating rollout budgets to informative groups, applying corrective on-policy distillation for exploration, and using group-consistent visual augmentation, achieving faster onli…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+   "accepted": "",
+   "org": "Xi'an Jiaotong University",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.9,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 10,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "GoodRUA는 정보 가치가 높은 그룹에 롤아웃 예산을 배분하고 교정형 온폴리시 증류, 그룹 일관성 시각 증강을 적용해 로봇 사용 에이전트의 사후 학습 효율을 높였다고 밝혔다."
+  },
+  {
+   "title": "Video: Tesla debuts Optimus Gen 3, says robots operate autonomously",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2lHYWZHU1VoZzdGRlpINkVqOUh5YVNpSlR4UmlkNWVKc3ZtZ2VFdHlUQ2RHNFBFOHN6N2tRaTZ1WGE0MXFmd1IxVURCa3BRQ2RaT2hKVS1aWlp1Q0ZYS20yR0xSeUJKdHRIWHBXZ2xVODgxcVQ2RnctYU51d2dUdUtrZTN3NHBLVFVCdTA1OW9xQQ?oc=5",
+   "source": "Interesting Engineering",
+   "summary": "",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 3.3,
+   "outlets": 5,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 06:56",
+   "others": [
+    {
+     "source": "gnews:robotics",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU42TzFfRzZtYkhpcXJXWkxHemdOc1BMQjd0UF9aMUNkd29IQ1BzYmRMempxd3dkRTZuTnIyTlU5WmJiVlhJSWdzMklSaUFhN25WV2MxTXdOWFdZd0I3d0ZyYzBFb2J6dnduMVFKODBjWUNtTFNKVmZ5OUtXR25ZZTdDb1h0ZVA5bWpxSUYyTHlFV2FQc08zZHl5ekhHTzgzMER5YWsxX2o?oc=5"
+    },
+    {
+     "source": "The National",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUR4M1pfYTFGeFlFeVYxN3loQ0ZhRzJ0Yk02VzExOTE1b0ZjREhsRVEtaHFGWm1qaFNFNVhoNGdTMnRuNjc3aXRNd0l3dlIxTUJCTlA3RDdEa2RHWFdNNVFqWDEtZ3AzaUZ1Z296MUpNaTFqV2VMYWlIQy1rdDQzaXVKLW1jdkh3UlhiWlFuT0FERHZjbVhJTmp4Mlh5NUR4d3ZydEtB?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLbDdKNmphUnpKVXNQV2FEVFZxbFhJZzZhZ3VCelU3WnhNZzNDVzRPMjVMVU9LV2lOM2NXeTdSYWNaVXlHb2NZRUI3QlpHWXVNTWJHcmFRMGMxZ3pRRWdTSXlpMXVDek9KMm5RWkFvTkM1TmhPbXc?oc=5"
+    },
+    {
+     "source": "Drive Tesla Canada",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tSmFiamJ2MXUwY0gtYXlFb0l2eklBdFRfUWZPZ2h5dmVIclhqUmZBVkZpNnVFS1VIR3ZRVE52Y0REcDRYcDJyZ2txQnVPY2JNcWJuVGZjeXo4N1NKUmtPcEtnTQ?oc=5"
+    }
+   ],
+   "ko": "Interesting Engineering은 Tesla가 Optimus Gen 3를 공개하며 로봇이 자율적으로 작동한다고 밝혔다고 전했다."
+  },
+  {
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "link": "https://arxiv.org/abs/2612.47699",
+   "source": "arXiv",
+   "summary": "A survey compares speech, audio-visual, and embodied data for pretraining and mid-training by examining what each sample retains, what the model predicts, and how targets can be verified, thereby informing evaluation splits, redi…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Di Yin, Junru Lu, Xinyi Dai 외",
+   "accepted": "",
+   "org": "Tencent",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.28,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 3,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "멀티모달 지능의 데이터 기반을 다룬 2부 서베이로, 음성·시청각·구현형 데이터를 사전학습과 중간학습 관점에서 비교하고 검증 가능성을 분석했다."
+  },
+  {
+   "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+   "link": "https://arxiv.org/abs/2612.47800",
+   "source": "arXiv",
+   "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remai…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Chak-Wing Mak, Zewen Yang, Xiaojie Zhang 외",
+   "accepted": "Accepted at ICLR 2027. 44 pages, 22 figures, 23 tables",
+   "org": "Peking University",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 3.01,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 4,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "TOWER는 접촉이 많고 장기간 이어지는 양손 조작을 평가하기 위한 물리 기반 벤치마크로, 기존 단기 기술 중심 벤치마크의 한계를 보완한다."
+  },
+  {
+   "title": "Is your organization ready for robots?",
+   "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+   "source": "The Robot Report",
+   "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+   "kind": "news",
+   "venue": "",
+   "authors": "",
+   "accepted": "",
+   "org": "",
+   "cats": [
+    "로보틱스"
+   ],
+   "score": 2.77,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": null,
+   "published": "01/01 06:14",
+   "others": [],
+   "ko": "Intel의 로봇 준비도 격차 보고서 결과를 바탕으로, 조직이 로봇 도입을 감당할 준비가 되어 있는지 점검하는 내용을 다뤘다."
+  },
+  {
+   "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+   "link": "https://arxiv.org/abs/2612.44926",
+   "source": "arXiv",
+   "summary": "Kinvas-WAM incorporates robot kinematics and calibrated camera geometry into world action models by jointly predicting a kinematic canvas with future observations and actions, and uses agent-centric foveation to improve performan…",
+   "kind": "paper",
+   "venue": "arXiv",
+   "authors": "Weirong Chen, Duncan Frost, Henry Howard-Jenkins 외",
+   "accepted": "",
+   "org": "Meta",
+   "cats": [
+    "AI",
+    "로보틱스"
+   ],
+   "score": 2.7,
+   "outlets": 1,
+   "interview": false,
+   "techmeme": false,
+   "hn": null,
+   "hf": 1,
+   "published": "12/31 21:00",
+   "others": [],
+   "ko": "Kinvas-WAM은 로봇 운동학과 카메라 기하를 월드 액션 모델에 결합하고 미래 관측과 행동을 운동학 캔버스로 함께 예측해 성능을 높였다."
+  }
+ ],
+ "tabs": {
+  "전체": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "논문": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "AI": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "통신·전송": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "반도체·아키텍처": [
+   3,
+   12,
+   13,
+   23,
+   14,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "빅테크 리더": [
+   29,
+   30,
+   16,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ],
+  "로보틱스": [
+   38,
+   39,
+   40,
+   41,
+   30,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ }
+}
